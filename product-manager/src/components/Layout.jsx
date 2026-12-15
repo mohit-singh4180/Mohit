@@ -44,6 +44,7 @@ export default function Layout({ children }) {
             <Link to="/#playbooks">Playbooks</Link>
             {person.resumeUrl && <a href={person.resumeUrl}>Résumé</a>}
             {person.email && <a href={`mailto:${person.email}`}>{person.email}</a>}
+            {person.phone && <a href={`tel:${person.phone.replace(/\s/g, '')}`}>{person.phone}</a>}
             {person.linkedin && <a href={person.linkedin} target="_blank" rel="noreferrer">LinkedIn</a>}
             {person.github && <a href={person.github} target="_blank" rel="noreferrer">{person.github.replace('https://', '')}</a>}
             {person.githubOrg && <a href={person.githubOrg} target="_blank" rel="noreferrer">{person.githubOrg.replace('https://', '')}</a>}

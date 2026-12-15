@@ -20,7 +20,7 @@ export default function seoPlugin(slug) {
   let outDir;
 
   const personLd = {
-    '@type': 'Person', '@id': `${home}#person`, name: person.name, image: `${home}headshot.jpg`, jobTitle: person.role, description: seo.description, url: home,
+    '@type': 'Person', '@id': `${home}#person`, name: person.name, telephone: person.phone, image: `${home}headshot.jpg`, jobTitle: person.role, description: seo.description, url: home,
     address: { '@type': 'PostalAddress', addressLocality: 'Dubai', addressCountry: 'AE' },
     knowsAbout: seo.keywords,
     hasCredential: c.certs.map((n) => ({ '@type': 'EducationalOccupationalCredential', name: n })),

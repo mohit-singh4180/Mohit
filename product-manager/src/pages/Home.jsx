@@ -292,6 +292,8 @@ export function Cta() {
         <Reveal as="p" delay={0.1}>{cta.body}</Reveal>
         <div className="btns">
           {person.email && <a className="btn" href={`mailto:${person.email}`}>Email me</a>}
+          {person.phone && <a className="btn line" href={`tel:${person.phone.replace(/\s/g, '')}`}>Call {person.phone}</a>}
+          {person.phone && <a className="btn line" href={`https://wa.me/${person.phone.replace(/\D/g, '')}`} target="_blank" rel="noreferrer">WhatsApp</a>}
           {person.linkedin && <a className="btn line" href={person.linkedin}>LinkedIn</a>}
           {person.github && <a className="btn line" href={person.github}>GitHub</a>}
           {person.githubOrg && <a className="btn line" href={person.githubOrg}>ResolveWork AI</a>}

@@ -31,6 +31,7 @@ export default {
     role: 'Technical Product Manager',
     location: 'Dubai, UAE',
     email: 'mohitt1989@gmail.com',
+    phone: '+971 50 786 7825',
     linkedin: 'https://linkedin.com/in/2026mohitsingh',
     github: 'https://github.com/mohit-singh4180',
     githubOrg: 'https://github.com/resolveworkai',
