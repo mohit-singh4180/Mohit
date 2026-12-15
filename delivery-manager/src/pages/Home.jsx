@@ -293,6 +293,8 @@ export function Cta() {
         <div className="btns">
           {person.email && <a className="btn" href={`mailto:${person.email}`}>Email me</a>}
           {person.linkedin && <a className="btn line" href={person.linkedin}>LinkedIn</a>}
+          {person.github && <a className="btn line" href={person.github}>GitHub</a>}
+          {person.githubOrg && <a className="btn line" href={person.githubOrg}>ResolveWork AI</a>}
           {person.resumeUrl && <a className="btn line" href={person.resumeUrl}>Résumé (PDF)</a>}
         </div>
       </div>

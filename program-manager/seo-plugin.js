@@ -22,7 +22,7 @@ export default function seoPlugin(slug) {
     address: { '@type': 'PostalAddress', addressLocality: 'Dubai', addressCountry: 'AE' },
     knowsAbout: seo.keywords,
     hasCredential: c.certs.map((n) => ({ '@type': 'EducationalOccupationalCredential', name: n })),
-    sameAs: [person.linkedin, person.github].filter(Boolean),
+    sameAs: [person.linkedin, person.github, person.githubOrg].filter(Boolean),
   };
 
   const homeBody = () => `

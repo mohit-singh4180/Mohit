@@ -33,6 +33,7 @@ export default {
     email: 'mohitt1989@gmail.com',
     linkedin: 'https://linkedin.com/in/2026mohitsingh',
     github: 'https://github.com/mohit-singh4180',
+    githubOrg: 'https://github.com/resolveworkai',
     resumeUrl: './resume.pdf',
     photo: './headshot.jpg',
   },
