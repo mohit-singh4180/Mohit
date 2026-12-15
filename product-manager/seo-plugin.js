@@ -18,7 +18,7 @@ export default function seoPlugin(slug) {
   let outDir;
 
   const personLd = {
-    '@type': 'Person', '@id': `${home}#person`, name: person.name, jobTitle: person.role, description: seo.description, url: home,
+    '@type': 'Person', '@id': `${home}#person`, name: person.name, image: `${home}headshot.jpg`, jobTitle: person.role, description: seo.description, url: home,
     address: { '@type': 'PostalAddress', addressLocality: 'Dubai', addressCountry: 'AE' },
     knowsAbout: seo.keywords,
     hasCredential: c.certs.map((n) => ({ '@type': 'EducationalOccupationalCredential', name: n })),
@@ -97,10 +97,13 @@ export default function seoPlugin(slug) {
     `<meta property="og:title" content="${esc(title)}" />`,
     `<meta property="og:description" content="${esc(description)}" />`,
     `<meta property="og:url" content="${url}" />`,
+    `<meta property="og:image" content="${home}headshot.jpg" />`,
+    `<meta property="og:image:alt" content="${esc(person.name)}, ${esc(person.role)}" />`,
     `<meta property="og:locale" content="en_AE" />`,
     `<meta name="twitter:card" content="summary" />`,
     `<meta name="twitter:title" content="${esc(title)}" />`,
     `<meta name="twitter:description" content="${esc(description)}" />`,
+    `<meta name="twitter:image" content="${home}headshot.jpg" />`,
   ].join('\n    ');
 
   // swap the home page's SEO head and static body for a route's own

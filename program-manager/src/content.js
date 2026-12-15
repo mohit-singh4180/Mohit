@@ -34,7 +34,7 @@ export default {
     linkedin: 'https://linkedin.com/in/2026mohitsingh',
     github: 'https://github.com/mohit-singh4180',
     resumeUrl: './resume.pdf',
-    photo: '',
+    photo: './headshot.jpg',
   },
 
   hero: {
