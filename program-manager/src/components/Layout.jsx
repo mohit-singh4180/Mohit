@@ -45,8 +45,8 @@ export default function Layout({ children }) {
             {person.resumeUrl && <a href={person.resumeUrl}>Résumé</a>}
             {person.email && <a href={`mailto:${person.email}`}>{person.email}</a>}
             {person.linkedin && <a href={person.linkedin} target="_blank" rel="noreferrer">LinkedIn</a>}
-            {person.github && <a href={person.github} target="_blank" rel="noreferrer">GitHub</a>}
-            {person.githubOrg && <a href={person.githubOrg} target="_blank" rel="noreferrer">ResolveWork AI</a>}
+            {person.github && <a href={person.github} target="_blank" rel="noreferrer">{person.github.replace('https://', '')}</a>}
+            {person.githubOrg && <a href={person.githubOrg} target="_blank" rel="noreferrer">{person.githubOrg.replace('https://', '')}</a>}
           </span>
         </div>
       </footer>

@@ -297,6 +297,10 @@ export function Cta() {
           {person.githubOrg && <a className="btn line" href={person.githubOrg}>ResolveWork AI</a>}
           {person.resumeUrl && <a className="btn line" href={person.resumeUrl}>Résumé (PDF)</a>}
         </div>
+        <p className="cta-urls">
+          {person.github && <a href={person.github}>{person.github.replace('https://', '')}</a>}
+          {person.githubOrg && <a href={person.githubOrg}>{person.githubOrg.replace('https://', '')}</a>}
+        </p>
       </div>
     </section>
   );
