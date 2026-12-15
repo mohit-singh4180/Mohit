@@ -764,10 +764,13 @@ export default {
           { name: 'API design and governance', level: 5, years: '8+ yrs', evidence: 'Versioning, rate limiting, partner SLAs, OAuth 2.0 and JWT across 30+ integrations. API gateway at Emirates (5K requests a second).', link: 'white-label-saas' },
           { name: 'Data flows and schemas', level: 4, years: '10+ yrs', evidence: 'Mapped data flows and schemas for partner integrations.' },
           { name: 'Cloud and microservices', level: 4, years: '6+ yrs', evidence: 'Approved microservices architecture on AWS and Kubernetes for Switch TV.', link: 'switch-tv' },
+          { name: 'Microservices architecture', level: 5, years: '6+ yrs', evidence: 'Approved and governed the microservices architecture on AWS and Kubernetes for Switch TV.', link: 'switch-tv' },
+          { name: 'AWS to Azure migration', level: 4, years: '4+ yrs', evidence: 'Planned and governed moving project workloads from AWS to Azure. The Azure hybrid-cloud strategy cut infrastructure costs 25%.', link: 'switch-tv' },
           { name: 'Streaming and Android TV', level: 5, years: '6+ yrs', evidence: 'ABR, DRM, trickplay, catch-up, TVOD and addressable ads specified across 7 platform versions.', link: 'android-tv-platform' },
           { name: 'SQL and Python', level: 5, years: '10+ yrs', evidence: 'Started as a Java developer. Use SQL and Python for analysis and prototypes.' },
           { name: 'Mobile apps (Android and iOS)', level: 5, years: '8+ yrs', evidence: 'Companion app for 380K MAU and the Bookaroundyou.com booking platform on Android and iOS, from specification to store release.', link: 'android-tv-platform' },
           { name: 'Integration partnerships and onboarding', level: 5, years: '6+ yrs', evidence: 'Cut partner onboarding from 6 months to 3 weeks and integration support tickets 45% across 30+ integrations.', link: 'white-label-saas' },
+          { name: 'SOW management', level: 5, years: '8+ yrs', evidence: 'Ran SOWs, POs, invoices and SLAs across 7 vendor workstreams, enforced vendor credits and held a $6M budget with zero overrun.', link: 'white-label-saas' },
         ],
       },
       {
@@ -796,7 +799,7 @@ export default {
     { group: 'Platforms and APIs', items: ['Multi-tenant SaaS', 'REST', 'SOAP', 'GraphQL', 'OAuth 2.0', 'JWT', 'Microservices', 'AWS', 'Azure', 'GCP'] },
     { group: 'Media and devices', items: ['Android TV', 'ABR streaming', 'Widevine DRM', 'TVOD', 'SSAI', 'EPG', 'Conviva'] },
     { group: 'Compliance', items: ['GDPR', 'UAE PDPL', 'PCI-DSS', 'HIPAA', 'FINRA', 'SOC 2 readiness', 'ISO 27001'] },
-    { group: 'Tools', items: ['Jira', 'Aha!', 'Confluence', 'Figma', 'Miro', 'Postman', 'Power BI'] },
+    { group: 'Tools', items: ['Jira', 'Aha!', 'Confluence', 'Figma', 'Miro', 'Postman', 'Power BI', 'ERP'] },
     { group: 'Leadership', items: ['Stakeholder management', 'Go-to-market input', 'Partner onboarding', 'Product KPIs', 'Executive communication'] },
   ],
 
