@@ -835,7 +835,7 @@ export default {
     { group: 'Agile and hybrid', items: ['SAFe PI planning', 'Scrum', 'Kanban', 'Waterfall', 'WSJF', 'Definition of Done', 'Velocity and burn-down'] },
     { group: 'Release and service', items: ['ITIL', 'Change Advisory Board', 'UAT', 'Go / no-go', 'Major incident command', 'SLAs'] },
     { group: 'Tools', items: ['Jira', 'Confluence', 'ServiceNow', 'MS Project', 'Smartsheet', 'Azure DevOps', 'Power BI'] },
-    { group: 'Leadership', items: ['Stakeholder management', 'Executive reporting', 'Vendor negotiation', 'Business cases', 'Mentoring', 'Handover to operations'] },
+    { group: 'Leadership', items: ['Stakeholder management', 'SOW management', 'Executive reporting', 'Vendor negotiation', 'Business cases', 'Mentoring', 'Handover to operations'] },
     { group: 'Platforms', items: ['AWS', 'Azure', 'GCP', 'Kubernetes', 'Microservices', 'BSS / OSS', 'Evergent', 'ICC CRM'] },
     { group: 'Observability', items: ['Datadog', 'Conviva', 'CleverTap', 'Firebase', 'Grafana', 'Prometheus'] },
     { group: 'Compliance', items: ['GDPR', 'UAE PDPL', 'PCI-DSS', 'HIPAA', 'FINRA', 'TDRA / TRA', 'VAPT'] },
