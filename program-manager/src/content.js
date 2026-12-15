@@ -789,7 +789,7 @@ export default {
           { name: 'Release governance and CI/CD', level: 5, years: '6+ yrs', evidence: '40+ releases a year with zero failed deployments, coordination cut 24%.', link: 'portfolio-pmo' },
           { name: 'APIs and integration', level: 4, years: '10+ yrs', evidence: 'Reusable REST API framework for telco partners. API gateway at Emirates (5K requests a second).', link: 'b2b2c-programme' },
           { name: 'Observability', level: 4, years: '4+ yrs', evidence: 'Datadog, Conviva, CleverTap and Firebase. Detection from 90 minutes to 2.' },
-          { name: 'Java and SQL', level: 3, years: '5+ yrs', evidence: 'Started as a Java developer.' },
+          { name: 'Java and SQL', level: 5, years: '5+ yrs', evidence: 'Started as a Java developer.' },
           { name: 'Multi-tenant SaaS and BSS / OSS', level: 4, years: '4+ yrs', evidence: 'White-label telco platform joining Vodafone Qatar, Omantel and du, with partner onboarding cut from 6 months to 3 weeks.', link: 'b2b2c-programme' },
         ],
       },

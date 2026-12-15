@@ -806,8 +806,8 @@ export default {
           { name: 'Data migration', level: 5, years: '8+ yrs', evidence: 'Skywards (5.8M members) with zero downtime, and a zero-downtime blue-green CMS migration.', link: 'skywards-migration' },
           { name: 'APIs and integration', level: 4, years: '10+ yrs', evidence: 'API gateway for 20+ airline integrations (5K requests a second). B2B2C telco integrations for Vodafone Qatar, Omantel and du.', link: 'skywards-migration' },
           { name: 'Multi-tenant SaaS delivery', level: 4, years: '4+ yrs', evidence: 'Delivered a white-label telco platform to $12M+ ARR and cut partner onboarding from 6 months to 3 weeks.', link: 'government-contract' },
-          { name: 'Android TV and STB platforms', level: 4, years: '4+ yrs', evidence: 'Debugged devices over ADB and shipped 7 platform versions to 700K+ devices.', link: 'android-stb-platform' },
-          { name: 'Java and SQL', level: 3, years: '5+ yrs', evidence: 'Started as a Java developer. SQL optimisation cut latency 93% (30 seconds to 2).' },
+          { name: 'Android TV and STB platforms', level: 5, years: '4+ yrs', evidence: 'Debugged devices over ADB and shipped 7 platform versions to 700K+ devices.', link: 'android-stb-platform' },
+          { name: 'Java and SQL', level: 5, years: '5+ yrs', evidence: 'Started as a Java developer. SQL optimisation cut latency 93% (30 seconds to 2).' },
         ],
       },
       {

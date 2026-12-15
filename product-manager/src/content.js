@@ -765,7 +765,7 @@ export default {
           { name: 'Data flows and schemas', level: 4, years: '10+ yrs', evidence: 'Mapped data flows and schemas for partner integrations.' },
           { name: 'Cloud and microservices', level: 4, years: '6+ yrs', evidence: 'Approved microservices architecture on AWS and Kubernetes for Switch TV.', link: 'switch-tv' },
           { name: 'Streaming and Android TV', level: 5, years: '6+ yrs', evidence: 'ABR, DRM, trickplay, catch-up, TVOD and addressable ads specified across 7 platform versions.', link: 'android-tv-platform' },
-          { name: 'SQL and Python', level: 3, years: '10+ yrs', evidence: 'Started as a Java developer. Use SQL and Python for analysis and prototypes.' },
+          { name: 'SQL and Python', level: 5, years: '10+ yrs', evidence: 'Started as a Java developer. Use SQL and Python for analysis and prototypes.' },
           { name: 'Integration partnerships and onboarding', level: 5, years: '6+ yrs', evidence: 'Cut partner onboarding from 6 months to 3 weeks and integration support tickets 45% across 30+ integrations.', link: 'white-label-saas' },
         ],
       },
