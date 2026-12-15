@@ -31,7 +31,7 @@ export default {
   hero: {
     headline: 'Complex platforms, <em>delivered on the date I commit to.</em>',
     sub:
-      '13+ years delivering enterprise platforms for telecom operators, government clients, airlines and banks. I turn a 120-page statement of work into a plan a distributed team can hit, keep production stable while it ships, and recover the project when something slips.',
+      'Senior technical delivery manager with 13+ years across telecom, government, aviation and banking. I turn a 120-page statement of work into a plan a distributed team can hit, hold seven vendors to their commitments, keep production stable through 40+ releases a year, and recover the programme when something slips.',
     stats: [
       { value: '$25M', label: 'government contract delivered 3 weeks early, scored 9.6 / 10 across 8 quarterly milestones', link: 'government-contract' },
       { value: '40+', label: 'production releases a year with zero failed deployments', link: 'release-governance' },
@@ -40,7 +40,7 @@ export default {
   },
 
   snapshot: [
-    { h: 'Hiring me for', p: 'Senior Technical Project Manager · Technical Delivery Manager' },
+    { h: 'Hiring me for', p: 'Senior Technical Delivery Manager · Senior Technical Project Manager · Technical Program Manager' },
     { h: 'Known for', p: 'On-time delivery across vendors, and recovering projects that slip' },
     { h: 'Scale', p: '7 products · 5 to 7 parallel projects · 700K+ devices · 7 GCC markets' },
     { h: 'Credentials', p: 'PMP · SAFe 6 POPM · IBM AI Product Manager · AWS AI Bedrock' },
@@ -745,6 +745,9 @@ export default {
           { name: 'Budget and cost control', level: 4, years: '6+ yrs', evidence: '$6M annual budget with zero overrun, run costs cut 18%, $4.2M freed. Switch TV 8% under budget.', link: 'switch-tv-platform' },
           { name: 'PMO set-up and standards', level: 4, years: '4+ yrs', evidence: 'Stage gates, RACI, charters and templates across 5 to 7 parallel projects. Mentored 3 associate PMs.', link: 'government-contract' },
           { name: 'Project recovery', level: 5, years: '10+ yrs', evidence: 'Recovered a 4-week slip, 3 of 5 weeks lost to COVID, and a 3-month regulatory delay.', link: 'switch-tv-platform' },
+          { name: 'Stakeholder management and negotiation', level: 5, years: '10+ yrs', evidence: 'Won a $6M annual budget from the C-suite, ran weekly COO/VP steering, and settled vendor disputes in hours by bringing the logs.', link: 'government-contract' },
+          { name: 'Portfolio reporting and dashboards (Power BI)', level: 4, years: '6+ yrs', evidence: 'KPI dashboards and CI/CD gates cut manual release coordination 24% and gave leadership one view of 5 to 7 parallel projects.', link: 'release-governance' },
+          { name: 'Handover to operations', level: 4, years: '8+ yrs', evidence: 'Production-readiness checks, staged rollouts and a tested rollback before every go-live, so support teams inherit a stable platform.', link: 'release-governance' },
         ],
       },
       {
@@ -756,6 +759,7 @@ export default {
           { name: 'Scrum and Kanban', level: 5, years: '10+ yrs', evidence: 'Sprint planning, refinement, reviews, retrospectives and Scrum of Scrums across engineering and vendor teams.', link: 'android-stb-platform' },
           { name: 'Waterfall and hybrid', level: 4, years: '10+ yrs', evidence: 'Fixed-scope government contract delivered with milestone plans alongside agile engineering teams.', link: 'government-contract' },
           { name: 'Coaching Scrum Masters', level: 4, years: '4+ yrs', evidence: 'Coached 3 Scrum Masters: velocity up 50% (42 to 63 points), 88% sprint predictability.', link: 'release-governance' },
+          { name: 'Product ownership and backlog prioritisation', level: 4, years: '6+ yrs', evidence: 'Certified SAFe 6 POPM. WSJF ranking of 200+ user stories a quarter against value, dependencies and regulatory deadlines.', link: 'switch-tv-platform' },
         ],
       },
       {
@@ -791,6 +795,7 @@ export default {
           { name: 'Cloud (AWS, Azure, GCP) and Kubernetes', level: 4, years: '6+ yrs', evidence: 'Governed AWS and Kubernetes infrastructure for 50+ microservices. Led the Azure hybrid-cloud strategy that cut infrastructure costs 25%.', link: 'switch-tv-platform' },
           { name: 'Data migration', level: 5, years: '8+ yrs', evidence: 'Skywards (5.8M members) with zero downtime, and a zero-downtime blue-green CMS migration.', link: 'skywards-migration' },
           { name: 'APIs and integration', level: 4, years: '10+ yrs', evidence: 'API gateway for 20+ airline integrations (5K requests a second). B2B2C telco integrations for Vodafone Qatar, Omantel and du.', link: 'skywards-migration' },
+          { name: 'Multi-tenant SaaS delivery', level: 4, years: '4+ yrs', evidence: 'Delivered a white-label telco platform to $12M+ ARR and cut partner onboarding from 6 months to 3 weeks.', link: 'government-contract' },
           { name: 'Android TV and STB platforms', level: 4, years: '4+ yrs', evidence: 'Debugged devices over ADB and shipped 7 platform versions to 700K+ devices.', link: 'android-stb-platform' },
           { name: 'Java and SQL', level: 3, years: '5+ yrs', evidence: 'Started as a Java developer. SQL optimisation cut latency 93% (30 seconds to 2).' },
         ],
@@ -804,6 +809,7 @@ export default {
           { name: 'GDPR and UAE PDPL', level: 4, years: '6+ yrs', evidence: '6 regulatory approvals 3 weeks ahead of deadline at OSN, and zero compliance violations for 2.1M users at Etisalat.' },
           { name: 'Audits across markets', level: 4, years: '6+ yrs', evidence: 'Legal, compliance and external audits across 11 markets without missing a committed date.', link: 'switch-tv-platform' },
           { name: 'PCI-DSS, HIPAA and FINRA', level: 3, years: '5+ yrs', evidence: 'PCI-DSS payment gateway, HIPAA claims platform for 5M+ members, FINRA banking applications.' },
+          { name: 'SOC 2 readiness and ISO 27001', level: 3, years: '4+ yrs', evidence: 'Supported SOC 2 readiness through annual penetration testing and security audits.' },
         ],
       },
     ],
@@ -818,6 +824,7 @@ export default {
     { group: 'Agile and hybrid', items: ['SAFe PI planning', 'Scrum', 'Kanban', 'Waterfall', 'WSJF', 'Definition of Done', 'Velocity and burn-down'] },
     { group: 'Release and service', items: ['ITIL', 'Change Advisory Board', 'UAT', 'Go / no-go', 'Major incident command', 'SLAs'] },
     { group: 'Tools', items: ['Jira', 'Confluence', 'ServiceNow', 'MS Project', 'Smartsheet', 'Azure DevOps', 'Power BI'] },
+    { group: 'Leadership', items: ['Stakeholder management', 'Executive reporting', 'Vendor negotiation', 'Business cases', 'Mentoring', 'Handover to operations'] },
     { group: 'Platforms', items: ['AWS', 'Azure', 'GCP', 'Kubernetes', 'Microservices', 'BSS / OSS', 'Evergent', 'ICC CRM'] },
     { group: 'Observability', items: ['Datadog', 'Conviva', 'CleverTap', 'Firebase', 'Grafana', 'Prometheus'] },
     { group: 'Compliance', items: ['GDPR', 'UAE PDPL', 'PCI-DSS', 'HIPAA', 'FINRA', 'TDRA / TRA', 'VAPT'] },

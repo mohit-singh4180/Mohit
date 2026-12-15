@@ -31,7 +31,7 @@ export default {
   hero: {
     headline: 'Programmes where <em>the dependencies are the hard part.</em>',
     sub:
-      '13+ years running technology programmes across teams, vendors, countries and companies. I connect engineering, product, operations, legal, finance and partners into one plan, surface the risks between them early, and keep leadership deciding instead of reacting.',
+      'Senior technical program manager with 13+ years running programmes across teams, vendors, countries and companies. I join engineering, product, operations, legal, finance and partners into one plan, surface cross-team risks weeks early, and give leadership decisions to make instead of fires to fight.',
     stats: [
       { value: '$12M+', label: 'ARR from one B2B2C programme joining Vodafone Qatar, Omantel and du, Project of the Year 2025', link: 'b2b2c-programme' },
       { value: '82%', label: 'faster cycle time with SAFe PI planning across 5 engineering teams', link: 'safe-at-scale' },
@@ -40,7 +40,7 @@ export default {
   },
 
   snapshot: [
-    { h: 'Hiring me for', p: 'Senior Technical Program Manager · Programme / Portfolio Manager' },
+    { h: 'Hiring me for', p: 'Senior Technical Program Manager · Programme / Portfolio Manager · Technical Delivery Manager' },
     { h: 'Known for', p: 'Cross-organisation programmes, dependency management, SAFe at scale' },
     { h: 'Scale', p: '7 products · 5 to 7 parallel projects · 7 vendor workstreams · 3 countries' },
     { h: 'Credentials', p: 'PMP · SAFe 6 POPM · IBM AI Product Manager · AWS AI Bedrock' },
@@ -728,6 +728,9 @@ export default {
           { name: 'PMO set-up', level: 4, years: '4+ yrs', evidence: 'Stage gates, RACI, charters and templates. 3 associate PMs mentored.', link: 'portfolio-pmo' },
           { name: 'Budget and financial control', level: 4, years: '6+ yrs', evidence: '$6M budget secured, zero overrun, run costs down 18%, $4.2M freed.', link: 'portfolio-pmo' },
           { name: 'Schedule recovery', level: 5, years: '10+ yrs', evidence: '4-week slip recovered after a resignation. 3 of 5 COVID weeks regained.', link: 'government-programme' },
+          { name: 'Programme governance and assurance', level: 5, years: '6+ yrs', evidence: 'Stage gates, charters and a Change Advisory Board adopted organisation-wide: 200+ change requests, 96% approved.', link: 'portfolio-pmo' },
+          { name: 'RAID, change control and escalation', level: 5, years: '10+ yrs', evidence: 'Escalated a cross-organisation dependency 6 weeks early with an impact analysis, avoiding a 3-week delay. 14 scope changes absorbed, no overrun.', link: 'government-programme' },
+          { name: 'Value and benefits tracking', level: 4, years: '6+ yrs', evidence: '$12M+ ARR from one programme, 18% lower run costs and $4.2M freed for reinvestment.', link: 'b2b2c-programme' },
         ],
       },
       {
@@ -751,6 +754,7 @@ export default {
           { name: 'Vendor governance', level: 5, years: '6+ yrs', evidence: '7 vendor workstreams with final solution authority, SLAs and credits enforced.', link: 'portfolio-pmo' },
           { name: 'Influencing without authority', level: 4, years: '10+ yrs', evidence: '8 functions aligned for 6 regulatory approvals 3 weeks early.', link: 'government-programme' },
           { name: 'Distributed teams', level: 5, years: '10+ yrs', evidence: '21 people across 3 countries at OSN, offshore teams at Etisalat.', link: 'government-programme' },
+          { name: 'Coaching and mentoring', level: 4, years: '4+ yrs', evidence: 'Coached 3 Scrum Masters (velocity up 50%) and mentored 3 associate PMs.', link: 'safe-at-scale' },
         ],
       },
       {
@@ -776,6 +780,7 @@ export default {
           { name: 'APIs and integration', level: 4, years: '10+ yrs', evidence: 'Reusable REST API framework for telco partners. API gateway at Emirates (5K requests a second).', link: 'b2b2c-programme' },
           { name: 'Observability', level: 4, years: '4+ yrs', evidence: 'Datadog, Conviva, CleverTap and Firebase. Detection from 90 minutes to 2.' },
           { name: 'Java and SQL', level: 3, years: '5+ yrs', evidence: 'Started as a Java developer.' },
+          { name: 'Multi-tenant SaaS and BSS / OSS', level: 4, years: '4+ yrs', evidence: 'White-label telco platform joining Vodafone Qatar, Omantel and du, with partner onboarding cut from 6 months to 3 weeks.', link: 'b2b2c-programme' },
         ],
       },
       {
@@ -786,6 +791,7 @@ export default {
           { name: 'Multi-market audits', level: 4, years: '6+ yrs', evidence: 'Audits across 11 markets with no missed dates.', link: 'switch-tv-modernisation' },
           { name: 'Regulatory approvals', level: 5, years: '6+ yrs', evidence: '6 approvals 3 weeks ahead of deadline. Google, Amazon, TDRA and TRA certifications with zero failures.', link: 'government-programme' },
           { name: 'Data privacy (GDPR, UAE PDPL)', level: 4, years: '6+ yrs', evidence: 'Zero compliance violations for 2.1M users.' },
+          { name: 'SOC 2 readiness and ISO 27001', level: 3, years: '4+ yrs', evidence: 'Supported SOC 2 readiness through annual penetration testing and security audits.' },
         ],
       },
     ],
@@ -800,6 +806,7 @@ export default {
     { group: 'Scaled agile', items: ['SAFe 6', 'PI planning', 'Scrum of Scrums', 'WSJF', 'Scrum', 'Kanban', 'Hybrid'] },
     { group: 'Governance and reporting', items: ['COO/VP SteerCo', 'Quarterly business reviews', 'KPI dashboards', 'Change Advisory Board', 'PMO'] },
     { group: 'Tools', items: ['Jira', 'Confluence', 'MS Project', 'Smartsheet', 'Azure DevOps', 'Rally', 'Power BI'] },
+    { group: 'Leadership', items: ['Executive reporting', 'Escalation management', 'Change control', 'Vendor governance', 'Mentoring', 'Influencing without authority'] },
     { group: 'Platforms', items: ['AWS', 'Azure', 'GCP', 'Kubernetes', 'Microservices', 'REST APIs', 'BSS / OSS'] },
     { group: 'AI', items: ['Claude Code', 'Agentic AI', 'RAG', 'Google Vertex AI', 'AWS Bedrock'] },
     { group: 'Compliance', items: ['GDPR', 'UAE PDPL', 'TDRA / TRA', 'PCI-DSS', 'HIPAA', 'VAPT'] },

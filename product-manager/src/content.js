@@ -31,7 +31,7 @@ export default {
   hero: {
     headline: 'Platform and AI products <em>that pay for themselves.</em>',
     sub:
-      'Technical product manager with 13+ years in SaaS and complex platforms. I started as a software engineer, so I turn customer needs and regulatory change into specs, schemas and API contracts engineers can build, then measure the result in revenue, retention and adoption.',
+      'Technical product manager with 13+ years across SaaS, AI and regulated platforms. I started as an engineer, so I write the spec, schema and API contract engineers can build, run discovery with C-level and government clients, and measure the result in revenue, retention and hours saved.',
     stats: [
       { value: '$12M+', label: 'ARR from a multi-tenant white-label SaaS platform for telcos, Project of the Year 2025', link: 'white-label-saas' },
       { value: '32%', label: 'retention uplift from an AI recommendation engine taken from discovery to production', link: 'ai-recommendations' },
@@ -40,7 +40,7 @@ export default {
   },
 
   snapshot: [
-    { h: 'Hiring me for', p: 'Technical Product Manager · AI Product Manager · Platform PM' },
+    { h: 'Hiring me for', p: 'Technical Product Manager · Senior Product Manager · AI Product Manager' },
     { h: 'Known for', p: 'B2B platforms, APIs and AI products in regulated, brownfield environments' },
     { h: 'Scale', p: '7 products · 30+ integrations · 700K+ devices · 380K MAU' },
     { h: 'Credentials', p: 'SAFe 6 POPM · IBM AI Product Manager · Gen AI for PM · AWS AI Bedrock · PMP' },
@@ -711,6 +711,9 @@ export default {
           { name: 'Business cases and value scoping', level: 5, years: '6+ yrs', evidence: '$4.2M CFO-approved investment at 4.1× ROI. $2.4M saved through build versus buy.', link: 'switch-tv' },
           { name: 'Pricing and go-to-market input', level: 4, years: '4+ yrs', evidence: '30+ pricing experiments lifted conversion 22%. Vodafone Qatar customer story.' },
           { name: 'User research and usability testing', level: 4, years: '6+ yrs', evidence: 'Customer interviews and usability tests, with the biggest funnel drop-offs fixed first.' },
+          { name: 'Product KPIs and outcome metrics', level: 5, years: '6+ yrs', evidence: 'Defined the metrics each product is judged on: $12M+ ARR, 32% retention uplift, feature adoption 40% to 75%, 2,280 hours a month saved.', link: 'white-label-saas' },
+          { name: 'Stakeholder alignment and influence', level: 5, years: '8+ yrs', evidence: 'Aligned engineering, legal, finance and three telco partners behind one roadmap. Won a $4.2M CFO-approved investment.', link: 'switch-tv' },
+          { name: 'Mobile and companion-app experience', level: 4, years: '6+ yrs', evidence: 'Companion app and set-top box journeys for 380K MAU, with the biggest funnel drop-offs fixed first.', link: 'android-tv-platform' },
         ],
       },
       {
@@ -753,6 +756,7 @@ export default {
           { name: 'Cloud and microservices', level: 4, years: '6+ yrs', evidence: 'Approved microservices architecture on AWS and Kubernetes for Switch TV.', link: 'switch-tv' },
           { name: 'Streaming and Android TV', level: 5, years: '6+ yrs', evidence: 'ABR, DRM, trickplay, catch-up, TVOD and addressable ads specified across 7 platform versions.', link: 'android-tv-platform' },
           { name: 'SQL and Python', level: 3, years: '10+ yrs', evidence: 'Started as a Java developer. Use SQL and Python for analysis and prototypes.' },
+          { name: 'Integration partnerships and onboarding', level: 5, years: '6+ yrs', evidence: 'Cut partner onboarding from 6 months to 3 weeks and integration support tickets 45% across 30+ integrations.', link: 'white-label-saas' },
         ],
       },
       {
@@ -782,6 +786,7 @@ export default {
     { group: 'Media and devices', items: ['Android TV', 'ABR streaming', 'Widevine DRM', 'TVOD', 'SSAI', 'EPG', 'Conviva'] },
     { group: 'Compliance', items: ['GDPR', 'UAE PDPL', 'PCI-DSS', 'HIPAA', 'FINRA', 'SOC 2 readiness', 'ISO 27001'] },
     { group: 'Tools', items: ['Jira', 'Aha!', 'Confluence', 'Figma', 'Miro', 'Postman', 'Power BI'] },
+    { group: 'Leadership', items: ['Stakeholder management', 'Go-to-market input', 'Partner onboarding', 'Product KPIs', 'Executive communication'] },
   ],
 
   backgroundKicker: '13+ years · engineer to product',
