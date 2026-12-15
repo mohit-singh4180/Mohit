@@ -55,12 +55,13 @@ jobs:
           sed -i 's/^          //' _site/index.html
           {
             echo '<?xml version="1.0" encoding="UTF-8"?>'
-            echo '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
-            for u in "" delivery-manager/ product-manager/ program-manager/; do
-              echo "<url><loc>$B/$u</loc><lastmod>$D</lastmod></url>"
+            echo '<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
+            for s in delivery-manager product-manager program-manager; do
+              echo "<sitemap><loc>$B/$s/sitemap.xml</loc><lastmod>$D</lastmod></sitemap>"
             done
-            echo '</urlset>'
+            echo '</sitemapindex>'
           } > _site/sitemap.xml
+          sed 's/<title>[^<]*<\/title>/<title>Page not found · Mohit Singh<\/title>/; s/<h1>Mohit Singh<\/h1>/<h1>Page not found<\/h1>/' _site/index.html > _site/404.html
           printf 'User-agent: *\nAllow: /\nSitemap: %s/sitemap.xml\n' "$B" > _site/robots.txt
           printf '# Mohit Singh\n> Senior technical delivery, project, product and program manager in Dubai, UAE. 13+ years.\n\n- [Delivery & Project Manager](%s/delivery-manager/)\n- [Technical & AI Product Manager](%s/product-manager/)\n- [Senior Technical Program Manager](%s/program-manager/)\n' "$B" "$B" "$B" > _site/llms.txt
       - uses: actions/upload-pages-artifact@v3

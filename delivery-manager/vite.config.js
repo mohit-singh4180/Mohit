@@ -2,8 +2,8 @@ import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 import seoPlugin from './seo-plugin.js';
 
-// base './' + HashRouter = works on GitHub Pages, Netlify, Vercel or any static host, at any path.
+// Served from /Mohit/delivery-manager/ on GitHub Pages. Change `base` if the site moves to another path or a custom domain.
 export default defineConfig({
   plugins: [react(), seoPlugin('delivery-manager')],
-  base: './',
+  base: '/Mohit/delivery-manager/',
 });
