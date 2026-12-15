@@ -32,6 +32,37 @@ jobs:
             (cd "$site" && npm ci && npm run build)
             cp -r "$site/dist" "_site/$site"
           done
+      - name: Add landing page, sitemap and discovery files
+        run: |
+          B=https://mohit-singh4180.github.io/Mohit
+          D=$(date -u +%F)
+          cat > _site/index.html <<HTML
+          <!doctype html>
+          <html lang="en"><head><meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+          <title>Mohit Singh · Technical Delivery, Project, Product and Program Manager, Dubai</title>
+          <meta name="description" content="Portfolios of Mohit Singh, a senior technical delivery, project, product and program manager in Dubai with 13+ years of experience." />
+          <link rel="canonical" href="$B/" />
+          <meta name="robots" content="index,follow" />
+          </head><body style="font-family:system-ui;max-width:640px;margin:10vh auto;padding:0 20px;line-height:1.6">
+          <h1>Mohit Singh</h1>
+          <p>Senior technical manager in Dubai, UAE, with 13+ years delivering platforms for telecom, government, aviation and banking. Choose the portfolio that matches the role:</p>
+          <ul>
+          <li><a href="$B/delivery-manager/">Senior Technical Delivery &amp; Project Manager</a></li>
+          <li><a href="$B/product-manager/">Technical &amp; AI Product Manager</a></li>
+          <li><a href="$B/program-manager/">Senior Technical Program Manager</a></li>
+          </ul></body></html>
+          HTML
+          sed -i 's/^          //' _site/index.html
+          {
+            echo '<?xml version="1.0" encoding="UTF-8"?>'
+            echo '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
+            for u in "" delivery-manager/ product-manager/ program-manager/; do
+              echo "<url><loc>$B/$u</loc><lastmod>$D</lastmod></url>"
+            done
+            echo '</urlset>'
+          } > _site/sitemap.xml
+          printf 'User-agent: *\nAllow: /\nSitemap: %s/sitemap.xml\n' "$B" > _site/robots.txt
+          printf '# Mohit Singh\n> Senior technical delivery, project, product and program manager in Dubai, UAE. 13+ years.\n\n- [Delivery & Project Manager](%s/delivery-manager/)\n- [Technical & AI Product Manager](%s/product-manager/)\n- [Senior Technical Program Manager](%s/program-manager/)\n' "$B" "$B" "$B" > _site/llms.txt
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site

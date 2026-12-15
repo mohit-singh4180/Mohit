@@ -15,6 +15,14 @@ export default {
     title: 'Mohit Singh · Technical Project & Delivery Manager',
     description:
       'Senior technical project and delivery manager in Dubai. $25M government contract delivered 3 weeks early, 40+ releases a year with zero failed deployments, $6M budget with zero overrun.',
+    keywords: ["Senior Technical Delivery Manager Dubai", "Technical Project Manager Dubai", "Senior Technical Project Manager UAE", "IT delivery manager", "release management", "vendor management", "SAFe", "PMP", "PMO", "Change Advisory Board", "major incident management", "telecom delivery manager", "government programme delivery"],
+    faq: [
+      { q: "Who is Mohit Singh?", a: "Mohit Singh is a senior technical project and delivery manager based in Dubai, UAE, with 13+ years delivering enterprise platforms for telecom operators, government clients, airlines and banks. He is PMP and SAFe 6 POPM certified." },
+      { q: "What has Mohit Singh delivered as a technical delivery manager?", a: "He delivered a $25M government contract 3 weeks early with a 9.6 / 10 client score across 8 quarterly milestones, ran 40+ production releases a year with zero failed deployments, and owned a $6M annual budget with zero overrun while cutting run costs 18%." },
+      { q: "How does Mohit Singh manage vendors and release risk?", a: "He governs 7 vendor workstreams with final technical solution authority, enforces SOWs and SLAs including vendor credits, and runs a Change Advisory Board that approved 96% of 200+ change requests. Every release has production-readiness checks, staged rollout and a tested rollback." },
+      { q: "Which certifications does Mohit Singh hold?", a: "PMP, SAFe 6 Product Owner / Product Manager, IBM AI Product Manager, AWS AI Bedrock Specialization and Oracle Certified Java Programmer, plus an MCA from GGSIP University." },
+      { q: "Is Mohit Singh open to new roles?", a: "Yes. He is open to senior technical project and delivery manager roles in the UAE and beyond, and is willing to relocate." },
+    ],
   },
 
   person: {
@@ -24,6 +32,7 @@ export default {
     location: 'Dubai, UAE',
     email: 'mohitt1989@gmail.com',
     linkedin: 'https://linkedin.com/in/2026mohitsingh',
+    github: 'https://github.com/mohit-singh4180',
     resumeUrl: './resume.pdf',
     photo: '',
   },

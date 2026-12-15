@@ -328,3 +328,5 @@ b>span{font:inherit!important;color:inherit!important;display:inline!important;m
 .skill-body p{color:var(--mute);font-size:16px;padding:0 4px 8px;max-width:760px}
 .skill-body .chev{display:inline-block;padding:0 4px 18px;font-size:15px}
 @media (max-width:700px){.skill-h{grid-template-columns:1fr auto 20px;row-gap:6px}.skill-years,.skill-level{display:none}.skill-group-h{flex-direction:column}.skill-avg{text-align:left}}
+
+.faq{max-width:760px;margin:0 auto}.faq details{border-bottom:1px solid var(--line,rgba(0,0,0,.12));padding:18px 0}.faq summary{cursor:pointer;font:600 19px var(--text);letter-spacing:-.01em}.faq p{margin:12px 0 0;color:var(--mute)}

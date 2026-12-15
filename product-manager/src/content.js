@@ -15,6 +15,14 @@ export default {
     title: 'Mohit Singh · Technical Product Manager',
     description:
       'Technical and AI product manager in Dubai. A $12M+ ARR white-label SaaS platform, an AI recommendation engine with 32% retention uplift, and AI workflows that save 2,280 hours a month.',
+    keywords: ["Technical Product Manager Dubai", "AI Product Manager UAE", "Senior Product Manager Dubai", "platform product manager", "B2B SaaS product manager", "API product manager", "recommendation engine product manager", "agentic AI product manager", "multi-tenant SaaS", "SAFe POPM"],
+    faq: [
+      { q: "Who is Mohit Singh?", a: "Mohit Singh is a technical and AI product manager in Dubai with 13+ years in SaaS and complex platforms. He started as a software engineer and is certified as a SAFe 6 POPM, IBM AI Product Manager and PMP." },
+      { q: "What products has Mohit Singh shipped?", a: "A multi-tenant white-label SaaS platform for telcos that reached $12M+ ARR and Project of the Year 2025, an AI recommendation engine with a 32% retention uplift, and an agentic content workflow that cut publishing from 48 hours to 18 minutes and saves 2,280 hours a month." },
+      { q: "What is Mohit Singh's technical depth as a product manager?", a: "He writes technical PRDs, data flows, schemas and API contracts across 30+ integrations (REST, SOAP, OAuth 2.0, JWT), has approved microservices architecture on AWS and Kubernetes, and uses SQL and Python for analysis and prototypes." },
+      { q: "Has Mohit Singh worked in regulated industries?", a: "Yes: GDPR and UAE PDPL across 6M+ users, PCI-DSS payments, FINRA banking, HIPAA healthcare, AML and KYC automation, and SOC 2 readiness. He secured 6 regulatory approvals 3 weeks ahead of deadline." },
+      { q: "Is Mohit Singh open to new roles?", a: "Yes. He is open to technical product manager and AI product manager roles in the UAE and beyond, and is willing to relocate." },
+    ],
   },
 
   person: {
@@ -24,6 +32,7 @@ export default {
     location: 'Dubai, UAE',
     email: 'mohitt1989@gmail.com',
     linkedin: 'https://linkedin.com/in/2026mohitsingh',
+    github: 'https://github.com/mohit-singh4180',
     resumeUrl: './resume.pdf',
     photo: '',
   },

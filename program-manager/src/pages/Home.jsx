@@ -263,6 +263,26 @@ function Background() {
   );
 }
 
+function Faq() {
+  const faq = c.seo.faq || [];
+  if (!faq.length) return null;
+  return (
+    <section className="sec" id="faq">
+      <div className="wrap">
+        <SectionHead title="Questions, answered." kicker="Quick answers" />
+        <div className="faq">
+          {faq.map((f) => (
+            <details key={f.q}>
+              <summary>{f.q}</summary>
+              <p>{f.a}</p>
+            </details>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
+
 export function Cta() {
   const { person, cta } = c;
   return (
@@ -294,6 +314,7 @@ export default function Home() {
       <Quotes />
       <Stack />
       <Background />
+      <Faq />
       <Cta />
     </>
   );

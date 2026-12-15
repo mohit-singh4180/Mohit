@@ -15,6 +15,14 @@ export default {
     title: 'Mohit Singh · Technical Program Manager',
     description:
       'Senior technical program manager in Dubai. A 7-product portfolio with 5 to 7 parallel projects, a B2B2C telco programme worth $12M+ ARR, and SAFe across 5 teams that cut cycle time 82%.',
+    keywords: ["Senior Technical Program Manager Dubai", "Technical Program Manager UAE", "programme manager Dubai", "portfolio manager", "SAFe program manager", "dependency management", "PMO set-up", "B2B2C telecom programme", "cross-functional programme delivery"],
+    faq: [
+      { q: "Who is Mohit Singh?", a: "Mohit Singh is a senior technical program manager in Dubai with 13+ years running technology programmes across teams, vendors, countries and companies. He is PMP and SAFe 6 POPM certified." },
+      { q: "What programmes has Mohit Singh run?", a: "A B2B2C programme joining Vodafone Qatar, Omantel and du that reached $12M+ ARR and Project of the Year 2025, SAFe PI planning across 5 engineering teams that cut cycle time 82%, and a portfolio of 7 products and 5 to 7 parallel projects run on an AI Program Manager tool he built." },
+      { q: "How does Mohit Singh manage cross-team dependencies?", a: "He maps dependencies across engineering, product, operations, legal, finance and partners, then escalates early with an impact analysis. He caught one cross-organisation dependency 6 weeks early, avoiding a 3-week launch delay." },
+      { q: "Which certifications does Mohit Singh hold?", a: "PMP, SAFe 6 Product Owner / Product Manager, IBM AI Product Manager and AWS AI Bedrock Specialization." },
+      { q: "Is Mohit Singh open to new roles?", a: "Yes. He is open to senior technical program manager roles in the UAE and beyond, and is willing to relocate." },
+    ],
   },
 
   person: {
@@ -24,6 +32,7 @@ export default {
     location: 'Dubai, UAE',
     email: 'mohitt1989@gmail.com',
     linkedin: 'https://linkedin.com/in/2026mohitsingh',
+    github: 'https://github.com/mohit-singh4180',
     resumeUrl: './resume.pdf',
     photo: '',
   },
