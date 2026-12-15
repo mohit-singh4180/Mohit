@@ -7,7 +7,7 @@
 const seq = (actors, steps, outcome) => ({ actors, steps, outcome });
 
 export default {
-  draft: true,
+  draft: false,
 
   theme: { accent: '#0071e3', pale: '#e8f1fc', paleInk: '#0058b0' },
 
