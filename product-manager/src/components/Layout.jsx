@@ -1,0 +1,53 @@
+import { Link, NavLink } from 'react-router-dom';
+import { motion, useScroll, useSpring } from 'motion/react';
+import content from '../content.js';
+
+const { person, draft } = content;
+
+export default function Layout({ children }) {
+  const { scrollYProgress } = useScroll();
+  const scaleX = useSpring(scrollYProgress, { stiffness: 200, damping: 40, restDelta: 0.001 });
+  return (
+    <>
+      <motion.div className="progress" style={{ scaleX }} aria-hidden="true" />
+      <a className="skiplink" href="#main">Skip to content</a>
+      {draft && (
+        <div className="draft" role="note">
+          <div className="wrap">
+            Draft preview. Details marked CONFIRM in <code>src/content.js</code> need your check. Set <code>draft: false</code> to hide this bar.
+          </div>
+        </div>
+      )}
+      <header className="nav">
+        <div className="wrap">
+          <Link to="/" className="wordmark" aria-label={`${person.name}, home`}>
+            {person.name}<span>.</span>
+          </Link>
+          <nav className="links" aria-label="Primary">
+            <Link to="/#work">Work</Link>
+            <Link to="/#approach" className="hide-sm">Approach</Link>
+            <NavLink to="/skills">Skills</NavLink>
+            <Link to="/#playbooks" className="hide-sm">Playbooks</Link>
+            <Link to="/#background" className="hide-sm">Background</Link>
+            {person.resumeUrl && <a href={person.resumeUrl} className="hide-sm" target="_blank" rel="noreferrer">Résumé</a>}
+            <Link to="/#contact" className="pillnav">Contact</Link>
+          </nav>
+        </div>
+      </header>
+      <main id="main">{children}</main>
+      <footer className="foot">
+        <div className="wrap">
+          <span>© {new Date().getFullYear()} {person.name} · {person.role} · {person.location}</span>
+          <span className="foot-links">
+            <Link to="/#work">Work</Link>
+            <Link to="/skills">Skills</Link>
+            <Link to="/#playbooks">Playbooks</Link>
+            {person.resumeUrl && <a href={person.resumeUrl}>Résumé</a>}
+            {person.email && <a href={`mailto:${person.email}`}>{person.email}</a>}
+            {person.linkedin && <a href={person.linkedin} target="_blank" rel="noreferrer">LinkedIn</a>}
+          </span>
+        </div>
+      </footer>
+    </>
+  );
+}

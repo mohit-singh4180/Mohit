@@ -1,0 +1,44 @@
+# Before you publish: checks for Mohit
+
+All three sites are built only from your résumés. A few things need your decision before
+you set `draft: false` in each site's `src/content.js`, which removes the yellow draft bar.
+
+## 1. Numbers that differ between your résumés
+
+A hiring manager who reads your résumé and your portfolio side by side will notice these.
+Pick one version of each and use it everywhere: résumés, LinkedIn and these sites.
+
+| Fact | Version A | Version B | Used on the sites |
+|---|---|---|---|
+| OSN partner onboarding | 6 months → 3 weeks (TPM, Program, Field AI PM) | 9 → 3 months, 67% (Systems Delivery, Sr Technical Manager IT, OSN STB) | 6 months → 3 weeks |
+| Recommendation engine revenue | AED 14.8M (TPM, Field AI PM) | $15M incremental (OSN STB, Systems Delivery, AI CS PM) | $15M (Product site only) |
+| OSN team size | 21-person team across 3 countries | 35-person distributed team (Dubai · India · Hungary) | 21 people, 3 countries |
+| Switch TV architecture | 12 microservices (TPM, OSN STB) | 50+ microservices (Systems Delivery, Sr Technical Manager IT) | "Microservices", no count |
+| OSN scope changes | 14 (Program, IT Service Delivery) | 25+ (OSN STB) | 14 |
+| Revenue headline | $12M+ ARR (white-label SaaS) | $86M B2B2C telco revenue (OSN STB) | $12M+ ARR |
+| LinkedIn URL | linkedin.com/in/2026mohitsingh | linkedin.com/in/mohit-singh-15288167 (OSN STB) | 2026mohitsingh |
+| GitHub | github.com/mohit-singh4180 | github.com/mohitsingh4180 | mohit-singh4180 |
+
+## 2. Things only you can add
+
+- **Quotes.** Two or three short, specific quotes from a sponsor, a partner and an engineering
+  lead. This is the most persuasive section a portfolio can have. Add them to `quotes: []` in each
+  `content.js`. The section appears automatically once it has entries.
+- **Photo.** Put `headshot.jpg` in each site's `public/` folder and set `photo: './headshot.jpg'`.
+- **Skill ratings.** On each Skills page, the ratings are my reading of the evidence in your
+  résumés. Adjust any `level` (1–5) you disagree with.
+- **"The hard call" paragraphs.** Each comes from a résumé bullet (the 2-week recommendation
+  hold, the 6-week early escalation, the 2-hour rollback, the CDN incident). A few add one
+  sentence of framing. Read each case study once and adjust wording you wouldn't say in an interview.
+- **Email on a public page.** Your Gmail address is shown on the sites, as on your résumés.
+  Change `person.email` if you prefer a different address publicly.
+
+## 3. Which résumé each site links to
+
+| Site | `public/resume.pdf` is |
+|---|---|
+| delivery-manager | Mohit_Singh_Resume_Project_Manager.pdf |
+| product-manager | Mohit_Singh_Resume_Technical_Product_Manager.pdf |
+| program-manager | Mohit_Singh_Resume_Program_Project_Manager.pdf |
+
+Replace a file whenever you update that résumé.

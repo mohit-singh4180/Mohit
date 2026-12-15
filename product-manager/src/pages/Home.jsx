@@ -1,0 +1,300 @@
+import { Link } from 'react-router-dom';
+import { motion } from 'motion/react';
+import content from '../content.js';
+import { Flow, Kpis } from '../components/Figures.jsx';
+import { AnimatedNumber, item, Reveal, Stagger } from '../components/Motion.jsx';
+
+const c = content;
+const MLink = motion.create(Link);
+
+function SectionHead({ title, kicker, intro }) {
+  return (
+    <>
+      <Reveal className="sec-h">
+        <h2>{title}</h2>
+        {kicker && <span className="mono">{kicker}</span>}
+      </Reveal>
+      {intro && <Reveal as="p" className="sec-intro" delay={0.08}>{intro}</Reveal>}
+    </>
+  );
+}
+
+function Hero() {
+  const { person, hero } = c;
+  return (
+    <section className="hero" id="top">
+      <div className="wrap">
+        <Reveal>
+          <div className="who">
+            <div className="avatar">{person.photo ? <img src={person.photo} alt="" /> : person.initials}</div>
+            <div><b>{person.name}</b><span>{person.role} · {person.location}</span></div>
+          </div>
+          <h1 dangerouslySetInnerHTML={{ __html: hero.headline }} />
+          <p className="sub">{hero.sub}</p>
+          <div className="btns center">
+            <a className="btn" href="#work">See the work</a>
+            <Link className="chev" to="/skills">Skills and ratings</Link>
+            {person.resumeUrl && <a className="chev" href={person.resumeUrl} target="_blank" rel="noreferrer">Download résumé</a>}
+            <a className="chev" href="#contact">Get in touch</a>
+          </div>
+        </Reveal>
+        <Stagger className="bento" gap={0.1}>
+          {hero.stats.map((s) => {
+            const inner = (<><b><AnimatedNumber value={s.value} /></b><span>{s.label}</span>{s.link && <em className="tile-more">See how</em>}</>);
+            return s.link
+              ? <MLink className="tile link" key={s.label} variants={item} to={`/work/${s.link}`} whileHover={{ y: -4 }}>{inner}</MLink>
+              : <motion.div className="tile" key={s.label} variants={item}>{inner}</motion.div>;
+          })}
+        </Stagger>
+      </div>
+    </section>
+  );
+}
+
+function Snapshot() {
+  return (
+    <section className="wrap wide" style={{ paddingTop: 'clamp(56px,7vw,90px)' }} aria-label="At a glance">
+      <Stagger className="snap">
+        {c.snapshot.map((s) => (
+          <motion.div key={s.h} variants={item}><h4>{s.h}</h4><p>{s.p}</p></motion.div>
+        ))}
+      </Stagger>
+    </section>
+  );
+}
+
+function Roadmap() {
+  const r = c.roadmap;
+  return (
+    <section className="sec" id="approach">
+      <div className="wrap wide">
+        <SectionHead title={r.title} kicker={r.kicker} intro={r.intro} />
+        <Stagger className="road" gap={0.08}>
+          {r.items.map((it, i) => (
+            <motion.div className="road-item" key={it.title} variants={item}>
+              <div>
+                <div className="road-n">{String(i + 1).padStart(2, '0')}</div>
+                <h3>{it.title}</h3>
+                <p className="gap"><b>The gap</b>{it.gap}</p>
+              </div>
+              <ul>{it.did.map((d) => <li key={d}>{d}</li>)}</ul>
+              <div className="road-m">
+                {it.metrics.map((m) => <div key={m.l}><b><AnimatedNumber value={m.v} /></b><span>{m.l}</span></div>)}
+                {it.link && <Link className="chev" to={`/work/${it.link}`}>Read the case study</Link>}
+              </div>
+            </motion.div>
+          ))}
+        </Stagger>
+      </div>
+    </section>
+  );
+}
+
+function Work() {
+  return (
+    <section className="sec" id="work">
+      <div className="wrap wide">
+        <SectionHead title={c.workTitle} kicker={`${c.work.length} case studies · ${c.workKicker}`} intro={c.workIntro} />
+        <div className="work">
+          {c.work.map((w) => (
+            <Reveal as="article" className="wcard" key={w.slug}>
+              <div className="wfig">
+                <Flow steps={w.flow} />
+                <p className="figlabel">{w.code} · how it ran</p>
+              </div>
+              <div className="wbody">
+                <span className="eyebrow">{w.code} · {w.tags.join(' · ')}</span>
+                <h3>{w.title}</h3>
+                <p>{w.card}</p>
+                <Kpis items={w.kpis.slice(0, 4)} />
+                <Link className="more" to={`/work/${w.slug}`}>Read the case study</Link>
+              </div>
+            </Reveal>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
+
+function Highlights() {
+  const h = c.highlights;
+  if (!h) return null;
+  return (
+    <section className="sec" id={h.id || 'highlights'}>
+      <div className="wrap wide">
+        <SectionHead title={h.title} kicker={h.kicker} intro={h.intro} />
+        <Stagger className="hl">
+          {h.items.map((it) => (
+            <motion.div className="hl-tile" key={it.title} variants={item}>
+              <b><AnimatedNumber value={it.v} /></b>
+              <h3>{it.title}</h3>
+              <p>{it.body}</p>
+              {it.where && <span className="hl-where">{it.where}</span>}
+              {it.link && <Link className="chev" to={`/work/${it.link}`}>Read the case study</Link>}
+            </motion.div>
+          ))}
+        </Stagger>
+      </div>
+    </section>
+  );
+}
+
+function Builds() {
+  const b = c.builds;
+  if (!b) return null;
+  return (
+    <section className="sec" id="builds">
+      <div className="wrap wide">
+        <SectionHead title={b.title} kicker={b.kicker} intro={b.intro} />
+        <Stagger className="builds">
+          {b.items.map((it) => (
+            <motion.div className="build" key={it.name} variants={item}>
+              <span className="tag">{it.tag}</span>
+              <h3>{it.name}</h3>
+              <p>{it.body}</p>
+              <div className="chips">{it.stack.map((x) => <span className="chip" key={x}>{x}</span>)}</div>
+              {it.url && <a className="chev" href={it.url} target="_blank" rel="noreferrer">{it.urlLabel || 'Visit'}</a>}
+            </motion.div>
+          ))}
+        </Stagger>
+        {b.github && <p style={{ textAlign: 'center', marginTop: 32 }}><a className="chev" href={b.github} target="_blank" rel="noreferrer">See the code on GitHub</a></p>}
+      </div>
+    </section>
+  );
+}
+
+function Principles() {
+  const p = c.principles;
+  return (
+    <section className="sec" id="principles">
+      <div className="wrap wide">
+        <SectionHead title={p.title} kicker={p.kicker} intro={p.intro} />
+        <Stagger className="princ">
+          {p.items.map((it) => (
+            <motion.div key={it.title} variants={item}>
+              <span className="eyebrow">{it.tag}</span>
+              <h3>{it.title}</h3>
+              <p>{it.body}</p>
+            </motion.div>
+          ))}
+        </Stagger>
+      </div>
+    </section>
+  );
+}
+
+function Playbooks() {
+  return (
+    <section className="sec" id="playbooks">
+      <div className="wrap wide">
+        <SectionHead title={c.playbookTitle} kicker={`${c.playbooks.length} playbooks`} intro={c.playbookIntro} />
+        <Stagger className="cards">
+          {c.playbooks.map((p) => (
+            <MLink className="card" to={`/playbook/${p.slug}`} key={p.slug} variants={item} whileHover={{ y: -4 }}>
+              <span className="tag">{p.tag}</span>
+              <h3>{p.title}</h3>
+              <p>{p.hook}</p>
+              <span className="more">Read the playbook</span>
+            </MLink>
+          ))}
+        </Stagger>
+      </div>
+    </section>
+  );
+}
+
+function Quotes() {
+  if (!c.quotes?.length) return null;
+  return (
+    <section className="sec" id="quotes">
+      <div className="wrap wide">
+        <SectionHead title="What people say." />
+        <Stagger className="quotes">
+          {c.quotes.map((q) => (
+            <motion.blockquote className="quote" key={q.who} variants={item}>
+              <p>“{q.text}”</p>
+              <span><b>{q.who}</b> · {q.title}</span>
+            </motion.blockquote>
+          ))}
+        </Stagger>
+      </div>
+    </section>
+  );
+}
+
+function Stack() {
+  const total = c.stack.reduce((n, g) => n + g.items.length, 0);
+  return (
+    <section className="sec" id="toolkit">
+      <div className="wrap wide">
+        <SectionHead title="The toolkit." kicker={`${total} tools and frameworks · ${c.stack.length} disciplines`} />
+        <p style={{ textAlign: 'center', marginTop: 8 }}><Link className="chev" to="/skills">See every skill rated, with evidence</Link></p>
+        <Stagger className="stack" style={{ marginTop: 48 }}>
+          {c.stack.map((g) => (
+            <motion.div key={g.group} variants={item}>
+              <h3><span>{g.group}</span><span>{g.items.length}</span></h3>
+              <div className="chips">{g.items.map((i) => <span className="chip" key={i}>{i}</span>)}</div>
+            </motion.div>
+          ))}
+        </Stagger>
+      </div>
+    </section>
+  );
+}
+
+function Background() {
+  return (
+    <section className="sec" id="background">
+      <div className="wrap">
+        <SectionHead title="Background." kicker={c.backgroundKicker} intro={c.backgroundIntro} />
+        <Stagger className="tl">
+          {c.timeline.map((t) => (
+            <motion.div className="tl-row" key={t.org + t.when} variants={item}>
+              <div className="mono">{t.when}</div>
+              <div><h3>{t.org}</h3><div className="r">{t.role}</div><p>{t.body}</p></div>
+            </motion.div>
+          ))}
+        </Stagger>
+        <div className="certs">{c.certs.map((x) => <span className="tag" key={x}>{x}</span>)}</div>
+        <p style={{ textAlign: 'center', marginTop: 24 }}><Link className="chev" to="/skills">See skills and ratings</Link></p>
+      </div>
+    </section>
+  );
+}
+
+export function Cta() {
+  const { person, cta } = c;
+  return (
+    <section className="cta" id="contact">
+      <div className="wrap">
+        <Reveal as="h2">{cta.title}</Reveal>
+        <Reveal as="p" delay={0.1}>{cta.body}</Reveal>
+        <div className="btns">
+          {person.email && <a className="btn" href={`mailto:${person.email}`}>Email me</a>}
+          {person.linkedin && <a className="btn line" href={person.linkedin}>LinkedIn</a>}
+          {person.resumeUrl && <a className="btn line" href={person.resumeUrl}>Résumé (PDF)</a>}
+        </div>
+      </div>
+    </section>
+  );
+}
+
+export default function Home() {
+  return (
+    <>
+      <Hero />
+      <Snapshot />
+      <Roadmap />
+      <Work />
+      <Highlights />
+      <Principles />
+      <Builds />
+      <Playbooks />
+      <Quotes />
+      <Stack />
+      <Background />
+      <Cta />
+    </>
+  );
+}
