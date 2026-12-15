@@ -8,6 +8,8 @@ import content from './src/content.js';
 const ORIGIN = 'https://mohit-singh4180.github.io';
 const esc = (s = '') => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const plain = (s = '') => String(s).replace(/<[^>]+>/g, '');
+// The static copy is for crawlers and no-JS readers. Hide it while the app loads so there is no unstyled flash.
+const HIDE = '<style>#static-content{visibility:hidden}</style><noscript><style>#static-content{visibility:visible}</style></noscript>';
 const li = (a) => a.map((x) => `<li>${x}</li>`).join('');
 
 export default function seoPlugin(slug) {
@@ -130,7 +132,7 @@ export default function seoPlugin(slug) {
       return html
         .replace(/<title>[^<]*<\/title>/, `<title>${esc(seo.title)}</title>`)
         .replace(/<meta name="description" content="[^"]*" \/>/, `<meta name="description" content="${esc(seo.description)}" />`)
-        .replace('</head>', `    ${metaTags(home, seo.title, seo.description, 'profile')}\n    ${ld(homeGraph())}\n  </head>`)
+        .replace('</head>', `    ${metaTags(home, seo.title, seo.description, 'profile')}\n    ${ld(homeGraph())}\n    ${HIDE}\n  </head>`)
         .replace('<div id="root"></div>', `<div id="root">${homeBody()}</div>`);
     },
     closeBundle() {
