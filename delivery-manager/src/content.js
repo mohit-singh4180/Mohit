@@ -808,6 +808,7 @@ export default {
           { name: 'Multi-tenant SaaS delivery', level: 4, years: '4+ yrs', evidence: 'Delivered a white-label telco platform to $12M+ ARR and cut partner onboarding from 6 months to 3 weeks.', link: 'government-contract' },
           { name: 'Android TV and STB platforms', level: 5, years: '4+ yrs', evidence: 'Debugged devices over ADB and shipped 7 platform versions to 700K+ devices.', link: 'android-stb-platform' },
           { name: 'Java and SQL', level: 5, years: '5+ yrs', evidence: 'Started as a Java developer. SQL optimisation cut latency 93% (30 seconds to 2).' },
+          { name: 'Mobile apps (Android and iOS)', level: 5, years: '8+ yrs', evidence: 'Delivered mobile apps on Android and iOS: 40+ releases a year across mobile, web and firmware with zero failed deployments.', link: 'release-governance' },
         ],
       },
       {
