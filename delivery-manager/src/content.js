@@ -66,6 +66,7 @@ export default {
       {
         title: 'A plan people can execute',
         gap: 'Contracts arrive as long statements of work. Teams need milestones, owners and dates.',
+        why: 'Nothing else holds without dates and owners. A contract nobody can execute turns every other discipline into guesswork.',
         did: [
           'Turned a 120-page SOW into an executable plan for a 21-person team across 3 countries',
           'Project charters, WBS, critical path, RACI and integrated release schedules',
@@ -80,6 +81,7 @@ export default {
       {
         title: 'Vendors held to their commitments',
         gap: 'Seven vendor workstreams, each reporting green on its own piece.',
+        why: 'With seven vendors, one late vendor stops everyone. Commitments had to be written down and enforced before any date could be trusted.',
         did: [
           'Governed 7 vendor workstreams with final technical solution authority',
           'SOWs, POs, invoices and SLAs enforced, including vendor credits',
@@ -94,6 +96,7 @@ export default {
       {
         title: 'Releases that don’t fail',
         gap: 'Every change to a live platform risks hundreds of thousands of users.',
+        why: 'Once the plan and vendors were under control, the biggest remaining risk was changing a live platform used by hundreds of thousands of people.',
         did: [
           'Change Advisory Board governance adopted organisation-wide',
           'Production-readiness checks, staged rollouts and tested rollback on every release',
@@ -108,6 +111,7 @@ export default {
       {
         title: 'Operations you can see',
         gap: 'Incidents were found by customers before they were found by the team.',
+        why: 'You can’t enforce an SLA or claim a vendor credit without evidence. Monitoring turns every incident into a fact instead of an argument.',
         did: [
           'Observability stack across Datadog, Conviva, CleverTap and Firebase',
           'Health KPIs, alerting and escalation paths for a 700K+ device fleet',
@@ -122,6 +126,7 @@ export default {
       {
         title: 'Budgets that hold',
         gap: 'Scope changes arrive every month. The budget doesn’t grow with them.',
+        why: 'Every scope change has a cost. Without cost tracking through SOWs, POs and invoices, a date can only be protected by overspending.',
         did: [
           'Business cases to the C-suite that secured a $6M annual budget',
           'Cost tracking through SOWs, POs and invoices',
@@ -564,6 +569,32 @@ export default {
       playbook: 'definition-of-done',
     },
   ],
+
+  wont: {
+    id: 'wont',
+    title: 'What I won’t do.',
+    kicker: 'Five rules, on purpose',
+    intro: 'The fastest way to lose a programme is to protect the report instead of the plan. These are the habits I refuse.',
+    items: [
+      { n: '01', title: 'Report green when it’s amber.', body: 'Red early beats green late. A red flag in week two is a decision. In week twenty it’s a crisis.' },
+      { n: '02', title: 'Release without a rollback.', body: 'If we haven’t proven we can undo it, we’re not ready to do it. That is how 40+ releases a year stayed at zero failed deployments.' },
+      { n: '03', title: 'Settle vendor disputes on opinion.', body: 'I pull the logs and bring the data. Disputes take hours, not weeks, and SLA credits get enforced.' },
+      { n: '04', title: 'Absorb scope silently.', body: 'Trade-offs happen in the open with the sponsor. 14 scope changes absorbed, no budget overrun.' },
+      { n: '05', title: 'Escalate without a number.', body: 'Bad news goes up with an impact analysis and an ask attached, so leaders can decide, not just worry.' },
+    ],
+  },
+
+  first90: {
+    id: 'first-90',
+    title: 'My first 90 days.',
+    kicker: 'How I’d start on your programme',
+    intro: 'The same sequence I used when I took over a seven-product portfolio at OSN.',
+    phases: [
+      { days: 'Days 1–30', name: 'Baseline', points: ['Read the contract, plan, RAID log and vendor SOWs', 'Review release history, incidents and SLA performance', 'Meet sponsors, engineering leads and every vendor', 'Agree what “done” means'], out: 'One honest status and a ranked risk register.' },
+      { days: 'Days 31–60', name: 'Install the rhythm', points: ['Weekly status and RAID review, with a steering cadence for leadership', 'Change Advisory Board and a shared Definition of Done', 'Escalation paths with owners and response times', 'Re-baselined plan with named owners and dates'], out: 'A delivery cadence every team and vendor follows.' },
+      { days: 'Days 61–90', name: 'Prove it', points: ['Push a release through readiness checks and a tested rollback', 'Dashboards for delivery, release and incident health', 'Vendor scorecards tied to SLAs and credits', 'Hand the habits to the team so they outlast me'], out: 'A measured release and a team that runs the cadence itself.' },
+    ],
+  },
 
   highlights: {
     id: 'recoveries',

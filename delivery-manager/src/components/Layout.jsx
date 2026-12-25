@@ -1,8 +1,24 @@
 import { Link, NavLink } from 'react-router-dom';
+import { useEffect, useState } from 'react';
 import { motion, useScroll, useSpring } from 'motion/react';
 import content from '../content.js';
 
 const { person, draft } = content;
+
+function ThemeToggle() {
+  const [theme, setTheme] = useState(() => document.documentElement.dataset.theme || 'light');
+  useEffect(() => {
+    document.documentElement.dataset.theme = theme;
+    try { localStorage.setItem('theme', theme); } catch { /* storage may be blocked */ }
+  }, [theme]);
+  const dark = theme === 'dark';
+  return (
+    <button type="button" className="theme-btn" aria-label={dark ? 'Switch to light mode' : 'Switch to dark mode'}
+      onClick={() => setTheme(dark ? 'light' : 'dark')}>
+      <span aria-hidden="true">{dark ? '☀' : '☾'}</span>
+    </button>
+  );
+}
 
 export default function Layout({ children }) {
   const { scrollYProgress } = useScroll();
@@ -26,11 +42,13 @@ export default function Layout({ children }) {
           <nav className="links" aria-label="Primary">
             <Link to="/#work">Work</Link>
             <Link to="/#approach" className="hide-sm">Approach</Link>
+            <Link to="/#first-90" className="hide-sm">First 90 days</Link>
             <NavLink to="/skills">Skills</NavLink>
             <Link to="/#playbooks" className="hide-sm">Playbooks</Link>
             <Link to="/#background" className="hide-sm">Background</Link>
             {person.resumeUrl && <a href={person.resumeUrl} className="hide-sm" target="_blank" rel="noreferrer">Résumé</a>}
             <Link to="/#contact" className="pillnav">Contact</Link>
+            <ThemeToggle />
           </nav>
         </div>
       </header>
