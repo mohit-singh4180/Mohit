@@ -174,6 +174,31 @@ function AiPhases() {
   );
 }
 
+function AiLabTeaser() {
+  const a = c.aiLab;
+  if (!a) return null;
+  return (
+    <section className="sec" id={a.id}>
+      <div className="wrap wide">
+        <SectionHead title={a.title} kicker={a.kicker} intro={a.intro} />
+        <Stagger className="labgrid mini" gap={0.05}>
+          {a.projects.map((p, i) => (
+            <motion.div key={p.slug} variants={item}>
+              <Link className="labmini" to={`/ai-lab/${p.slug}`}>
+                <span className="mono">L/{String(i + 1).padStart(2, '0')} · {p.tag}</span>
+                <b>{p.name}</b>
+                <span>{p.headline}</span>
+                <em className="mono">{p.status}</em>
+              </Link>
+            </motion.div>
+          ))}
+        </Stagger>
+        <p style={{ textAlign: 'center', marginTop: 28 }}><Link className="btn" to="/ai-lab">Open the AI Lab</Link></p>
+      </div>
+    </section>
+  );
+}
+
 function Wont() {
   const w = c.wont;
   if (!w) return null;
@@ -417,6 +442,7 @@ export default function Home() {
       <Roadmap />
       <Work />
       <AiPhases />
+      <AiLabTeaser />
       <Wont />
       <First90 />
       <Highlights />

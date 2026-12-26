@@ -88,6 +88,33 @@ export default function seoPlugin(slug) {
     });
   }
 
+  if (c.aiLab) {
+    const lab = c.aiLab;
+    routes.push({
+      path: 'ai-lab/', type: 'ai-lab', headline: `AI Lab of ${person.name}`, keywords: [...(seo.keywords || []), ...lab.projects.map((x) => x.name)],
+      title: `AI Lab: ${lab.projects.length} AI projects | ${person.name}`, description: clip(`${lab.intro} ${lab.projects.map((x) => x.name).join(', ')}.`, 300),
+      body: `<main id="static-content"><p><a href="${home}">${esc(person.name)}, ${esc(person.role)}</a></p><h1>${esc(lab.title)}</h1><p>${esc(lab.intro)}</p>
+        <ul>${li(lab.projects.map((x) => `<a href="${home}ai-lab/${x.slug}/"><strong>${esc(x.name)}</strong></a> (${esc(x.tag)}): ${esc(x.headline)}`))}</ul></main>`,
+    });
+    for (const x of lab.projects) {
+      const qa = [
+        { q: `What is ${x.name}?`, a: `${x.headline} ${x.resolution}` },
+        { q: `What problem does ${x.name} solve?`, a: x.problem },
+        { q: `What AI technology does ${x.name} use?`, a: `${x.tech.join('; ')}.` },
+      ];
+      routes.push({
+        path: `ai-lab/${x.slug}/`, type: 'case', headline: `${x.name}: ${x.headline}`, keywords: [...(seo.keywords || []), x.name, x.tag, ...x.stack], faq: qa,
+        title: `${x.name}: ${plain(x.headline).replace(/\.$/, '')} | ${person.name}`, description: clip(`${x.headline} ${x.resolution}`, 300),
+        body: `<main id="static-content"><p><a href="${home}ai-lab/">AI Lab</a> · <a href="${home}">${esc(person.name)}, ${esc(person.role)}</a></p><h1>${esc(x.name)}</h1><p>${esc(x.headline)}</p>
+          <h2>${esc(lab.lens)}</h2><p>${esc(x.story)}</p><h2>The problem</h2><p>${esc(x.problem)}</p><h2>The resolution</h2><p>${esc(x.resolution)}</p>
+          <h2>AI technology used</h2><ul>${li(x.tech.map(esc))}</ul><p>Stack: ${esc(x.stack.join(', '))}</p>
+          <h2>Features and sub-features</h2>${x.features.map((g) => `<h3>${esc(g.name)}</h3><ul>${li(g.items.map(esc))}</ul>`).join('')}
+          <h2>Workflow</h2><ol>${li(x.flow.map((f) => `<strong>${esc(f.label)}</strong>: ${esc(f.sub)}`))}</ol>
+          <h2>Quick answers</h2>${qa.map((f) => `<h3>${esc(f.q)}</h3><p>${esc(f.a)}</p>`).join('')}</main>`,
+      });
+    }
+  }
+
   const homeBody = () => `
       <main id="static-content">
         <h1>${esc(person.name)}: ${esc(headTitles)} in Dubai</h1>
@@ -96,6 +123,7 @@ export default function seoPlugin(slug) {
         <h2>Case studies</h2>
         <ul>${li((c.work || []).map((w) => `<a href="${home}work/${w.slug}/"><strong>${esc(w.title)}</strong></a> ${esc(w.card)}`))}</ul>
         ${c.aiPhases ? `<h2>${esc(c.aiPhases.title)}</h2><p>${esc(c.aiPhases.intro)}</p><ul>${li(c.aiPhases.phases.map((p) => `<strong>${esc(p.phase)}</strong>: ${esc(p.body)} (${esc(p.tools.join(', '))})`))}</ul>` : ''}
+        ${c.aiLab ? `<h2>${esc(c.aiLab.title)}</h2><p>${esc(c.aiLab.intro)}</p><ul>${li(c.aiLab.projects.map((x) => `<a href="${home}ai-lab/${x.slug}/"><strong>${esc(x.name)}</strong></a>: ${esc(x.headline)}`))}</ul>` : ''}
         <h2>Skills</h2>
         ${(c.skills?.groups || []).map((g) => `<h3>${esc(g.name)}</h3><p>${esc(g.items.map((i) => i.name).join(', '))}</p>`).join('')}
         <p><a href="${home}skills/">Skills and ratings</a></p>
@@ -111,7 +139,7 @@ export default function seoPlugin(slug) {
   const routeGraph = (r) => {
     const url = `${home}${r.path}`;
     const g = [
-      { '@type': r.type === 'skills' ? 'WebPage' : 'Article', '@id': `${url}#page`, url, headline: r.headline, description: r.description, inLanguage: 'en',
+      { '@type': (r.type === 'skills' || r.type === 'ai-lab') ? 'WebPage' : 'Article', '@id': `${url}#page`, url, headline: r.headline, description: r.description, inLanguage: 'en',
         dateModified: today, isAccessibleForFree: true, keywords: (r.keywords || []).join(', '),
         author: { '@type': 'Person', '@id': `${home}#person`, name: person.name, url: home },
         publisher: { '@id': `${home}#person` }, image: `${home}headshot.jpg`, isPartOf: { '@id': `${home}#site` },
@@ -179,6 +207,7 @@ export default function seoPlugin(slug) {
       if (w.decisionTable?.call) L.push(`- The call: ${w.decisionTable.call}`);
       if (w.results) L.push('- Results:', ...w.results.map((r) => `  - ${r}`));
     }
+    if (c.aiLab) { L.push('', '## AI Lab'); for (const x of c.aiLab.projects) L.push('', `### ${x.name} (${x.tag})`, `URL: ${home}ai-lab/${x.slug}/`, x.headline, `- Problem: ${x.problem}`, `- Resolution: ${x.resolution}`, `- AI technology: ${x.tech.join('; ')}`, `- Features: ${x.features.map((g) => `${g.name} (${g.items.join(', ')})`).join('; ')}`); }
     L.push('', '## Skills');
     for (const g of c.skills?.groups || []) L.push(`- ${g.name}: ${g.items.map((i) => i.name).join(', ')}`);
     L.push('', '## Frequently asked questions', ...faq.flatMap((f) => [`**${f.q}**`, f.a, '']));

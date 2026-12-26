@@ -1316,6 +1316,1235 @@ export default {
     ],
   },
 
+  aiLab: {
+    id: 'ai-lab',
+    title: 'AI Lab.',
+    kicker: '8 things I built with AI',
+    lens: "As a programme manager",
+    intro: "Each project below is a programme in miniature: several moving parts, dependencies between them and a cadence that keeps them in step. I describe how I would run it.",
+    projects: [
+      {
+        "slug": "devta",
+        "name": "Devta",
+        "tag": "Agentic delivery",
+        "status": "Working platform, v1.0.52",
+        "headline": "An AI engineering team that delivers features from requirement to production.",
+        "problem": "Software delivery loses time between roles: requirements are vague, specs drift from code, QA and documentation trail behind, and nobody sees the whole pipeline. AI coding tools help one person write code but do not run delivery.",
+        "resolution": "Devta orchestrates a team of six AI roles (TPM, enterprise architect, solution architect, lead QA, documentation, toolsmith) through a 9-phase pipeline: intake, clarify, spec, design, spec approval, implement, validate, document, release approval, deploy, close. Humans approve two gates with full context. Progress streams live, and only the TPM role talks to the user.",
+        "tech": [
+          "Claude API (Sonnet for spec, design, implement and validate; Haiku for docs and team sizing)",
+          "Spec-driven development",
+          "Multi-agent orchestration with a phase state machine",
+          "Human-in-the-loop approval gates",
+          "Persistent memory per ticket",
+          "Live observability over server-sent events"
+        ],
+        "stack": [
+          "Node.js",
+          "Express",
+          "PostgreSQL",
+          "React 19",
+          "TanStack Router",
+          "Docker Compose",
+          "Kroki diagrams"
+        ],
+        "flow": [
+          {
+            "label": "Intake and clarify",
+            "sub": "TPM turns a requirement into questions"
+          },
+          {
+            "label": "Spec and design",
+            "sub": "Architects write the spec, ADRs and API contracts"
+          },
+          {
+            "label": "Approve spec",
+            "sub": "Human gate with full context"
+          },
+          {
+            "label": "Implement and validate",
+            "sub": "Code, tests, defect triage"
+          },
+          {
+            "label": "Document, approve, deploy",
+            "sub": "Release notes, human gate, release"
+          }
+        ],
+        "features": [
+          {
+            "name": "Mission Control",
+            "items": [
+              "Live phase stepper",
+              "Task breakdown",
+              "Hierarchical timeline",
+              "5-second live polling"
+            ]
+          },
+          {
+            "name": "Portfolio and team",
+            "items": [
+              "Project cards with active tickets",
+              "Role-count team sizing recommended by a fast model",
+              "Spin-up progress"
+            ]
+          },
+          {
+            "name": "Governance",
+            "items": [
+              "Spec and release approval gates",
+              "Version-stamped spec, design, handoff, test report and release notes",
+              "Decisions page with full-context artefacts"
+            ]
+          },
+          {
+            "name": "Platform",
+            "items": [
+              "Per-role model settings, editable live",
+              "Weekly usage-limit enforcement",
+              "Project analysis workspace with 7 generated architecture tabs"
+            ]
+          }
+        ],
+        "story": "Devta is programme management for software: nine phases, owners per phase, two approval gates and a live view of the whole pipeline. The same dependency discipline I use across vendors, now run by agents.",
+        "sequence": seq(
+          [
+            {
+              "id": "hu",
+              "label": "Human",
+              "sub": "approver"
+            },
+            {
+              "id": "tpm",
+              "label": "TPM agent",
+              "sub": "only voice to the user"
+            },
+            {
+              "id": "arc",
+              "label": "Architects",
+              "sub": "spec and design"
+            },
+            {
+              "id": "dev",
+              "label": "Engineer and QA",
+              "sub": "build and validate"
+            }
+          ],
+          [
+            {
+              "when": "Intake",
+              "from": "hu",
+              "to": "tpm",
+              "label": "Written requirement"
+            },
+            {
+              "when": "Clarify",
+              "from": "tpm",
+              "to": "hu",
+              "label": "Questions and assumptions",
+              "kind": "reply"
+            },
+            {
+              "when": "Spec",
+              "from": "tpm",
+              "to": "arc",
+              "label": "Spec, design, API contracts"
+            },
+            {
+              "when": "Gate 1",
+              "from": "arc",
+              "to": "hu",
+              "label": "Spec approval request",
+              "kind": "reply"
+            },
+            {
+              "when": "Build",
+              "from": "hu",
+              "to": "dev",
+              "label": "Approved: implement and test"
+            },
+            {
+              "when": "Validate",
+              "from": "dev",
+              "to": "tpm",
+              "label": "Test report, defects triaged",
+              "kind": "reply"
+            },
+            {
+              "when": "Gate 2",
+              "from": "tpm",
+              "to": "hu",
+              "label": "Release approval and notes"
+            }
+          ],
+          {
+            "v": "11",
+            "l": "phases from intake to close, two human gates"
+          },
+        )
+      },
+      {
+        "slug": "asha",
+        "name": "Asha (Project Safe Haven)",
+        "tag": "Responsible AI · Face matching",
+        "status": "In development: AI engine built and unit-tested",
+        "headline": "A citizen photographs a found child and checks it against a missing-children registry.",
+        "problem": "When someone finds a lost child in a station or on the street, the first minutes matter and most people do not know what to do. Reporting is slow, and any tool that handles photos of children has to keep as little data as possible.",
+        "resolution": "Asha is a mobile-first platform where a citizen photographs a child, checks the photo against a missing-children registry, then follows a guided report (location, status, notes, phone). Data retention is deliberately minimal. A pluggable AI engine runs face recognition, and weak matches are rejected before any expensive inference.",
+        "tech": [
+          "Face detection, alignment and embeddings (InsightFace and ArcFace in an ensemble)",
+          "Vector search in Qdrant",
+          "Image quality gate and EXIF stripping before inference",
+          "Pluggable multi-provider engine: one provider failing never blocks the others",
+          "Result aggregation, de-duplication and ranking across providers"
+        ],
+        "stack": [
+          "Expo (iOS, Android, web)",
+          "NestJS",
+          "FastAPI",
+          "PostgreSQL",
+          "Qdrant",
+          "Redis",
+          "MinIO",
+          "Docker"
+        ],
+        "flow": [
+          {
+            "label": "Capture",
+            "sub": "Citizen photographs a found child"
+          },
+          {
+            "label": "Prepare",
+            "sub": "Validate, strip EXIF, resize"
+          },
+          {
+            "label": "Quality gate",
+            "sub": "Reject unusable photos before inference"
+          },
+          {
+            "label": "Match",
+            "sub": "Providers search the registry in parallel"
+          },
+          {
+            "label": "Rank and report",
+            "sub": "Merged ranking, then the guided report"
+          }
+        ],
+        "features": [
+          {
+            "name": "Citizen flow",
+            "items": [
+              "Photograph a found child",
+              "Check against the registry",
+              "Guided report: location, status, notes, phone"
+            ]
+          },
+          {
+            "name": "AI engine",
+            "items": [
+              "Quality gate that rejects bad images early",
+              "Parallel providers with retries and timeouts",
+              "Partial results when one provider fails",
+              "Add a new model by dropping in a provider class"
+            ]
+          },
+          {
+            "name": "Platform",
+            "items": [
+              "Phone-OTP sign-in",
+              "Shared UI, API client and hooks across web and mobile",
+              "Minimal-data-retention design"
+            ]
+          }
+        ],
+        "story": "Mobile app, backend, AI engine and four data stores have to land together. I run it as one programme with the AI engine’s plugin contract as the interface that lets each part move at its own speed.",
+        "sequence": seq(
+          [
+            {
+              "id": "ci",
+              "label": "Citizen"
+            },
+            {
+              "id": "ap",
+              "label": "App and API"
+            },
+            {
+              "id": "ai",
+              "label": "AI engine",
+              "sub": "FastAPI"
+            },
+            {
+              "id": "vs",
+              "label": "Vector search",
+              "sub": "Qdrant"
+            }
+          ],
+          [
+            {
+              "when": "Capture",
+              "from": "ci",
+              "to": "ap",
+              "label": "Photo of the child"
+            },
+            {
+              "when": "Prepare",
+              "from": "ap",
+              "to": "ai",
+              "label": "Validate, strip EXIF, resize"
+            },
+            {
+              "when": "Gate",
+              "from": "ai",
+              "to": "ai",
+              "label": "Quality check",
+              "kind": "note"
+            },
+            {
+              "when": "Match",
+              "from": "ai",
+              "to": "vs",
+              "label": "Embeddings from each provider"
+            },
+            {
+              "when": "Match",
+              "from": "vs",
+              "to": "ai",
+              "label": "Candidate matches",
+              "kind": "reply"
+            },
+            {
+              "when": "Rank",
+              "from": "ai",
+              "to": "ap",
+              "label": "Merged, de-duplicated ranking",
+              "kind": "reply"
+            },
+            {
+              "when": "Report",
+              "from": "ap",
+              "to": "ci",
+              "label": "Guided report flow"
+            }
+          ],
+          {
+            "v": "2",
+            "l": "face models in the ensemble, partial results if one fails"
+          },
+        )
+      },
+      {
+        "slug": "program-board",
+        "name": "Program Board",
+        "tag": "AI-assisted programme management",
+        "status": "Built, and used for my own portfolio",
+        "headline": "A command centre for a programme manager tracking 15 to 30 parallel programmes.",
+        "problem": "A programme manager spends the week in spreadsheets, decks and meeting notes: tasks and dependencies in one place, RAID in another, QA status in a third, the executive deck rebuilt by hand every week.",
+        "resolution": "Program Board holds the whole portfolio in one tool: roadmap, tasks and subtasks with dependencies, RAID and RACI, QA tracking with testing effort, release trains, a weekly executive deck that exports to PowerPoint, and AI that drafts briefs and writes meeting minutes with an owner and ETA for every action.",
+        "tech": [
+          "Self-hosted Ollama LLMs for programme briefs and meeting minutes",
+          "Local speech-to-text and speaker diarisation (faster-whisper and SpeechBrain) with no cloud calls",
+          "AI-generated action items with owner and ETA",
+          "Built with Claude Code"
+        ],
+        "stack": [
+          "Express",
+          "PostgreSQL",
+          "TanStack Start",
+          "dnd-kit",
+          "Python FastAPI voice sidecar",
+          "Docker"
+        ],
+        "flow": [
+          {
+            "label": "Capture",
+            "sub": "Tasks, meetings, partners, QA items"
+          },
+          {
+            "label": "Connect",
+            "sub": "Dependencies, RAID, RACI, release trains"
+          },
+          {
+            "label": "Summarise with AI",
+            "sub": "Briefs and meeting minutes with owners"
+          },
+          {
+            "label": "Report",
+            "sub": "Weekly executive deck, PowerPoint export"
+          },
+          {
+            "label": "Protect",
+            "sub": "Domains, roles, daily backup"
+          }
+        ],
+        "features": [
+          {
+            "name": "Roadmap and projects",
+            "items": [
+              "Quarter and month roadmap with drag and drop",
+              "Projects with release dates and milestone flags",
+              "Release timeline bars you can drag to reschedule",
+              "Copy a whole task tree"
+            ]
+          },
+          {
+            "name": "Tasks and dependencies",
+            "items": [
+              "Tasks, subtasks and follow-ups",
+              "Dependency map",
+              "Task history and notes",
+              "Reminders",
+              "Colour-coded task tree"
+            ]
+          },
+          {
+            "name": "Risk and governance",
+            "items": [
+              "RAID log",
+              "RACI",
+              "Partners",
+              "Domains with per-person access",
+              "Daily database backup and weekly Excel export"
+            ]
+          },
+          {
+            "name": "QA and testing",
+            "items": [
+              "QA tracker",
+              "Task to QA sync",
+              "Testing-effort page: estimate versus actual",
+              "QA auto-complete",
+              "Leave and clash load per QA"
+            ]
+          },
+          {
+            "name": "Meetings",
+            "items": [
+              "Voice recording with live transcript",
+              "Speaker-labelled transcripts",
+              "AI meeting minutes with owner and ETA per action",
+              "Quick notes and doc pages with full-text search"
+            ]
+          },
+          {
+            "name": "Reporting",
+            "items": [
+              "My Week and Week in Review",
+              "Executive deck for any date range",
+              "PowerPoint export",
+              "Releases menu for STB and app versions",
+              "KPIs"
+            ]
+          }
+        ],
+        "story": "I built the board I wanted for 15 to 30 parallel programmes: dependencies, RAID, RACI, release trains and a weekly executive deck. AI writes the meeting minutes so the decisions get tracked.",
+        "sequence": seq(
+          [
+            {
+              "id": "pm",
+              "label": "Programme manager"
+            },
+            {
+              "id": "ui",
+              "label": "Program Board"
+            },
+            {
+              "id": "vo",
+              "label": "Voice service",
+              "sub": "local Whisper"
+            },
+            {
+              "id": "ll",
+              "label": "Ollama",
+              "sub": "self-hosted LLM"
+            }
+          ],
+          [
+            {
+              "when": "Record",
+              "from": "pm",
+              "to": "ui",
+              "label": "Press record in a meeting"
+            },
+            {
+              "when": "Transcribe",
+              "from": "ui",
+              "to": "vo",
+              "label": "Audio every 20 seconds"
+            },
+            {
+              "when": "Transcribe",
+              "from": "vo",
+              "to": "ui",
+              "label": "Speaker-labelled transcript",
+              "kind": "reply"
+            },
+            {
+              "when": "Minutes",
+              "from": "ui",
+              "to": "ll",
+              "label": "Transcript and project context"
+            },
+            {
+              "when": "Minutes",
+              "from": "ll",
+              "to": "ui",
+              "label": "Minutes, action items with owner and ETA",
+              "kind": "reply"
+            },
+            {
+              "when": "Track",
+              "from": "ui",
+              "to": "pm",
+              "label": "Actions land on the board"
+            },
+            {
+              "when": "Report",
+              "from": "ui",
+              "to": "pm",
+              "label": "Weekly executive deck"
+            }
+          ],
+          {
+            "v": "15–30",
+            "l": "parallel programmes on one board"
+          },
+        )
+      },
+      {
+        "slug": "kb-studio",
+        "name": "KB Studio",
+        "tag": "Agentic RAG",
+        "status": "Working ingestion console; the answering service is separate",
+        "headline": "Knowledge base ingestion for an agentic RAG assistant.",
+        "problem": "A support assistant is only as good as its knowledge base. Documents arrive in many formats, duplicates and stale versions creep in, and nobody can see why a file did not get indexed.",
+        "resolution": "KB Studio is the console that fills the vector store. Users upload documents that are parsed, chunked, embedded and stored in a pgvector knowledge base, with live status for every file. Duplicates are caught by hash and resolved by skip, replace or version. A separate RAG answering service reads from the same store.",
+        "tech": [
+          "Retrieval-augmented generation (RAG)",
+          "Embeddings in pgvector",
+          "Client-side extraction (pdf, docx, xlsx, csv) and chunking",
+          "Embedding in a server-side edge function",
+          "Per-collection model, chunk size and overlap",
+          "Built with Claude Code"
+        ],
+        "stack": [
+          "React",
+          "Vite",
+          "Supabase Auth, Storage and Realtime",
+          "Postgres with pgvector",
+          "Deno Edge Functions"
+        ],
+        "flow": [
+          {
+            "label": "Upload",
+            "sub": "Validate and hash the file"
+          },
+          {
+            "label": "Extract",
+            "sub": "Parse in the browser"
+          },
+          {
+            "label": "Chunk",
+            "sub": "Split with overlap per collection"
+          },
+          {
+            "label": "Embed",
+            "sub": "Edge function writes vectors to pgvector"
+          },
+          {
+            "label": "Answer",
+            "sub": "RAG service retrieves and answers"
+          }
+        ],
+        "features": [
+          {
+            "name": "Upload",
+            "items": [
+              "Validation of type, size and MIME",
+              "Hash-based duplicate detection with skip, replace or version",
+              "Live per-file progress",
+              "Retry and re-embed"
+            ]
+          },
+          {
+            "name": "Library",
+            "items": [
+              "Search, filters and pagination",
+              "View chunks",
+              "Signed-URL download",
+              "Bulk re-embed and delete"
+            ]
+          },
+          {
+            "name": "Collections",
+            "items": [
+              "Embedding model and chunk settings per collection",
+              "Re-embed all after a model change"
+            ]
+          },
+          {
+            "name": "Quality and access",
+            "items": [
+              "Test page to try a query against a collection",
+              "Dashboard of status, throughput and failures",
+              "Roles: admin, editor, viewer"
+            ]
+          }
+        ],
+        "story": "Ingestion and answering are separate services with a shared store. I treat the store as the contract between them, so each side can change without breaking the other.",
+        "sequence": seq(
+          [
+            {
+              "id": "us",
+              "label": "Editor"
+            },
+            {
+              "id": "ui",
+              "label": "KB Studio"
+            },
+            {
+              "id": "ef",
+              "label": "Edge function",
+              "sub": "embeddings"
+            },
+            {
+              "id": "db",
+              "label": "pgvector",
+              "sub": "knowledge base"
+            }
+          ],
+          [
+            {
+              "when": "Upload",
+              "from": "us",
+              "to": "ui",
+              "label": "File, tags, version"
+            },
+            {
+              "when": "Check",
+              "from": "ui",
+              "to": "ui",
+              "label": "Validate, hash, find duplicates",
+              "kind": "note"
+            },
+            {
+              "when": "Extract",
+              "from": "ui",
+              "to": "ui",
+              "label": "Parse and chunk in the browser",
+              "kind": "note"
+            },
+            {
+              "when": "Embed",
+              "from": "ui",
+              "to": "ef",
+              "label": "Chunks to embed"
+            },
+            {
+              "when": "Index",
+              "from": "ef",
+              "to": "db",
+              "label": "Vectors and metadata"
+            },
+            {
+              "when": "Status",
+              "from": "db",
+              "to": "ui",
+              "label": "Realtime: indexed",
+              "kind": "reply"
+            },
+            {
+              "when": "Test",
+              "from": "us",
+              "to": "db",
+              "label": "Query the collection"
+            }
+          ],
+          {
+            "v": "5",
+            "l": "statuses from uploaded to indexed, visible live"
+          },
+        )
+      },
+      {
+        "slug": "bookaroundyou",
+        "name": "Bookaroundyou.com",
+        "tag": "AI agents · Marketplace",
+        "status": "Live",
+        "headline": "A venue booking marketplace with AI assistants for customers and operators.",
+        "problem": "Finding and booking venues is slow for customers, and onboarding venue operators means checking claims and writing listings by hand.",
+        "resolution": "Bookaroundyou is a venue booking platform on web, Android and iOS. A role-aware assistant helps customers and operators in their own context, and an onboarding agent verifies a venue against grounded sources and prepares the listing, with a human approving before anything is published.",
+        "tech": [
+          "Role-aware AI assistant (customer and operator)",
+          "Onboarding agent with grounded verification",
+          "Human-in-the-loop publishing",
+          "Built with Claude Code"
+        ],
+        "stack": [
+          "Web, Android and iOS",
+          "Docker",
+          "nginx",
+          "Cloudflare"
+        ],
+        "flow": [
+          {
+            "label": "Operator joins",
+            "sub": "Sends venue details"
+          },
+          {
+            "label": "Agent verifies",
+            "sub": "Checks claims against grounded sources"
+          },
+          {
+            "label": "Draft listing",
+            "sub": "Agent prepares the page"
+          },
+          {
+            "label": "Human approves",
+            "sub": "Nothing is published without review"
+          },
+          {
+            "label": "Customers book",
+            "sub": "Web, Android and iOS"
+          }
+        ],
+        "features": [
+          {
+            "name": "Customers",
+            "items": [
+              "Search and book venues",
+              "AI assistant that knows the customer context"
+            ]
+          },
+          {
+            "name": "Operators",
+            "items": [
+              "AI assistant for operators",
+              "Onboarding agent that verifies and drafts the listing"
+            ]
+          },
+          {
+            "name": "Trust",
+            "items": [
+              "Grounded verification",
+              "Human approval before publishing"
+            ]
+          }
+        ],
+        "url": "https://bookaroundyou.com",
+        "urlLabel": "Visit Bookaroundyou",
+        "story": "Web, Android, iOS, an AI assistant and an onboarding agent, delivered as one programme with a single approval point before anything is published.",
+        "sequence": seq(
+          [
+            {
+              "id": "op",
+              "label": "Operator"
+            },
+            {
+              "id": "ag",
+              "label": "Onboarding agent"
+            },
+            {
+              "id": "hu",
+              "label": "Reviewer",
+              "sub": "human"
+            },
+            {
+              "id": "cu",
+              "label": "Customer"
+            }
+          ],
+          [
+            {
+              "when": "Join",
+              "from": "op",
+              "to": "ag",
+              "label": "Venue details"
+            },
+            {
+              "when": "Verify",
+              "from": "ag",
+              "to": "ag",
+              "label": "Check against grounded sources",
+              "kind": "note"
+            },
+            {
+              "when": "Draft",
+              "from": "ag",
+              "to": "hu",
+              "label": "Listing for review"
+            },
+            {
+              "when": "Approve",
+              "from": "hu",
+              "to": "ag",
+              "label": "Approved to publish",
+              "kind": "reply"
+            },
+            {
+              "when": "Publish",
+              "from": "ag",
+              "to": "cu",
+              "label": "Venue is bookable"
+            },
+            {
+              "when": "Assist",
+              "from": "cu",
+              "to": "ag",
+              "label": "Role-aware assistant answers",
+              "kind": "reply"
+            }
+          ],
+          {
+            "v": "0",
+            "l": "listings published without a human approving"
+          },
+        )
+      },
+      {
+        "slug": "omega-tools",
+        "name": "Omega Tools",
+        "tag": "B2B procurement · RFQ platform",
+        "status": "Live",
+        "headline": "An industrial procurement platform where buyers request quotes instead of checking out.",
+        "problem": "Industrial buyers do not buy tools like consumers. They need a large catalogue, supplier details and a quote, and the supplier needs a clean record of each request and its status.",
+        "resolution": "Omega Tools is a request-for-quote platform for industrial tools. Buyers browse a catalogue of 144 products from suppliers such as Greenlee, Klauke and Ridgid and submit an RFQ for one or more SKUs. An admin workflow moves each request from pending to review to quoted to won or lost, with an audit trail of every change.",
+        "tech": [
+          "Built with Claude Code and agentic development workflows",
+          "Search-engine optimisation: server-rendered meta, JSON-LD, sitemap and robots",
+          "No AI feature in the product itself, by design"
+        ],
+        "stack": [
+          "TanStack Start (SSR)",
+          "React 19",
+          "Tailwind CSS v4",
+          "Node.js",
+          "PostgreSQL",
+          "Docker",
+          "nginx",
+          "Cloudflare"
+        ],
+        "flow": [
+          {
+            "label": "Browse",
+            "sub": "Catalogue of industrial tools"
+          },
+          {
+            "label": "Choose SKUs",
+            "sub": "Product detail pages"
+          },
+          {
+            "label": "Request a quote",
+            "sub": "One RFQ, one or more SKUs"
+          },
+          {
+            "label": "Review and quote",
+            "sub": "Admin moves it through the status flow"
+          },
+          {
+            "label": "Win or lose",
+            "sub": "Every change is logged"
+          }
+        ],
+        "features": [
+          {
+            "name": "Catalogue",
+            "items": [
+              "144 products across suppliers",
+              "Product detail pages",
+              "Admin image management with audit log"
+            ]
+          },
+          {
+            "name": "Quotes",
+            "items": [
+              "RFQ for one or more SKUs",
+              "Status flow: pending, review, quoted, won or lost",
+              "Audit history for every status change"
+            ]
+          },
+          {
+            "name": "Platform",
+            "items": [
+              "JWT sign-in with admin roles",
+              "Payment gateways panel, with checkout switched off",
+              "Server-rendered SEO"
+            ]
+          }
+        ],
+        "url": "https://www.omegaengineeringtools.com",
+        "urlLabel": "Visit Omega Tools",
+        "story": "Catalogue, RFQ workflow, admin and infrastructure on a VPS, planned as one backlog with a clear status flow from request to win or loss.",
+        "sequence": seq(
+          [
+            {
+              "id": "by",
+              "label": "Buyer"
+            },
+            {
+              "id": "web",
+              "label": "Omega Tools"
+            },
+            {
+              "id": "ad",
+              "label": "Admin"
+            },
+            {
+              "id": "su",
+              "label": "Supplier"
+            }
+          ],
+          [
+            {
+              "when": "Browse",
+              "from": "by",
+              "to": "web",
+              "label": "Find products"
+            },
+            {
+              "when": "Request",
+              "from": "by",
+              "to": "web",
+              "label": "RFQ with SKUs"
+            },
+            {
+              "when": "Review",
+              "from": "web",
+              "to": "ad",
+              "label": "Pending to review"
+            },
+            {
+              "when": "Quote",
+              "from": "ad",
+              "to": "su",
+              "label": "Check price and stock"
+            },
+            {
+              "when": "Quote",
+              "from": "su",
+              "to": "ad",
+              "label": "Supplier quote",
+              "kind": "reply"
+            },
+            {
+              "when": "Quoted",
+              "from": "ad",
+              "to": "by",
+              "label": "Quote sent, status logged"
+            },
+            {
+              "when": "Close",
+              "from": "by",
+              "to": "ad",
+              "label": "Won or lost",
+              "kind": "reply"
+            }
+          ],
+          {
+            "v": "144",
+            "l": "products, one RFQ workflow"
+          },
+        )
+      },
+      {
+        "slug": "ocr-data-builder",
+        "name": "Business and property data builder (OCR crawler)",
+        "tag": "Agentic OCR · Data",
+        "status": "Working crawler and dashboard",
+        "headline": "Turns places on a map into structured datasets for analysis.",
+        "problem": "Market and property analysis starts with data that does not exist in one place: who operates nearby, how to reach them and what the listing looks like. Collecting it by hand takes days and goes stale.",
+        "resolution": "Given a business type and a location, the crawler discovers nearby places, enriches each with contacts, socials and images, and serves the result through an API and dashboard with CSV and Excel export. A second job type walks listing pages, reads exact fields from the page, and uses OCR on screenshots only as a fallback and an audit trail.",
+        "tech": [
+          "Computer-vision OCR (Tesseract) as a fallback and visual audit trail",
+          "Tiered enrichment: HTTP fetch, then headless browser, then optional LLM",
+          "Agentic crawler driven by a job queue",
+          "Built with Claude Code"
+        ],
+        "stack": [
+          "Python asyncio",
+          "Playwright",
+          "Tesseract",
+          "Node.js and Express",
+          "TanStack Start",
+          "PostgreSQL",
+          "Leaflet maps"
+        ],
+        "flow": [
+          {
+            "label": "Define the search",
+            "sub": "Business type and place or radius"
+          },
+          {
+            "label": "Discover",
+            "sub": "Nearby places from open map data"
+          },
+          {
+            "label": "Capture",
+            "sub": "Open each listing and read its fields"
+          },
+          {
+            "label": "OCR fallback",
+            "sub": "Tesseract fills gaps, screenshots kept as evidence"
+          },
+          {
+            "label": "Export",
+            "sub": "Dashboard, CSV and Excel"
+          }
+        ],
+        "features": [
+          {
+            "name": "Discovery",
+            "items": [
+              "Search by business type and radius",
+              "OpenStreetMap-based discovery",
+              "Map view of results"
+            ]
+          },
+          {
+            "name": "Enrichment",
+            "items": [
+              "Contacts, socials and images",
+              "Website enrichment in tiers",
+              "Optional LLM step"
+            ]
+          },
+          {
+            "name": "OCR job",
+            "items": [
+              "Reads exact fields from the page first",
+              "OCR only for what the page did not expose",
+              "Screenshot audit trail"
+            ]
+          },
+          {
+            "name": "Output",
+            "items": [
+              "Sortable results table",
+              "CSV and Excel export",
+              "One job at a time by design"
+            ]
+          }
+        ],
+        "story": "Discovery, enrichment, capture, OCR and export are a pipeline of dependencies. I sequenced them so each stage had a verified output before the next one was built.",
+        "sequence": seq(
+          [
+            {
+              "id": "us",
+              "label": "Analyst"
+            },
+            {
+              "id": "api",
+              "label": "API and queue"
+            },
+            {
+              "id": "wk",
+              "label": "Python worker",
+              "sub": "Playwright"
+            },
+            {
+              "id": "ocr",
+              "label": "OCR",
+              "sub": "Tesseract"
+            }
+          ],
+          [
+            {
+              "when": "Request",
+              "from": "us",
+              "to": "api",
+              "label": "Type and location"
+            },
+            {
+              "when": "Queue",
+              "from": "api",
+              "to": "wk",
+              "label": "Job claimed by the worker"
+            },
+            {
+              "when": "Capture",
+              "from": "wk",
+              "to": "wk",
+              "label": "Read fields from each listing page",
+              "kind": "note"
+            },
+            {
+              "when": "Fallback",
+              "from": "wk",
+              "to": "ocr",
+              "label": "Screenshot for missing fields"
+            },
+            {
+              "when": "Fallback",
+              "from": "ocr",
+              "to": "wk",
+              "label": "Text, kept as audit trail",
+              "kind": "reply"
+            },
+            {
+              "when": "Store",
+              "from": "wk",
+              "to": "api",
+              "label": "Structured records"
+            },
+            {
+              "when": "Export",
+              "from": "api",
+              "to": "us",
+              "label": "Table, CSV, Excel"
+            }
+          ],
+          {
+            "v": "15/15",
+            "l": "businesses captured in a live verification run"
+          },
+        )
+      },
+      {
+        "slug": "mondroid",
+        "name": "Mondroid",
+        "tag": "Autonomous test agents",
+        "status": "Working, runs on real boxes",
+        "headline": "Autonomous test agents for Android TV set-top boxes.",
+        "problem": "Testing an OTT platform on set-top boxes means pressing a remote over and over: every channel, every audio language, every subtitle, on many boxes, at night. Manual testing cannot keep up with 7 platform versions and 700K+ devices.",
+        "resolution": "Mondroid watches a box through its screen and logs, decides the next remote key, acts over ADB, verifies the result against real behaviour, and recovers by itself when the box, the app or the network misbehaves. It runs for many boxes in parallel, on a schedule, with nobody at the PC.",
+        "tech": [
+          "Autonomous agent loop: perceive, decide, act, verify, record, recover",
+          "Screen understanding with OCR and UI hierarchy parsing",
+          "Audio capture and analysis for audio and subtitle checks",
+          "Self-healing recovery from lost connections and error screens",
+          "Built with Claude Code"
+        ],
+        "stack": [
+          "Python",
+          "ADB",
+          "SQLite",
+          "OCR",
+          "Scheduler and supervisor processes"
+        ],
+        "flow": [
+          {
+            "label": "Perceive",
+            "sub": "Screen, UI tree, logs and audio"
+          },
+          {
+            "label": "Decide",
+            "sub": "State machine picks the next key"
+          },
+          {
+            "label": "Act",
+            "sub": "ADB remote-control key events"
+          },
+          {
+            "label": "Verify",
+            "sub": "Two agreeing reads against real behaviour"
+          },
+          {
+            "label": "Record or recover",
+            "sub": "Result stored, or self-heal and retry"
+          }
+        ],
+        "features": [
+          {
+            "name": "Test agents",
+            "items": [
+              "ZAP agent: every channel plays",
+              "Load agent: Home, Movies and Series, every card and episode",
+              "Audio and subtitle agent: every language on every channel",
+              "Asset agent: search and test given titles"
+            ]
+          },
+          {
+            "name": "Operations",
+            "items": [
+              "Scheduler: start any agent on chosen boxes, with override",
+              "Box information reader: smart card, package, launcher, firmware",
+              "Reconnect and wake agent for lost ADB sessions"
+            ]
+          },
+          {
+            "name": "Reliability",
+            "items": [
+              "Supervisor keeps the server alive and resumes cut-off runs",
+              "Evidence kept only for failures",
+              "Per-box state and Excel reports"
+            ]
+          }
+        ],
+        "story": "Many boxes, many agents, one schedule. The supervisor, scheduler and reconnect agents exist to keep a nightly programme of tests running without anyone watching.",
+        "sequence": seq(
+          [
+            {
+              "id": "sc",
+              "label": "Scheduler"
+            },
+            {
+              "id": "ag",
+              "label": "Test agent"
+            },
+            {
+              "id": "bx",
+              "label": "Set-top box",
+              "sub": "ADB"
+            },
+            {
+              "id": "rp",
+              "label": "Report",
+              "sub": "SQLite and Excel"
+            }
+          ],
+          [
+            {
+              "when": "Start",
+              "from": "sc",
+              "to": "ag",
+              "label": "Run on chosen boxes"
+            },
+            {
+              "when": "Perceive",
+              "from": "ag",
+              "to": "bx",
+              "label": "Screen, UI tree, logs"
+            },
+            {
+              "when": "Perceive",
+              "from": "bx",
+              "to": "ag",
+              "label": "Current state",
+              "kind": "reply"
+            },
+            {
+              "when": "Act",
+              "from": "ag",
+              "to": "bx",
+              "label": "Next remote key"
+            },
+            {
+              "when": "Verify",
+              "from": "ag",
+              "to": "ag",
+              "label": "Playback and lineup checks",
+              "kind": "note"
+            },
+            {
+              "when": "Recover",
+              "from": "ag",
+              "to": "bx",
+              "label": "Wake or reconnect if lost"
+            },
+            {
+              "when": "Record",
+              "from": "ag",
+              "to": "rp",
+              "label": "Verdict, evidence for failures"
+            }
+          ],
+          {
+            "v": "8",
+            "l": "agents running for many boxes in parallel"
+          },
+        )
+      },
+    ],
+  },
+
   highlights: {
     id: 'alignment',
     title: 'Getting organisations to move together.',

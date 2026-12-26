@@ -8,6 +8,7 @@ import CaseStudy from './pages/CaseStudy.jsx';
 import Teardown from './pages/Teardown.jsx';
 import NotFound from './pages/NotFound.jsx';
 import Skills from './pages/Skills.jsx';
+import AiLab, { AiLabProject } from './pages/AiLab.jsx';
 
 function ScrollManager() {
   const { pathname, hash } = useLocation();
@@ -43,6 +44,8 @@ export default function App() {
         <Route path="/work/:slug" element={<CaseStudy />} />
         <Route path="/playbook/:slug" element={<Teardown />} />
         <Route path="/skills" element={<Skills />} />
+        <Route path="/ai-lab" element={<AiLab />} />
+        <Route path="/ai-lab/:slug" element={<AiLabProject />} />
         <Route path="*" element={<NotFound />} />
       </Routes>
       </Page>

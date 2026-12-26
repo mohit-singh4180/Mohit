@@ -44,7 +44,8 @@ export default function Layout({ children }) {
             <Link to="/#approach" className="hide-sm">Approach</Link>
             <Link to="/#ai-phases" className="hide-sm">AI</Link>
             <Link to="/#first-90" className="hide-sm">First 90 days</Link>
-            <NavLink to="/skills">Skills</NavLink>
+            <NavLink to="/ai-lab" className="ailab-link">AI Lab</NavLink>
+            <NavLink to="/skills" className="hide-sm">Skills</NavLink>
             <Link to="/#playbooks" className="hide-sm">Playbooks</Link>
             <Link to="/#background" className="hide-sm">Background</Link>
             {person.resumeUrl && <a href={person.resumeUrl} className="hide-sm" target="_blank" rel="noreferrer">Résumé</a>}

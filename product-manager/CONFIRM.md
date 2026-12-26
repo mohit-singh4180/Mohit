@@ -61,3 +61,13 @@ and recommendation engine as delivery stories) are written **only from facts alr
   the résumés. The "call I made" and "options weighed" rows are inferred.
 - **AI CMS "workflow and scheduler":** the résumé says "curation workflow". The scheduler is as you described it.
 - **"AI in every phase":** every tool named (Claude Code, Vertex AI, Whisper, KB Studio, ADB agents) is from your résumés.
+
+## 6. AI Lab (pet projects)
+
+Everything in the AI Lab comes from the projects' own READMEs and notes. Check these before sharing widely:
+
+- **Asha:** shown as "in development". The AI engine is built and unit-tested, the mobile app and backend are scaffolded, and the web check flow is still simulated. It handles photos of children, so confirm you are comfortable with it being public.
+- **Omega Tools:** the product has no AI feature. The page says so, and lists Claude Code and SEO instead.
+- **Bookaroundyou:** details come only from the earlier site text, since I found no repository for it.
+- **Mondroid and the OCR crawler:** shown without any link. The crawler is described as reading "listing pages" and does not name any third-party site.
+- **Private repositories:** no repository links are shown. Program Board's notes contain a seeded admin password. It isn't on the sites, but rotate it.
