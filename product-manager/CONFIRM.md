@@ -10,9 +10,9 @@ Pick one version of each and use it everywhere: résumés, LinkedIn and these si
 
 | Fact | Version A | Version B | Used on the sites |
 |---|---|---|---|
-| OSN partner onboarding | 6 months → 3 weeks (TPM, Program, Field AI PM) | 9 → 3 months, 67% (Systems Delivery, Sr Technical Manager IT, OSN STB) | 6 months → 3 weeks |
+| OSN partner onboarding | 9 → 3 months (67% faster). Decided, used on all sites and résumés |
 | Recommendation engine revenue | AED 14.8M (TPM, Field AI PM) | $15M incremental (OSN STB, Systems Delivery, AI CS PM) | $15M (Product site only) |
-| OSN team size | 21-person team across 3 countries | 35-person distributed team (Dubai · India · Hungary) | 21 people, 3 countries |
+| OSN team size | 35-person distributed team across 3 countries (Dubai · India · Hungary). Decided, used on all sites and résumés |
 | Switch TV architecture | 12 microservices (TPM, OSN STB) | 50+ microservices (Systems Delivery, Sr Technical Manager IT) | "Microservices", no count |
 | OSN scope changes | 14 (Program, IT Service Delivery) | 25+ (OSN STB) | 14 |
 | Revenue headline | $12M+ ARR (white-label SaaS) | $86M B2B2C telco revenue (OSN STB) | $12M+ ARR |

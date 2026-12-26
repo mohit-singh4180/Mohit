@@ -22,10 +22,10 @@ const content = {
       { q: "How does Mohit Singh manage vendors and release risk?", a: "He governs 7 vendor workstreams with final technical solution authority, enforces SOWs and SLAs including vendor credits, and runs a Change Advisory Board that approved 96% of 200+ change requests. Every release has production-readiness checks, staged rollout and a tested rollback." },
       { q: "Which certifications does Mohit Singh hold?", a: "PMP, SAFe 6 Product Owner / Product Manager, IBM AI Product Manager, AWS AI Bedrock Specialization and Oracle Certified Java Programmer, plus an MCA from GGSIP University." },
       { q: "Is Mohit Singh open to new roles?", a: "Yes. He is open to senior technical project and delivery manager roles in the UAE and beyond, and is willing to relocate." },
-      { q: 'What has Mohit Singh delivered for telco partners?', a: 'He delivered one Android set-top box platform for three telco partners (Vodafone Qatar, Omantel and du) and OSN’s own customers, covering 700K+ devices across 7 GCC markets, with partner onboarding cut from 6 months to 3 weeks.' },
+      { q: 'What has Mohit Singh delivered for telco partners?', a: 'He delivered one Android set-top box platform for three telco partners (Vodafone Qatar, Omantel and du) and OSN’s own customers, covering 700K+ devices across 7 GCC markets, with partner onboarding cut from 9 months to 3 months.' },
       { q: 'Does Mohit Singh have subscription lifecycle management experience?', a: 'Yes. He integrated BSS subscription, billing and customer management with OSS provisioning, cutting order processing time 60%, and delivered carrier billing across 4 markets at 99.8% payment success.' },
       { q: 'What AI projects has Mohit Singh delivered?', a: 'An in-house AI CMS with a curation workflow, publishing scheduler and Whisper subtitles that cut publishing from 48 hours to 18 minutes, and a Google Vertex AI recommendation engine with a 32% retention uplift.' },
-      { q: 'How does Mohit Singh manage vendors across countries?', a: 'He governed seven vendor workstreams with final technical solution authority, led a 21-person team across 3 countries, and delivered across 7 GCC markets, enforcing SOWs, POs, invoices and SLAs.' },
+      { q: 'How does Mohit Singh manage vendors across countries?', a: 'He governed seven vendor workstreams with final technical solution authority, led a 35-person team across 3 countries, and delivered across 7 GCC markets, enforcing SOWs, POs, invoices and SLAs.' },
     ],
   },
 
@@ -73,7 +73,7 @@ const content = {
         gap: 'Contracts arrive as long statements of work. Teams need milestones, owners and dates.',
         why: 'Nothing else holds without dates and owners. A contract nobody can execute turns every other discipline into guesswork.',
         did: [
-          'Turned a 120-page SOW into an executable plan for a 21-person team across 3 countries',
+          'Turned a 120-page SOW into an executable plan for a 35-person team across 3 countries',
           'Project charters, WBS, critical path, RACI and integrated release schedules',
           'Definition of Ready and Definition of Done agreed with engineering, QA and vendors',
         ],
@@ -158,7 +158,7 @@ const content = {
       tags: ['OSN', 'Government client', 'Fixed-scope contract'],
       title: 'A $25M government contract, 3 weeks early.',
       card:
-        'A 120-page statement of work, a 21-person team across 3 countries, 8 quarterly milestones and a client who scores every one. I turned the contract into a plan and delivered it ahead of schedule.',
+        'A 120-page statement of work, a 35-person team across 3 countries, 8 quarterly milestones and a client who scores every one. I turned the contract into a plan and delivered it ahead of schedule.',
       lede:
         'OSN signed a $25M contract with a government client. The commitment lived in a 120-page statement of work, and the team that had to deliver it was spread across three countries. As primary partner manager, I led the plan, the milestones and the relationship.',
       short: {
@@ -170,7 +170,7 @@ const content = {
         { v: '$25M', l: 'contract value' },
         { v: '3 weeks', l: 'ahead of schedule' },
         { v: '9.6 / 10', l: 'client score, 8 quarterly milestones' },
-        { v: '21', l: 'people across 3 countries' },
+        { v: '35', l: 'people across 3 countries' },
       ],
       flow: [
         { label: 'Decompose the SOW', sub: '120 pages into deliverables and acceptance criteria' },
@@ -193,7 +193,7 @@ const content = {
         [
           { id: 'cl', label: 'Client', sub: 'government' },
           { id: 'me', label: 'Mohit', sub: 'partner manager' },
-          { id: 'tm', label: 'Delivery team', sub: '21 people · 3 countries' },
+          { id: 'tm', label: 'Delivery team', sub: '35 people · 3 countries' },
           { id: 'ld', label: 'Leadership', sub: 'COO / VP' },
         ],
         [
@@ -224,7 +224,7 @@ const content = {
       decision:
         'I escalated a cross-organisation dependency to C-level six weeks before it would have hit, with an impact analysis attached. It secured the resources in time and avoided a 3-week launch delay.',
       decisionTable: {
-        stake: 'A 120-page SOW, a 21-person team across 3 countries and a client who scored every quarterly milestone. A slip would show up in a formal review, not a quiet conversation.',
+        stake: 'A 120-page SOW, a 35-person team across 3 countries and a client who scored every quarterly milestone. A slip would show up in a formal review, not a quiet conversation.',
         options: [
           { t: 'Plan from the contract as written', why: 'Quickest to start, but it hides dependencies and unestimated work until they cause a slip.' },
           { t: 'Decompose it first, with the people who will build it', why: 'Owners and estimates come from the team, and the client, team and leadership sign the same baseline.', chosen: true },
@@ -1074,7 +1074,7 @@ const content = {
       "short": {
         "before": "Each telco’s migration looked like a separate project on a separate plan, while OSN’s own customers waited on the same platform releases.",
         "did": "One release plan across seven vendor workstreams, one reusable integration approach for every partner, and phased OTA rollout to every device.",
-        "why": "700K+ devices across 7 GCC markets at 99.8% uptime, and partner onboarding cut from 6 months to 3 weeks."
+        "why": "700K+ devices across 7 GCC markets at 99.8% uptime, and partner onboarding cut from 9 months to 3 months."
       },
       "kpis": [
         {
@@ -1086,7 +1086,7 @@ const content = {
           "l": "telco partners live on the platform"
         },
         {
-          "v": "6 mo → 3 wk",
+          "v": "9 mo → 3 mo",
           "l": "partner onboarding"
         },
         {
@@ -1122,16 +1122,16 @@ const content = {
           "rows": [
             {
               "label": "Before",
-              "value": 26,
-              "display": "~26 wks"
+              "value": 9,
+              "display": "9 months"
             },
             {
               "label": "After",
               "value": 3,
-              "display": "3 wks"
+              "display": "3 months"
             }
           ],
-          "note": "Weeks, drawn to scale. 6 months ≈ 26 weeks"
+          "note": "Months, drawn to scale. Down 67%"
         }
       ],
       "problem": [
@@ -1183,7 +1183,7 @@ const content = {
           },
           {
             "t": "One platform and one integration approach for B2C and every B2B2C partner",
-            "why": "Every later launch was faster. Onboarding fell from 6 months to 3 weeks.",
+            "why": "Every later launch was faster. Onboarding fell from 9 months to 3 months.",
             "chosen": true
           }
         ],
@@ -1195,7 +1195,7 @@ const content = {
         "700K+ devices across 7 GCC markets at 99.8% uptime",
         "Seven platform versions and 90+ features with zero critical regressions",
         "Google, Amazon, TDRA, TRA Qatar and TRA Oman: 6+ submission cycles, zero failures",
-        "Partner onboarding cut from 6 months to 3 weeks across 30+ live integrations"
+        "Partner onboarding cut from 9 months to 3 months across 30+ live integrations"
       ],
       "source": 'Figures are from my résumé.',
       "playbook": "definition-of-done",
@@ -1569,7 +1569,7 @@ const content = {
         'Discovery with government clients and with telco directors and C-level stakeholders',
         'Hands-on technical depth: started as a Java developer, debugs devices over ADB, writes the spec, schema and API contract',
         'Builds AI myself with Claude Code: KB Studio, Bookaroundyou.com and AI Pulse',
-        'Partner onboarding cut from 6 months to 3 weeks'
+        'Partner onboarding cut from 9 months to 3 months'
       ] },
       { title: 'AI Delivery Manager', lead: 'I deliver AI to production, and I deliver with AI.', points: [
         'In-house AI CMS with a curation workflow, scheduler, Whisper subtitles and ad-break detection: publishing from 48 hours to 18 minutes',
@@ -3009,11 +3009,11 @@ const content = {
         short: 'Delivery',
         summary: 'Planning, risk, reporting, vendors and money: the core of the role.',
         items: [
-          { name: 'Planning and scheduling (WBS, critical path)', level: 5, years: '13+ yrs', evidence: 'Turned a 120-page SOW into an executable plan for 21 people in 3 countries and delivered a $25M contract 3 weeks early.', link: 'government-contract' },
+          { name: 'Planning and scheduling (WBS, critical path)', level: 5, years: '13+ yrs', evidence: 'Turned a 120-page SOW into an executable plan for 35 people in 3 countries and delivered a $25M contract 3 weeks early.', link: 'government-contract' },
           { name: 'Risk and RAID management', level: 5, years: '10+ yrs', evidence: 'Caught a cross-organisation dependency 6 weeks early and escalated it with an impact analysis, avoiding a 3-week launch delay.', link: 'government-contract' },
           { name: 'Executive reporting and SteerCo', level: 5, years: '6+ yrs', evidence: 'Weekly COO/VP steering, monthly steering committees and quarterly business reviews at OSN.', link: 'government-contract' },
           { name: 'Vendor and contract management', level: 5, years: '6+ yrs', evidence: '7 vendor workstreams with final solution authority, SOWs, POs, invoices and SLA credits enforced.', link: 'android-stb-platform' },
-          { name: 'Multi-country vendor and team management', level: 5, years: '10+ yrs', evidence: 'Seven vendor workstreams, a 21-person team across 3 countries, offshore teams at Etisalat, and delivery across 7 GCC markets.', link: 'government-contract' },
+          { name: 'Multi-country vendor and team management', level: 5, years: '10+ yrs', evidence: 'Seven vendor workstreams, a 35-person team across 3 countries, offshore teams at Etisalat, and delivery across 7 GCC markets.', link: 'government-contract' },
           { name: 'SOW management', level: 5, years: '8+ yrs', evidence: 'Enforced SOWs, POs, invoices and SLAs across 7 vendor workstreams, secured vendor credits and held a $6M budget with zero overrun.', link: 'android-stb-platform' },
           { name: 'Budget and cost control', level: 4, years: '6+ yrs', evidence: '$6M annual budget with zero overrun, run costs cut 18%, $4.2M freed. Switch TV 8% under budget.', link: 'switch-tv-platform' },
           { name: 'PMO set-up and standards', level: 4, years: '4+ yrs', evidence: 'Stage gates, RACI, charters and templates across 5 to 7 parallel projects. Mentored 3 associate PMs.', link: 'government-contract' },
@@ -3073,12 +3073,12 @@ const content = {
           { name: 'AWS to Azure migration', level: 4, years: '4+ yrs', evidence: 'Planned and governed moving project workloads from AWS to Azure. The Azure hybrid-cloud strategy cut infrastructure costs 25%.', link: 'switch-tv-platform' },
           { name: 'Data migration', level: 5, years: '8+ yrs', evidence: 'Skywards (5.8M members) with zero downtime, and a zero-downtime blue-green CMS migration.', link: 'skywards-migration' },
           { name: 'APIs and integration', level: 4, years: '10+ yrs', evidence: 'API gateway for 20+ airline integrations (5K requests a second). B2B2C telco integrations for Vodafone Qatar, Omantel and du.', link: 'skywards-migration' },
-          { name: 'Multi-tenant SaaS delivery', level: 4, years: '4+ yrs', evidence: 'Delivered a white-label telco platform to $12M+ ARR and cut partner onboarding from 6 months to 3 weeks.', link: 'government-contract' },
+          { name: 'Multi-tenant SaaS delivery', level: 4, years: '4+ yrs', evidence: 'Delivered a white-label telco platform to $12M+ ARR and cut partner onboarding from 9 months to 3 months.', link: 'government-contract' },
           { name: 'Android TV and STB platforms', level: 5, years: '4+ yrs', evidence: 'Debugged devices over ADB and shipped 7 platform versions to 700K+ devices.', link: 'android-stb-platform' },
           { name: 'Java and SQL', level: 5, years: '5+ yrs', evidence: 'Started as a Java developer. SQL optimisation cut latency 93% (30 seconds to 2).' },
           { name: 'Mobile apps (Android and iOS)', level: 5, years: '8+ yrs', evidence: 'Delivered mobile apps on Android and iOS: 40+ releases a year across mobile, web and firmware with zero failed deployments.', link: 'release-governance' },
           { name: 'Subscription lifecycle management', level: 5, years: '6+ yrs', evidence: 'Integrated BSS subscription, billing and customer management with OSS provisioning, cutting order processing time 60%, with carrier billing in 4 markets.', link: 'subscription-lifecycle' },
-          { name: 'Android STB delivery for B2B2C and B2C', level: 5, years: '4+ yrs', evidence: 'One Android STB platform for three telco partners and OSN’s own customers: 700K+ devices, 7 GCC markets, partner onboarding down to 3 weeks.', link: 'telco-stb-b2b2c-b2c' },
+          { name: 'Android STB delivery for B2B2C and B2C', level: 5, years: '4+ yrs', evidence: 'One Android STB platform for three telco partners and OSN’s own customers: 700K+ devices, 7 GCC markets, partner onboarding down to 3 months.', link: 'telco-stb-b2b2c-b2c' },
         ],
       },
       {

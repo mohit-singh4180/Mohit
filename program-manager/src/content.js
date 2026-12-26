@@ -158,17 +158,17 @@ const content = {
       tags: ['OSN', 'B2B2C', '3 telco partners'],
       title: 'Three telco partnerships, run as one programme.',
       card:
-        'Vodafone Qatar, Omantel and du were each integrating with OSN separately. I linked them into one B2B2C programme with shared plans, standards and governance. Onboarding fell from 6 months to 3 weeks.',
+        'Vodafone Qatar, Omantel and du were each integrating with OSN separately. I linked them into one B2B2C programme with shared plans, standards and governance. Onboarding fell from 9 months to 3 months.',
       lede:
         'OSN was integrating with three telecom operators in three countries: Vodafone Qatar, Omantel and du. Each integration was being run as its own project with its own plan. I brought them together as one B2B2C programme.',
       short: {
-        before: 'Three partner integrations, three plans, three ways of working, and every new partner treated as a fresh six-month project.',
+        before: 'Three partner integrations, three plans, three ways of working, and every new partner treated as a fresh nine-month project.',
         did: 'One programme with shared plans, standards and governance, a reusable API framework, and lessons from each partner fed into the next.',
-        why: '100% of partner launches on time, onboarding cut from 6 months to 3 weeks, $12M+ ARR and Project of the Year 2025.',
+        why: '100% of partner launches on time, onboarding cut from 9 months to 3 months, $12M+ ARR and Project of the Year 2025.',
       },
       kpis: [
         { v: '$12M+', l: 'ARR' },
-        { v: '6 mo → 3 wk', l: 'partner onboarding' },
+        { v: '9 mo → 3 mo', l: 'partner onboarding' },
         { v: '30+', l: 'live integrations' },
         { v: '100%', l: 'on-time launches and renewals' },
       ],
@@ -184,10 +184,10 @@ const content = {
         {
           title: 'Partner onboarding time',
           rows: [
-            { label: 'Before', value: 26, display: '~26 wks' },
-            { label: 'After', value: 3, display: '3 wks' },
+            { label: 'Before', value: 9, display: '9 months' },
+            { label: 'After', value: 3, display: '3 months' },
           ],
-          note: 'Weeks, drawn to scale. 6 months ≈ 26 weeks',
+          note: 'Months, drawn to scale. Down 67%',
         },
       ],
       sequence: seq(
@@ -235,7 +235,7 @@ const content = {
         brought: 'Vodafone Qatar, Omantel and du, with me as the single point of contact for meetings, requirements, launches, production issues and partner user roles.',
       },
       results: [
-        'Partner onboarding cut from 6 months to 3 weeks across 30+ live integrations',
+        'Partner onboarding cut from 9 months to 3 months across 30+ live integrations',
         '100% on-time partner launches, 100% contract renewals and 98.9% satisfaction',
         '$12M+ ARR and Project of the Year 2025',
       ],
@@ -441,7 +441,7 @@ const content = {
       tags: ['OSN', 'Government client', 'Cross-organisation'],
       title: 'A $25M government programme, 3 weeks early.',
       card:
-        'A 120-page statement of work, 21 people in 3 countries, and eight functions to coordinate. I caught a cross-organisation risk 6 weeks early, recovered a 4-week slip, and delivered ahead of schedule.',
+        'A 120-page statement of work, 35 people in 3 countries, and eight functions to coordinate. I caught a cross-organisation risk 6 weeks early, recovered a 4-week slip, and delivered ahead of schedule.',
       lede:
         'A $25M government contract had to be delivered by a team across three countries and aligned with product, engineering, QA, operations, security, legal, finance and vendors, with six regulatory approvals along the way.',
       short: {
@@ -1046,7 +1046,7 @@ const content = {
       "short": {
         "before": "Each telco’s migration was planned as a separate project, so shared vendors and certifiers were over-committed and lessons never travelled.",
         "did": "One plan and dependency map across 7 vendor workstreams and 3 partners, one governance model, and a reusable integration playbook.",
-        "why": "Partner onboarding cut from 6 months to 3 weeks, 700K+ devices at 99.8% uptime, and 100% on-time partner launches."
+        "why": "Partner onboarding cut from 9 months to 3 months, 700K+ devices at 99.8% uptime, and 100% on-time partner launches."
       },
       "kpis": [
         {
@@ -1058,7 +1058,7 @@ const content = {
           "l": "vendor workstreams in one plan"
         },
         {
-          "v": "6 mo → 3 wk",
+          "v": "9 mo → 3 mo",
           "l": "partner onboarding"
         },
         {
@@ -1094,16 +1094,16 @@ const content = {
           "rows": [
             {
               "label": "Before",
-              "value": 26,
-              "display": "~26 wks"
+              "value": 9,
+              "display": "9 months"
             },
             {
               "label": "After",
               "value": 3,
-              "display": "3 wks"
+              "display": "3 months"
             }
           ],
-          "note": "Weeks, drawn to scale. 6 months ≈ 26 weeks"
+          "note": "Months, drawn to scale. Down 67%"
         }
       ],
       "problem": [
@@ -1162,7 +1162,7 @@ const content = {
         "brought": "Vodafone Qatar, Omantel and du, seven vendor workstreams, and Google, Amazon and the regulators for certification."
       },
       "results": [
-        "Partner onboarding cut from 6 months to 3 weeks across 30+ live integrations",
+        "Partner onboarding cut from 9 months to 3 months across 30+ live integrations",
         "100% on-time partner launches, 100% contract renewals and 98.9% satisfaction",
         "700K+ devices across 7 GCC markets at 99.8% uptime",
         "$12M+ ARR and Project of the Year 2025"
@@ -1245,8 +1245,8 @@ const content = {
           }
         ],
         {
-          "v": "3 wk",
-          "l": "partner onboarding, down from 6 months"
+          "v": "3 mo",
+          "l": "partner onboarding, down from 9 months"
         },
       )
     },
@@ -1326,7 +1326,7 @@ const content = {
         'Discovery with government clients and with telco directors and C-level stakeholders',
         'Hands-on technical depth: started as a Java developer, debugs devices over ADB, writes the spec, schema and API contract',
         'Builds AI myself with Claude Code: KB Studio, Bookaroundyou.com and AI Pulse',
-        'Partner onboarding cut from 6 months to 3 weeks'
+        'Partner onboarding cut from 9 months to 3 months'
       ] },
       { title: 'AI Delivery Manager', lead: 'I deliver AI to production, and I deliver with AI.', points: [
         'In-house AI CMS with a curation workflow, scheduler, Whisper subtitles and ad-break detection: publishing from 48 hours to 18 minutes',
@@ -2593,7 +2593,7 @@ const content = {
       { v: '100%', title: 'Contract renewals', body: 'Primary contact for government clients and telco partners, with 98.9% satisfaction.', where: 'OSN', link: 'b2b2c-programme' },
       { v: '14', title: 'Scope changes, no overrun', body: 'Held internal teams, vendors and stakeholders to their commitments, and enforced vendor SLAs and credits.', where: 'OSN', link: 'portfolio-pmo' },
       { v: '90 → 2', title: 'Minutes to detect incidents', body: 'An observability stack across 7 vendor workstreams cut detection time and incidents by 42%.', where: 'OSN' },
-      { v: '3', title: 'Countries, one team', body: 'Led a 21-person distributed team, and trained 150+ customer staff on new platforms.', where: 'OSN' },
+      { v: '3', title: 'Countries, one team', body: 'Led a 35-person distributed team, and trained 150+ customer staff on new platforms.', where: 'OSN' },
     ],
   },
 
@@ -2713,7 +2713,7 @@ const content = {
       slug: 'integration-playbook',
       tag: 'Programme standards',
       title: 'Turning three partner projects into a repeatable path.',
-      hook: 'The integration playbook that cut partner onboarding from 6 months to 3 weeks.',
+      hook: 'The integration playbook that cut partner onboarding from 9 months to 3 months.',
       lede: 'The first partner integration teaches you how to do the second. Only if you write it down.',
       caseStudy: 'b2b2c-programme',
       sections: [
@@ -2732,7 +2732,7 @@ const content = {
         {
           title: 'Results',
           blocks: [
-            { type: 'list', items: ['Onboarding from 6 months to 3 weeks across 30+ integrations', '100% on-time partner launches', '$12M+ ARR and Project of the Year 2025'] },
+            { type: 'list', items: ['Onboarding from 9 months to 3 months across 30+ integrations', '100% on-time partner launches', '$12M+ ARR and Project of the Year 2025'] },
           ],
         },
       ],
@@ -2789,7 +2789,7 @@ const content = {
           { name: 'Vendor governance', level: 5, years: '6+ yrs', evidence: '7 vendor workstreams with final solution authority, SLAs and credits enforced.', link: 'portfolio-pmo' },
           { name: 'SOW management', level: 5, years: '8+ yrs', evidence: 'Enforced SOWs, POs, invoices and SLAs across 7 vendor workstreams, secured vendor credits and held a $6M budget with zero overrun.', link: 'portfolio-pmo' },
           { name: 'Influencing without authority', level: 4, years: '10+ yrs', evidence: '8 functions aligned for 6 regulatory approvals 3 weeks early.', link: 'government-programme' },
-          { name: 'Distributed teams', level: 5, years: '10+ yrs', evidence: '21 people across 3 countries at OSN, offshore teams at Etisalat.', link: 'government-programme' },
+          { name: 'Distributed teams', level: 5, years: '10+ yrs', evidence: '35 people across 3 countries at OSN, offshore teams at Etisalat.', link: 'government-programme' },
           { name: 'Multi-country vendor management', level: 5, years: '10+ yrs', evidence: 'Seven vendor workstreams, three telco partners in different countries, and 7 GCC markets under one programme.', link: 'telco-stb-b2b2c-b2c' },
           { name: 'Coaching and mentoring', level: 4, years: '4+ yrs', evidence: 'Coached 3 Scrum Masters (velocity up 50%) and mentored 3 associate PMs.', link: 'safe-at-scale' },
         ],
@@ -2825,7 +2825,7 @@ const content = {
           { name: 'Android STB programmes (B2B2C and B2C)', level: 5, years: '4+ yrs', evidence: 'Three telcos and OSN’s own customers on one Android STB platform, across 7 vendor workstreams.', link: 'telco-stb-b2b2c-b2c' },
           { name: 'Java and SQL', level: 5, years: '5+ yrs', evidence: 'Started as a Java developer.' },
           { name: 'Mobile apps (Android and iOS)', level: 5, years: '8+ yrs', evidence: 'Led mobile app delivery on Android and iOS inside a portfolio with 40+ releases a year and zero failed deployments.', link: 'portfolio-pmo' },
-          { name: 'Multi-tenant SaaS and BSS / OSS', level: 4, years: '4+ yrs', evidence: 'White-label telco platform joining Vodafone Qatar, Omantel and du, with partner onboarding cut from 6 months to 3 weeks.', link: 'b2b2c-programme' },
+          { name: 'Multi-tenant SaaS and BSS / OSS', level: 4, years: '4+ yrs', evidence: 'White-label telco platform joining Vodafone Qatar, Omantel and du, with partner onboarding cut from 9 months to 3 months.', link: 'b2b2c-programme' },
         ],
       },
       {

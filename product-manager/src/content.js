@@ -109,7 +109,7 @@ const content = {
         ],
         metrics: [
           { v: '−45%', l: 'integration support tickets' },
-          { v: '6 mo → 3 wk', l: 'partner onboarding' },
+          { v: '9 mo → 3 mo', l: 'partner onboarding' },
         ],
         link: 'white-label-saas',
       },
@@ -158,17 +158,17 @@ const content = {
       tags: ['OSN', 'B2B SaaS', 'APIs and integrations'],
       title: 'A white-label SaaS platform worth $12M+ ARR.',
       card:
-        'A multi-tenant platform that lets telcos launch OSN’s service under their own brand. I set the vision, positioning and roadmap, and turned bespoke six-month integrations into a three-week self-service onboarding.',
+        'A multi-tenant platform that lets telcos launch OSN’s service under their own brand. I set the vision, positioning and roadmap, and turned bespoke nine-month integrations into a three-month self-service onboarding.',
       lede:
         'Telecom operators across the Gulf wanted to offer OSN’s streaming service to their own customers, under their own brand. Each one had different billing, identity and branding needs. I drove the product that made that repeatable: a multi-tenant, white-label SaaS platform with tenant isolation and custom branding.',
       short: {
-        before: 'Every telco partner was a custom project. Onboarding took around six months and generated a stream of integration tickets.',
+        before: 'Every telco partner was a custom project. Onboarding took around nine months and generated a stream of integration tickets.',
         did: 'One multi-tenant platform with tenant isolation and custom branding, standard APIs with clear rules, and a self-service onboarding path.',
-        why: '$12M+ ARR, partners live in 3 weeks instead of 6 months, 45% fewer integration tickets, and Project of the Year 2025.',
+        why: '$12M+ ARR, partners live in 3 months instead of 9, 45% fewer integration tickets, and Project of the Year 2025.',
       },
       kpis: [
         { v: '$12M+', l: 'annual recurring revenue' },
-        { v: '6 mo → 3 wk', l: 'partner onboarding' },
+        { v: '9 mo → 3 mo', l: 'partner onboarding' },
         { v: '−45%', l: 'integration support tickets' },
         { v: '30+', l: 'live integrations' },
       ],
@@ -183,10 +183,10 @@ const content = {
         {
           title: 'Partner onboarding time',
           rows: [
-            { label: 'Before', value: 26, display: '~26 wks' },
-            { label: 'After', value: 3, display: '3 wks' },
+            { label: 'Before', value: 9, display: '9 months' },
+            { label: 'After', value: 3, display: '3 months' },
           ],
-          note: 'Weeks, drawn to scale. 6 months ≈ 26 weeks',
+          note: 'Months, drawn to scale. Down 67%',
         },
         {
           title: 'Integration support tickets',
@@ -217,7 +217,7 @@ const content = {
       ),
       problem: [
         'B2B2C partnerships look like one product but behave like many. Each telco brings its own billing system, identity provider, brand guidelines and launch date.',
-        'Built one by one, every partner became a six-month integration project. That doesn’t scale, and every custom build adds support load for years.',
+        'Built one by one, every partner became a nine-month integration project. That doesn’t scale, and every custom build adds support load for years.',
       ],
       pull: 'The product wasn’t the app. It was making the tenth partner as easy as the first.',
       approach: [
@@ -231,10 +231,10 @@ const content = {
       decision:
         'I prioritised platform capabilities over the next partner’s custom requests, even when a partner was pushing for a one-off. It slowed one launch conversation and made every following launch faster.',
       decisionTable: {
-        stake: 'Each telco brought its own billing system, identity provider, brand guidelines and launch date. Built one by one, every partner was a six-month integration project, and every custom build added support load for years.',
+        stake: 'Each telco brought its own billing system, identity provider, brand guidelines and launch date. Built one by one, every partner was a nine-month integration project, and every custom build added support load for years.',
         options: [
           { t: 'Build each partner as a custom integration', why: 'Wins the next launch conversation and loses every later one.' },
-          { t: 'Build one multi-tenant platform with standard APIs', why: 'One codebase serves every partner. Onboarding fell from 6 months to 3 weeks.', chosen: true },
+          { t: 'Build one multi-tenant platform with standard APIs', why: 'One codebase serves every partner. Onboarding fell from 9 months to 3 months.', chosen: true },
         ],
         call: 'I prioritised platform capabilities over the next partner’s custom requests, even when a partner was pushing for a one-off. It slowed one launch conversation and made every following launch faster.',
         scope: 'Discovery for what the partners had in common first, then multi-tenant architecture, API governance, and a self-service integration path.',
@@ -242,7 +242,7 @@ const content = {
       },
       results: [
         '$12M+ ARR from the white-label platform, Project of the Year 2025',
-        'Partner onboarding cut from 6 months to 3 weeks',
+        'Partner onboarding cut from 9 months to 3 months',
         'Integration support tickets down 45% across 30+ integrations',
         '100% on-time partner launches, 100% contract renewals, 98.9% satisfaction',
       ],
@@ -1036,11 +1036,11 @@ const content = {
       "short": {
         "before": "Each partner expected its own custom product, so every launch added a fork and every fork added support load.",
         "did": "One multi-tenant product with partner branding and billing as configuration, standard APIs, and a self-service onboarding path.",
-        "why": "Partner onboarding fell from 6 months to 3 weeks, with 100% on-time launches and 7 platform versions shipped."
+        "why": "Partner onboarding fell from 9 months to 3 months, with 100% on-time launches and 7 platform versions shipped."
       },
       "kpis": [
         {
-          "v": "6 mo → 3 wk",
+          "v": "9 mo → 3 mo",
           "l": "partner onboarding"
         },
         {
@@ -1084,16 +1084,16 @@ const content = {
           "rows": [
             {
               "label": "Before",
-              "value": 26,
-              "display": "~26 wks"
+              "value": 9,
+              "display": "9 months"
             },
             {
               "label": "After",
               "value": 3,
-              "display": "3 wks"
+              "display": "3 months"
             }
           ],
-          "note": "Weeks, drawn to scale. 6 months ≈ 26 weeks"
+          "note": "Months, drawn to scale. Down 67%"
         }
       ],
       "problem": [
@@ -1143,7 +1143,7 @@ const content = {
           },
           {
             "t": "One product with partner differences as configuration",
-            "why": "Onboarding fell from 6 months to 3 weeks.",
+            "why": "Onboarding fell from 9 months to 3 months.",
             "chosen": true
           }
         ],
@@ -1152,7 +1152,7 @@ const content = {
         "brought": "Vodafone Qatar, Omantel and du in discovery, OSN’s commercial team, and seven vendors on the device platform."
       },
       "results": [
-        "Partner onboarding cut from 6 months to 3 weeks",
+        "Partner onboarding cut from 9 months to 3 months",
         "7 platform versions and 90+ features with zero critical regressions",
         "Zero UX flags across all Google certification submissions",
         "$12M+ ARR from the white-label platform, Project of the Year 2025"
@@ -1229,8 +1229,8 @@ const content = {
           }
         ],
         {
-          "v": "3 wk",
-          "l": "partner onboarding, down from 6 months"
+          "v": "3 mo",
+          "l": "partner onboarding, down from 9 months"
         },
       )
     },
@@ -1270,7 +1270,7 @@ const content = {
       'Built a multi-tenant white-label SaaS platform to $12M+ ARR',
       'Launched a Vertex AI recommendation engine: 32% retention uplift across 380K monthly users',
       'Automated content curation with AI: 2,280 hours saved a month',
-      'Cut partner onboarding from 6 months to 3 weeks',
+      'Cut partner onboarding from 9 months to 3 months',
       'Lifted feature adoption from 40% to 75% and conversion 22% through 30+ pricing experiments',
       'Scaled Switch TV to 680K monthly users and $38M year-one revenue',
     ],
@@ -1310,7 +1310,7 @@ const content = {
         'Discovery with government clients and with telco directors and C-level stakeholders',
         'Hands-on technical depth: started as a Java developer, debugs devices over ADB, writes the spec, schema and API contract',
         'Builds AI myself with Claude Code: KB Studio, Bookaroundyou.com and AI Pulse',
-        'Partner onboarding cut from 6 months to 3 weeks'
+        'Partner onboarding cut from 9 months to 3 months'
       ] },
       { title: 'AI Delivery Manager', lead: 'I deliver AI to production, and I deliver with AI.', points: [
         'In-house AI CMS with a curation workflow, scheduler, Whisper subtitles and ad-break detection: publishing from 48 hours to 18 minutes',
@@ -2801,8 +2801,8 @@ const content = {
           { name: 'Streaming and Android TV', level: 5, years: '6+ yrs', evidence: 'ABR, DRM, trickplay, catch-up, TVOD and addressable ads specified across 7 platform versions.', link: 'android-tv-platform' },
           { name: 'SQL and Python', level: 5, years: '10+ yrs', evidence: 'Started as a Java developer. Use SQL and Python for analysis and prototypes.' },
           { name: 'Mobile apps (Android and iOS)', level: 5, years: '8+ yrs', evidence: 'Companion app for 380K MAU and the Bookaroundyou.com booking platform on Android and iOS, from specification to store release.', link: 'android-tv-platform' },
-          { name: 'Integration partnerships and onboarding', level: 5, years: '6+ yrs', evidence: 'Cut partner onboarding from 6 months to 3 weeks and integration support tickets 45% across 30+ integrations.', link: 'white-label-saas' },
-          { name: 'Partner and vendor management across countries', level: 4, years: '6+ yrs', evidence: 'Three telco partners in different markets, seven vendors on the device platform, and onboarding cut from 6 months to 3 weeks.', link: 'telco-stb-b2b2c-b2c' },
+          { name: 'Integration partnerships and onboarding', level: 5, years: '6+ yrs', evidence: 'Cut partner onboarding from 9 months to 3 months and integration support tickets 45% across 30+ integrations.', link: 'white-label-saas' },
+          { name: 'Partner and vendor management across countries', level: 4, years: '6+ yrs', evidence: 'Three telco partners in different markets, seven vendors on the device platform, and onboarding cut from 9 months to 3 months.', link: 'telco-stb-b2b2c-b2c' },
           { name: 'Subscription lifecycle management', level: 5, years: '6+ yrs', evidence: 'Plans, pricing, carrier billing, consent and communications as one journey. 650K paid subscribers at 21% conversion.', link: 'subscription-lifecycle' },
           { name: 'Android STB product for B2B2C and B2C', level: 5, years: '4+ yrs', evidence: 'One Android TV product for OSN’s own customers and three telcos’ subscribers, with partner differences as configuration.', link: 'telco-stb-b2b2c-b2c' },
           { name: 'SOW management', level: 5, years: '8+ yrs', evidence: 'Enforced SOWs, POs, invoices and SLAs across 7 vendor workstreams, secured vendor credits and held a $6M budget with zero overrun.', link: 'white-label-saas' },
