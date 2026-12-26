@@ -1,13 +1,15 @@
 import { Link, useParams } from 'react-router-dom';
 import content from '../content.js';
-import { Compare, Flow, Kpis } from '../components/Figures.jsx';
+import { Compare, Kpis } from '../components/Figures.jsx';
+import PipelineFigure from '../components/PipelineFigure.jsx';
 import SequenceDiagram from '../components/SequenceDiagram.jsx';
+import { DecisionTable, Emph, SectionNav } from '../components/CaseParts.jsx';
 import { Reveal } from '../components/Motion.jsx';
 import NotFound from './NotFound.jsx';
 
-function Body({ title, children }) {
+function Body({ id, title, children }) {
   return (
-    <Reveal as="section" className="body">
+    <Reveal as="section" className="body" id={id}>
       <h2>{title}</h2>
       <div className="prose">{children}</div>
     </Reveal>
@@ -21,6 +23,14 @@ export default function CaseStudy() {
   const others = content.work.filter((x) => x.slug !== slug);
   const pb = content.playbooks.find((p) => p.slug === w.playbook);
   const hasCompare = w.compare?.length > 0;
+  const navItems = [
+    { id: 'figs', label: 'Figures' },
+    { id: 'problem', label: 'Problem' },
+    w.decisionTable && { id: 'decision', label: 'Decision' },
+    { id: 'ran', label: 'How it ran' },
+    w.sequence && { id: 'workflow', label: 'Workflow' },
+    { id: 'results', label: 'Results' },
+  ].filter(Boolean);
 
   return (
     <article>
@@ -43,55 +53,53 @@ export default function CaseStudy() {
         </div>
       </div>
 
+      <SectionNav items={navItems} />
+
       <div className="wrap wide article">
-        <div className={`figs${hasCompare ? '' : ' one'}`}>
-          <Reveal as="figure" className="fig">
-            <Flow steps={w.flow} />
-            <figcaption><span>Fig. 1 · The delivery path, in the order it ran</span><span>Schematic</span></figcaption>
-          </Reveal>
+        <div id="figs" className="fig-block">
+          <PipelineFigure steps={w.flow} caption="Fig. 1 · The delivery path, in the order it ran" />
           {hasCompare && (
-            <Reveal as="figure" className="fig" delay={0.1}>
-              <div className="cmps">{w.compare.map((cm) => <Compare key={cm.title} {...cm} />)}</div>
-              <figcaption><span>Fig. 2 · Before and after</span><span>Drawn to scale</span></figcaption>
+            <Reveal className="cmps cmps-row">
+              {w.compare.map((cm) => <Compare key={cm.title} {...cm} />)}
             </Reveal>
           )}
         </div>
 
-        {w.sequence && (
-          <div className="seq-wrap">
-            <SequenceDiagram seq={w.sequence} caption={`Fig. ${hasCompare ? 3 : 2} · Who did what, in order, and what it produced`} />
-          </div>
-        )}
-
-        <Body title="The problem">
-          {w.problem.map((p) => <p key={p}>{p}</p>)}
+        <Body id="problem" title="The problem">
+          {w.problem.map((p) => <p key={p}><Emph text={p} /></p>)}
           {w.pull && <p className="pull">{w.pull}</p>}
         </Body>
 
-        <Body title="How I ran it">
+        {w.decisionTable && (
+          <Body id="decision" title="The decision">
+            <DecisionTable d={w.decisionTable} />
+          </Body>
+        )}
+
+        <Body id="ran" title="How I ran it">
           <div className="steps">
             {w.approach.map((a) => (
-              <div key={a.title}><div><h3>{a.title}</h3><p>{a.body}</p></div></div>
+              <div key={a.title}><div><h3>{a.title}</h3><p><Emph text={a.body} /></p></div></div>
             ))}
           </div>
         </Body>
 
-        <Body title="Methods and tools">
+        {w.sequence && (
+          <div id="workflow" className="seq-wrap">
+            <SequenceDiagram seq={w.sequence} caption={`Fig. ${hasCompare ? 3 : 2} · Who did what, in order, and what it produced`} />
+          </div>
+        )}
+
+        <Body id="methods" title="Methods and tools">
           <div className="methods">{w.methods.map((m) => <span className="chip" key={m}>{m}</span>)}</div>
-          {w.decision && (
-            <>
-              <h3 style={{ fontSize: 22, marginTop: 14 }}>The hard call</h3>
-              <p>{w.decision}</p>
-            </>
-          )}
         </Body>
 
-        <Body title="Results">
-          <ul>{w.results.map((r) => <li key={r}>{r}</li>)}</ul>
+        <Body id="results" title="Results">
+          <ul className="results">{w.results.map((r) => <li key={r}><Emph text={r} /></li>)}</ul>
           {w.source && <p className="source">{w.source}</p>}
         </Body>
 
-        {w.next && <Body title="What I’d do next"><p>{w.next}</p></Body>}
+        {w.next && <Body id="next" title="What I’d do next"><p><Emph text={w.next} /></p></Body>}
 
         <nav className="keep" aria-label="More">
           <h4>Keep reading</h4>

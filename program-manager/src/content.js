@@ -219,6 +219,16 @@ export default {
       methods: ['Programme planning', 'Shared governance', 'Partner management', 'Reusable API framework', 'Blameless post-mortems', 'Integration playbook', 'SLA governance'],
       decision:
         'I insisted on one shared standard for all three partners, even when one partner wanted a custom approach for its own launch. It took a harder conversation up front and made every later launch faster.',
+      decisionTable: {
+        stake: 'Three telcos each had to migrate a set-top box base to OSN in two flavours (hybrid and IP-only), including billing and subscription management. Run separately, the same problems were solved three times and nothing learned reached the next partner.',
+        options: [
+          { t: 'Run three separate partner projects', why: 'The same people in three sets of meetings, solving the same problems three times.' },
+          { t: 'One programme with a shared standard', why: 'A harder conversation up front, and every later launch was faster.', chosen: true },
+        ],
+        call: 'I insisted on one shared standard for all three partners, even when one partner wanted a custom approach for its own launch.',
+        scope: 'A single plan, shared milestones and one governance model first. Then a reusable REST API framework, then blameless post-mortems feeding an integration playbook.',
+        brought: 'Vodafone Qatar, Omantel and du, with me as the single point of contact for meetings, requirements, launches, production issues and partner user roles.',
+      },
       results: [
         'Partner onboarding cut from 6 months to 3 weeks across 30+ live integrations',
         '100% on-time partner launches, 100% contract renewals and 98.9% satisfaction',
@@ -305,6 +315,16 @@ export default {
         { title: 'Grew the next PMs', body: 'Mentored 3 associate PMs and onboarded vendor teams to the framework.' },
       ],
       methods: ['Portfolio management', 'PMO set-up', 'Stage gates', 'RACI', 'Business cases', 'Budget control', 'Vendor SOWs', 'Claude Code', 'Power BI', 'Smartsheet'],
+      decisionTable: {
+        stake: 'Parallel projects compete for the same people and money. Without a shared view, every project looks fine on its own while the portfolio quietly overcommits.',
+        options: [
+          { t: 'Governance that adds paperwork', why: 'Gets ignored when it adds paperwork without adding visibility.' },
+          { t: 'A light PMO, plus a tracking tool I built', why: 'Stage gates, RACI and templates applied the same way across 5 to 7 projects, tracked on one tool.', chosen: true },
+        ],
+        call: 'I built my own AI Program Manager tool with Claude Code instead of adding reporting work for the teams, and ran the whole OSN portfolio on it.',
+        scope: 'Funding first: business cases to the C-suite for a $6M annual budget. Then a light PMO, then automated release governance and cost control.',
+        brought: 'The C-suite, for funding. 3 associate PMs, mentored. Vendor teams, onboarded to the framework.',
+      },
       results: [
         '7 products and 5 to 7 parallel projects governed under one model',
         '$6M annual budget with zero overrun, 14 scope changes absorbed',
@@ -392,6 +412,16 @@ export default {
         { title: 'Shipped safely', body: 'CI/CD gates and CAB governance supported 40+ releases a year with zero failed deployments and 99.9% uptime.' },
       ],
       methods: ['SAFe 6', 'PI planning', 'Scrum of Scrums', 'WSJF', 'Velocity tracking', 'Predictability', 'Retrospectives', 'Jira', 'Azure DevOps'],
+      decisionTable: {
+        stake: 'With five teams, most delay is in the waiting between them: an API not ready, a dependency nobody owned, priorities that didn’t match. Every date was a guess.',
+        options: [
+          { t: 'Let five teams plan and prioritise separately', why: 'Each team looks fine while the waiting between teams grows.' },
+          { t: 'SAFe PI planning with one WSJF order', why: 'Cycle time cut 82%, from 6 weeks to 11 days.', chosen: true },
+        ],
+        call: 'I prioritised once, across all five teams, with WSJF over 200+ user stories a quarter, so every team worked from the same order.',
+        scope: 'Joint planning first, then one priority order, daily Scrum of Scrums, coaching for predictability, and safe release gates.',
+        brought: 'Five engineering teams and 3 Scrum Masters, coached from 42 to 63 points of velocity per sprint and 88% sprint predictability.',
+      },
       results: [
         'Cycle time cut 82%, from 6 weeks to 11 days, across 5 teams at Etisalat',
         'Velocity up 50% (42 to 63 points per sprint) and 88% sprint predictability at OSN',
@@ -473,6 +503,16 @@ export default {
       methods: ['Cross-functional planning', 'Dependency mapping', 'Impact analysis', 'Escalation', 'Schedule recovery', 'Regulatory coordination', 'RAID', 'SteerCo'],
       decision:
         'I took a dependency risk to C-level six weeks before it would hit, with an impact analysis attached. It secured the resources in time and avoided a 3-week launch delay.',
+      decisionTable: {
+        stake: 'The work crossed eight functions and three countries. The biggest risks sat between those groups, where no team owned them. Mid-programme, a lead engineer resigned, which alone put four weeks at risk.',
+        options: [
+          { t: 'Wait and see whether the dependency bites', why: 'A slip would have shown up in a formal client review.' },
+          { t: 'Escalate to C-level six weeks early, with an impact analysis', why: 'Resources secured in time. A 3-week launch delay avoided.', chosen: true },
+        ],
+        call: 'I took a dependency risk to C-level six weeks before it would hit, with an impact analysis attached. It secured the resources in time and avoided a 3-week launch delay.',
+        scope: 'One plan across product, engineering, QA, operations, security, legal, finance and vendors, with the regulatory approvals planned in, not bolted on.',
+        brought: 'Every function involved in the 6 regulatory approvals, secured 3 weeks early. COO/VP steering weekly, and the client quarterly.',
+      },
       results: [
         '$25M contract delivered 3 weeks early, scored 9.6 / 10 across 8 quarterly milestones',
         'Cross-organisation risk caught 6 weeks early, 3-week delay avoided',
@@ -552,6 +592,16 @@ export default {
         { title: 'Controlled cloud cost', body: 'Led the Azure hybrid-cloud strategy that cut infrastructure costs 25%.' },
       ],
       methods: ['Programme governance', 'Architecture review', 'Phased rollout', 'Vendor management', 'Audit coordination', 'Blue-green deployment', 'Cloud cost optimisation', 'AWS', 'Azure', 'Kubernetes'],
+      decisionTable: {
+        stake: 'Modernising a platform and launching it commercially at the same time doubles the risk. Eleven markets meant eleven sets of regulatory and audit requirements to meet without slowing the launch.',
+        options: [
+          { t: 'A single big-bang migration', why: 'Architectural change and market deadlines pull against each other.' },
+          { t: 'A 3-phase rollout with 8 quarterly milestones', why: 'All on time and 8% under budget.', chosen: true },
+        ],
+        call: 'I ran the CMS migration blue-green, so 680K active users saw zero downtime.',
+        scope: 'Architecture governance first (AWS and Kubernetes microservices across BSS, OSS and the control plane), then the phased rollout, compliance coordination and cloud cost control.',
+        brought: 'Legal, compliance and external auditors across 11 markets, with zero compliance violations for 2.1M users.',
+      },
       results: [
         '650K paid subscribers, 680K monthly active users, $38M year-one revenue',
         '8 quarterly milestones on time, 8% under budget',

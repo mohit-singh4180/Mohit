@@ -176,7 +176,7 @@ export default {
       ],
       compare: [
         {
-          title: 'Client satisfaction',
+          title: 'Client satisfaction', plain: true,
           rows: [
             { label: 'Score', value: 9.6, display: '9.6' },
             { label: 'Scale', value: 10, display: '10' },
@@ -218,6 +218,16 @@ export default {
       methods: ['Project charter', 'WBS', 'Critical path', 'RACI', 'RAID log', 'Stage gates', 'COO/VP SteerCo', 'Quarterly business reviews', 'MS Project', 'Jira'],
       decision:
         'I escalated a cross-organisation dependency to C-level six weeks before it would have hit, with an impact analysis attached. It secured the resources in time and avoided a 3-week launch delay.',
+      decisionTable: {
+        stake: 'A 120-page SOW, a 21-person team across 3 countries and a client who scored every quarterly milestone. A slip would show up in a formal review, not a quiet conversation.',
+        options: [
+          { t: 'Plan from the contract as written', why: 'Quickest to start, but it hides dependencies and unestimated work until they cause a slip.' },
+          { t: 'Decompose it first, with the people who will build it', why: 'Owners and estimates come from the team, and the client, team and leadership sign the same baseline.', chosen: true },
+        ],
+        call: 'I escalated a cross-organisation dependency to C-level six weeks before it would have hit, with an impact analysis attached. It secured the resources in time and avoided a 3-week launch delay.',
+        scope: 'Plan first, then a fixed reporting rhythm: weekly status and COO/VP steering, monthly steering committees and quarterly business reviews, all driven by the RAID log.',
+        brought: 'The client, through me as primary contact, so the honest status always reached a decision-maker. C-level for the dependency. The team that would build it, for the estimates.',
+      },
       results: [
         '$25M government contract delivered 3 weeks ahead of schedule',
         '9.6 / 10 client satisfaction across 8 quarterly milestones',
@@ -301,6 +311,17 @@ export default {
       methods: ['Vendor governance', 'SOWs and SLAs', 'Integrated release schedule', 'UAT strategy', 'Go / no-go', 'OTA rollout', 'ADB log analysis', 'Datadog', 'Conviva', 'Weekly SteerCo', 'War rooms'],
       decision:
         'I stopped taking vendor root-cause reports at face value. Pulling device logs over ADB myself and bringing the evidence to the table turned vendor disputes from days of back-and-forth into hours.',
+      decisionTable: {
+        stake: 'A bad over-the-air update reaches a device in someone’s living room and can’t be fixed by refreshing a page. Google, Amazon and national regulators certify every version.',
+        options: [
+          { t: 'Let each of the seven vendors run its own plan', why: 'Each reported green on its own piece while the dependencies between them stayed invisible.' },
+          { t: 'Take vendor root-cause reports at face value', why: 'Fast, but disputes dragged on for days.' },
+          { t: 'One integrated plan, final technical authority and evidence from the device logs', why: 'Disagreements were decided in hours, not negotiated for weeks.', chosen: true },
+        ],
+        call: 'I stopped taking vendor root-cause reports at face value. Pulling device logs over ADB myself and bringing the evidence to the table turned vendor disputes from days of back-and-forth into hours.',
+        scope: 'Release plan, test strategy and device coverage matrix (hybrid STB, IP-only STB, companion app) first, with go/no-go authority on every release. Phased OTA rollout with fleet health dashboards after.',
+        brought: 'Seven vendor workstreams through weekly SteerCo and war rooms. Internal architects on every fix. Google, Amazon, TDRA, TRA Qatar and TRA Oman for certification.',
+      },
       results: [
         '7 platform versions and 90+ features with zero critical production regressions',
         '700K+ devices across 7 GCC markets at 99.8% uptime',
@@ -392,6 +413,16 @@ export default {
       methods: ['ITIL change management', 'Change Advisory Board', 'ServiceNow', 'Jira', 'CI/CD gates', 'Staged rollout', 'Rollback testing', 'Datadog', 'Conviva', 'CleverTap', 'Blameless post-mortems'],
       decision:
         'During a CDN outage affecting 800K users, I took major incident command: coordinated engineering and vendors, kept stakeholders updated, restored service in 20 minutes with zero data loss, then documented the SLA breach so OSN recovered vendor credits.',
+      decisionTable: {
+        stake: 'A bad change to the app, the web player or the set-top box firmware reaches the whole subscriber base at once. Incidents took around 90 minutes to detect, by which time customers had already noticed.',
+        options: [
+          { t: 'Approve changes the way each team always had', why: 'No shared impact assessment, and no consistent record of who signed off what.' },
+          { t: 'One Change Advisory Board for every change', why: 'Impact assessment, maintenance window, stakeholder notice and multi-party sign-off. Adopted organisation-wide.', chosen: true },
+        ],
+        call: 'During a CDN outage affecting 800K users, I took major incident command: coordinated engineering and vendors, kept stakeholders updated and restored service in 20 minutes with zero data loss. I then documented the SLA breach so OSN recovered vendor credits.',
+        scope: 'Governance first (the CAB), then readiness checks and CI/CD gates, then tested rollback on every release, and monitoring and alerting last.',
+        brought: 'Engineering, vendors and stakeholders in every CAB sign-off. The service desk, in ServiceNow and Jira, so recurring incidents became fixes.',
+      },
       results: [
         '40+ releases a year with zero failed deployments, 92% on schedule',
         '200+ change requests through CAB, 96% approved',
@@ -482,6 +513,16 @@ export default {
       methods: ['Phased rollout', 'SAFe PI planning', 'Vendor SOWs', 'CAB', 'UAT sign-off', 'Root cause analysis', 'AWS', 'Kubernetes', 'BSS / OSS'],
       decision:
         'When the migration failed, I called the rollback within two hours instead of trying to fix forward in production. Re-running it after root-cause analysis protected 680K users’ data.',
+      decisionTable: {
+        stake: 'Re-platforming while launching commercially means technical risk in the migration and schedule risk in the launch at once. Then COVID locked down the offshore team and a database migration failed for 680K users.',
+        options: [
+          { t: 'Fix forward in production', why: 'Keeps things moving, but puts the data of 680K users at risk.' },
+          { t: 'Roll back, find the root cause, re-run', why: 'Rolled back in 2 hours, re-run with zero data loss.', chosen: true },
+        ],
+        call: 'When the migration failed, I called the rollback within two hours instead of trying to fix forward in production. Re-running it after root-cause analysis protected 680K users’ data.',
+        scope: 'A 3-phase rollout with quarterly milestones, so each phase delivered something real and the budget was checked at every step.',
+        brought: 'A 35-person team and 3 vendor teams (25+ engineers). Procurement and legal on the SOWs. Legal, compliance and external auditors across 11 markets.',
+      },
       results: [
         '8 quarterly milestones on time, 8% under budget',
         '650K paid subscribers and $38M year-one revenue',
@@ -559,6 +600,16 @@ export default {
         { title: 'Cut over without a window', body: 'Switched traffic to Couchbase with zero downtime.' },
       ],
       methods: ['Risk quantification', 'Data classification', 'Access governance', 'Staged migration', 'Oracle', 'Couchbase', 'Java microservices'],
+      decisionTable: {
+        stake: 'A loyalty platform is always on. 5.8M members earn and spend miles across time zones, so there is no quiet hour. The migration carried $16M of business risk.',
+        options: [
+          { t: 'A big-bang cutover in a downtime window', why: 'No acceptable window exists for an always-on platform.' },
+          { t: 'Migrate in stages while the live system keeps serving members', why: 'Each stage validated before the next. Traffic switched to Couchbase with zero downtime.', chosen: true },
+        ],
+        call: 'I put a number on the exposure ($16M) so the business could weigh the plan properly, then classified the data and governed access before moving a single record.',
+        scope: 'Risk quantified and data classified first, staged moves second, cutover last.',
+        brought: 'The business, who could weigh the plan once the exposure was a number. Data owners, for classification and access governance.',
+      },
       results: [
         '5.8M Skywards members migrated with zero downtime',
         '10× query performance',

@@ -42,3 +42,10 @@ Pick one version of each and use it everywhere: résumés, LinkedIn and these si
 | program-manager | Mohit_Singh_Resume_Program_Project_Manager.pdf |
 
 Replace a file whenever you update that résumé.
+
+## 4. Case-study "decision" tables
+
+Each case study now has a "The decision" table (what was at stake, options I weighed, the call I made,
+how I scoped it, who I brought along). The "call I made" rows reuse the hard calls from your résumés. The
+**"options I weighed" rows are inferred** from what each project's text implies, so read each one and edit the
+option you actually considered in `decisionTable.options` in `src/content.js`. Delete any row you can't stand behind.

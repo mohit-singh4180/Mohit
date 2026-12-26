@@ -225,6 +225,16 @@ export default {
       methods: ['Customer discovery', 'Multi-tenant SaaS', 'Tenant isolation', 'API governance', 'OAuth 2.0', 'JWT', 'Rate limiting', 'Partner SLAs', 'PRDs', 'Aha!', 'Jira'],
       decision:
         'I prioritised platform capabilities over the next partner’s custom requests, even when a partner was pushing for a one-off. It slowed one launch conversation and made every following launch faster.',
+      decisionTable: {
+        stake: 'Each telco brought its own billing system, identity provider, brand guidelines and launch date. Built one by one, every partner was a six-month integration project, and every custom build added support load for years.',
+        options: [
+          { t: 'Build each partner as a custom integration', why: 'Wins the next launch conversation and loses every later one.' },
+          { t: 'Build one multi-tenant platform with standard APIs', why: 'One codebase serves every partner. Onboarding fell from 6 months to 3 weeks.', chosen: true },
+        ],
+        call: 'I prioritised platform capabilities over the next partner’s custom requests, even when a partner was pushing for a one-off. It slowed one launch conversation and made every following launch faster.',
+        scope: 'Discovery for what the partners had in common first, then multi-tenant architecture, API governance, and a self-service integration path.',
+        brought: 'The commercial team in discovery. Vodafone Qatar, Omantel and du as partners. Engineering on tenant isolation and API rules (versioning, rate limiting, partner SLAs, OAuth 2.0, JWT).',
+      },
       results: [
         '$12M+ ARR from the white-label platform, Project of the Year 2025',
         'Partner onboarding cut from 6 months to 3 weeks',
@@ -306,6 +316,16 @@ export default {
       methods: ['Use-case definition', 'Relevance criteria', 'A/B testing', 'Ranking signals', 'Google Vertex AI', 'Real-time inference', 'CleverTap', 'Firebase', 'Conviva'],
       decision:
         'Two weeks before launch, scale testing showed recommendations were only being filtered by age rating. Everyone wanted to ship. I held the release, and we re-tested until about 9 in 10 recommendations were relevant.',
+      decisionTable: {
+        stake: 'A recommendation model that looks fine on a sample can behave very differently across a whole subscriber base. A wrong answer teaches viewers to ignore the feature.',
+        options: [
+          { t: 'Ship on schedule and fix after launch', why: 'It was what everyone wanted.' },
+          { t: 'Hold the release and re-test until about 9 in 10 recommendations were relevant', why: 'Two weeks later, the engine produced a 32% retention uplift across 380K monthly active users.', chosen: true },
+        ],
+        call: 'Two weeks before launch, scale testing showed recommendations were only being filtered by age rating. Everyone wanted to ship. I held the release, and we re-tested until about 9 in 10 recommendations were relevant.',
+        scope: 'Defined relevance first: use case, data inputs, relevance criteria and success metrics before any model work. 23 experiments with an A/B framework, then scale testing before launch.',
+        brought: 'Engineering and stakeholders who wanted to ship, with the scale-test evidence in hand. Google Vertex AI for real-time inference.',
+      },
       results: [
         '32% retention uplift across 380K monthly active users',
         '$15M incremental revenue (see CONFIRM.md)',
@@ -384,6 +404,16 @@ export default {
         { title: 'Moved it in-house', body: 'Led the CMS migration from a vendor platform to an in-house solution, covering content and metadata migration, integration and cutover.' },
       ],
       methods: ['Process mapping', 'Agentic AI', 'Human-in-the-loop', 'OpenAI Whisper', 'Python', 'SSAI ad markers', 'B2B SaaS', 'CMS migration'],
+      decisionTable: {
+        stake: 'Manual curation doesn’t scale with a catalogue of tens of thousands of titles. Subtitling in two languages and marking ad breaks by hand added days to every release.',
+        options: [
+          { t: 'Keep curating by hand', why: 'Each publishing cycle took about 48 hours.' },
+          { t: 'Agentic curation, where curators approve instead of building each rail', why: 'Publishing fell to 18 minutes and 2,280 hours a month were saved.', chosen: true },
+        ],
+        call: 'I treated it as a product, not only an internal tool, because telco partners had the same problem. I packaged the CMS as B2B SaaS for 3 telco customers.',
+        scope: 'Followed one title from ingestion to publication to find where the hours went. Then curation, the subtitle and ad-marker pipeline, then the move from a vendor platform to an in-house CMS.',
+        brought: '12 content curators, who approve rather than build each rail. 3 telco customers on the B2B SaaS version.',
+      },
       results: [
         '2,280 hours saved a month, publishing cut from 48 hours to 18 minutes',
         'AI curation engine across 500K+ assets replaced a manual content process end to end',
@@ -453,6 +483,16 @@ export default {
         { title: 'Grew the catalogue through partners', body: 'Led server-to-server API onboarding of Anghami, Tabii and Amazon Prime from requirements to QA sign-off.' },
       ],
       methods: ['PRDs', 'Product roadmap', 'Android TV Operator Tier', 'Launcher UX', 'ABR and DRM', 'TVOD', 'SSAI / CSAI', 'Conviva', 'A/B testing'],
+      decisionTable: {
+        stake: 'A set-top box product is constrained by chipset capabilities, firmware, Google’s Operator Tier rules, DRM requirements and seven vendors. The business also needed revenue beyond subscriptions without making the TV experience worse.',
+        options: [
+          { t: 'Stay on subscription revenue only', why: 'Left the business with one way to make money.' },
+          { t: 'Add TVOD rentals and addressable pre-roll inside Google’s Operator Tier rules', why: 'Designs validated early, with zero UX flags in certification.', chosen: true },
+        ],
+        call: 'I validated every design against Google’s Operator Tier guidelines before development, so new revenue streams never cost a certification cycle.',
+        scope: 'Launcher strategy, tray architecture and OTA lifecycle first. The player spec (ABR, Widevine DRM, trickplay under 200 ms) next. TVOD from zero in V4, then addressable pre-roll.',
+        brought: 'Seven vendors. Google, through the Operator Tier review. Anghami, Tabii and Amazon Prime, through server-to-server API onboarding.',
+      },
       results: [
         '7 platform versions and 90+ features with zero critical production regressions',
         'TVOD rentals launched from zero, and OSN’s first addressable on-demand pre-roll ads',
@@ -532,6 +572,16 @@ export default {
       methods: ['Product roadmap', 'Phased rollout', 'Build versus buy', 'A/B testing', 'ML personalisation', 'AWS', 'Kubernetes', 'SAFe PI planning'],
       decision:
         'For personalisation, I ran a build-versus-buy analysis instead of defaulting to a vendor. The result saved $2.4M and still reached production in 8 months.',
+      decisionTable: {
+        stake: 'Launching a streaming service means competing for attention from day one. Personalisation was essential, but building it in-house and buying it carried very different costs and timelines.',
+        options: [
+          { t: 'Default to a vendor personalisation product', why: 'Quickest to start.' },
+          { t: 'Run a build-versus-buy analysis first', why: 'Saved $2.4M and still reached production in 8 months.', chosen: true },
+        ],
+        call: 'For personalisation, I ran a build-versus-buy analysis instead of defaulting to a vendor. The result saved $2.4M and still reached production in 8 months.',
+        scope: 'A 3-year roadmap in three phases, each adding users and revenue. Recommendations A/B tested across 120K users before scaling.',
+        brought: 'The CFO, on the business case ($4.2M approved). 3 vendor teams. Marketing, Growth and Compliance on consent and engagement.',
+      },
       results: [
         '680K monthly active users in 8 months, #2 market position',
         '650K paid subscribers at 21% conversion, $38M year-one revenue',

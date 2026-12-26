@@ -12,9 +12,10 @@ content.person.resumeUrl = abs(content.person.resumeUrl);
 content.person.photo = abs(content.person.photo);
 
 const root = document.documentElement;
-root.style.setProperty('--acc', content.theme.accent);
-root.style.setProperty('--pale', content.theme.pale);
-root.style.setProperty('--pale-ink', content.theme.paleInk);
+// user accent only drives the light theme; the dark theme keeps its own lighter tokens
+root.style.setProperty('--acc-user', content.theme.accent);
+root.style.setProperty('--pale-user', content.theme.pale);
+root.style.setProperty('--pale-ink-user', content.theme.paleInk);
 
 createRoot(document.getElementById('root')).render(
   <React.StrictMode>

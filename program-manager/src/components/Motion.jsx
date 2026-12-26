@@ -6,10 +6,11 @@ import { animate, motion, useInView, useReducedMotion } from 'motion/react';
 export const ease = [0.2, 0.7, 0.2, 1];
 
 /** Fades and lifts its children into place the first time they scroll into view. */
-export function Reveal({ children, delay = 0, y = 18, as = 'div', className, style }) {
+export function Reveal({ children, delay = 0, y = 18, as = 'div', className, style, id }) {
   const M = motion[as];
   return (
     <M
+      id={id}
       className={className}
       style={style}
       initial={{ opacity: 0, y }}

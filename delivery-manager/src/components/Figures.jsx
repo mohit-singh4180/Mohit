@@ -20,7 +20,7 @@ export function Flow({ steps, horizontal = false }) {
 }
 
 /** rows: [{label, value, display}] — first row is drawn as the "before" state. Bars scale to the largest value. */
-export function Compare({ title, rows, note }) {
+export function Compare({ title, rows, note, plain = false }) {
   const max = Math.max(...rows.map((r) => r.value)) || 1;
   return (
     <div className="cmp">
@@ -28,7 +28,7 @@ export function Compare({ title, rows, note }) {
       {rows.map((r, i) => {
         const pct = Math.max((r.value / max) * 100, r.value > 0 ? 1.5 : 0);
         return (
-          <div className={`cmp-row${i === 0 && rows.length > 1 ? ' before' : ''}`} key={r.label}>
+          <div className={`cmp-row${i === 0 && rows.length > 1 && !plain ? ' before' : ''}`} key={r.label}>
             <span>{r.label}</span>
             <i>
               <motion.u initial={{ width: 0 }} whileInView={{ width: `${pct}%` }} viewport={{ once: true }}
