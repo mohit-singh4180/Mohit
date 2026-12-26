@@ -1,13 +1,15 @@
 // Build-time SEO and AEO, generated from src/content.js so the markup never drifts from the page:
-// meta tags, JSON-LD, a crawlable static copy of the content, and one pre-rendered HTML file per route
-// (case studies, playbooks, skills) so each page can be indexed on its own address.
+// meta tags, JSON-LD (Person, ProfilePage, ItemList, Article, FAQPage, BreadcrumbList), a crawlable static copy of
+// the content, one pre-rendered HTML file per route, a sitemap, and an llms-full.txt for AI assistants.
 import fs from 'node:fs';
 import path from 'node:path';
 import content from './src/content.js';
+import caseFaq from './src/caseFaq.js';
 
 const ORIGIN = 'https://mohit-singh4180.github.io';
 const esc = (s = '') => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const plain = (s = '') => String(s).replace(/<[^>]+>/g, '');
+const clip = (s, n) => (s.length <= n ? s : `${s.slice(0, n - 1).replace(/\s+\S*$/, '')}…`);
 // The static copy is for crawlers and no-JS readers. Hide it while the app loads so there is no unstyled flash.
 const HIDE = '<style>#static-content{visibility:hidden}</style><noscript><style>#static-content{visibility:visible}</style></noscript>';
 const li = (a) => a.map((x) => `<li>${x}</li>`).join('');
@@ -17,15 +19,72 @@ export default function seoPlugin(slug) {
   const { person, seo } = c;
   const home = `${ORIGIN}/Mohit/${slug}/`;
   const faq = seo.faq || [];
+  const today = new Date().toISOString().slice(0, 10);
   let outDir;
 
+  // ── structured data ──────────────────────────────────────────────────────────
   const personLd = {
-    '@type': 'Person', '@id': `${home}#person`, name: person.name, telephone: person.phone, image: `${home}headshot.jpg`, jobTitle: person.role, description: seo.description, url: home,
+    '@type': 'Person', '@id': `${home}#person`, name: person.name,
+    alternateName: [`${person.name} ${person.role}`, `${person.name} Dubai`, `${person.name} OSN`],
+    telephone: person.phone, image: `${home}headshot.jpg`, jobTitle: person.role, description: seo.description, url: home,
     address: { '@type': 'PostalAddress', addressLocality: 'Dubai', addressCountry: 'AE' },
+    worksFor: { '@type': 'Organization', name: 'OSN (Orbit Showtime Network)' },
+    alumniOf: { '@type': 'CollegeOrUniversity', name: 'GGSIP University' },
+    hasOccupation: { '@type': 'Occupation', name: person.role, occupationLocation: { '@type': 'City', name: 'Dubai' }, skills: (seo.keywords || []).join(', ') },
     knowsAbout: seo.keywords,
     hasCredential: c.certs.map((n) => ({ '@type': 'EducationalOccupationalCredential', name: n })),
     sameAs: [person.linkedin, person.github, person.githubOrg].filter(Boolean),
   };
+
+  const homeGraph = () => {
+    const g = [personLd,
+      { '@type': 'WebSite', '@id': `${home}#site`, url: home, name: seo.title, inLanguage: 'en', publisher: { '@id': `${home}#person` } },
+      { '@type': 'ProfilePage', '@id': `${home}#page`, url: home, name: seo.title, description: seo.description, dateModified: today,
+        mainEntity: { '@id': `${home}#person` }, isPartOf: { '@id': `${home}#site` },
+        speakable: { '@type': 'SpeakableSpecification', cssSelector: ['h1', '.sub'] } },
+      { '@type': 'ItemList', '@id': `${home}#work`, name: `${person.name}: case studies`,
+        itemListElement: (c.work || []).map((w, i) => ({ '@type': 'ListItem', position: i + 1, name: plain(w.title), url: `${home}work/${w.slug}/` })) }];
+    if (faq.length) g.push({ '@type': 'FAQPage', '@id': `${home}#faq`, mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) });
+    return g;
+  };
+
+  // ── routes: one pre-rendered page per case study, playbook and the skills page ──
+  const routes = [];
+  for (const w of c.work || []) {
+    const qa = caseFaq(w);
+    const d = w.decisionTable;
+    routes.push({
+      path: `work/${w.slug}/`, type: 'case', headline: plain(w.title), keywords: [...(seo.keywords || []), ...(w.tags || [])], faq: qa,
+      title: `${plain(w.title)} | ${person.name}`,
+      description: clip(`${w.short?.why || w.card} ${w.short?.did || ''}`.trim(), 300),
+      body: `<main id="static-content"><p><a href="${home}">${esc(person.name)}, ${esc(person.role)}</a></p><h1>${esc(w.title)}</h1><p>${esc(w.lede || w.card)}</p>
+        ${w.short ? `<h2>The short version</h2><h3>Before</h3><p>${esc(w.short.before)}</p><h3>What I did</h3><p>${esc(w.short.did)}</p><h3>Why it matters</h3><p>${esc(w.short.why)}</p>` : ''}
+        ${w.kpis ? `<h2>Key numbers</h2><ul>${li(w.kpis.map((k) => `<strong>${esc(k.v)}</strong> ${esc(k.l)}`))}</ul>` : ''}
+        ${w.flow ? `<h2>How it ran</h2><ol>${li(w.flow.map((f) => `<strong>${esc(f.label)}</strong>${f.sub ? `: ${esc(f.sub)}` : ''}`))}</ol>` : ''}
+        <h2>The problem</h2>${(w.problem || []).map((p) => `<p>${esc(p)}</p>`).join('')}
+        ${d ? `<h2>The decision</h2><p><strong>At stake:</strong> ${esc(d.stake)}</p><ul>${li((d.options || []).map((o) => `${o.chosen ? '<strong>Chosen: </strong>' : ''}${esc(o.t)}. ${esc(o.why || '')}`))}</ul><p><strong>The call:</strong> ${esc(d.call)}</p>` : ''}
+        ${w.approach ? `<h2>Approach</h2><ol>${li(w.approach.map((a) => `<strong>${esc(a.title)}</strong>: ${esc(a.body)}`))}</ol>` : ''}
+        ${w.results ? `<h2>Results</h2><ul>${li(w.results.map(esc))}</ul>` : ''}
+        ${qa.length ? `<h2>Quick answers</h2>${qa.map((f) => `<h3>${esc(f.q)}</h3><p>${esc(f.a)}</p>`).join('')}` : ''}</main>`,
+    });
+  }
+  for (const p of c.playbooks || []) {
+    routes.push({
+      path: `playbook/${p.slug}/`, type: 'playbook', headline: plain(p.title), keywords: seo.keywords,
+      title: `${plain(p.title)} | ${person.name}`, description: clip(p.hook || p.lede, 300),
+      body: `<main id="static-content"><p><a href="${home}">${esc(person.name)}, ${esc(person.role)}</a></p><h1>${esc(p.title)}</h1><p>${esc(p.lede || p.hook)}</p>
+        ${(p.sections || []).map((s) => `<h2>${esc(s.title)}</h2>`).join('')}</main>`,
+    });
+  }
+  if (c.skills) {
+    routes.push({
+      path: 'skills/', type: 'skills', headline: `Skills of ${person.name}`, keywords: seo.keywords,
+      title: `Skills, rated | ${person.name}, ${person.role}`, description: clip(c.skills.intro, 300),
+      items: c.skills.groups.flatMap((g) => g.items.map((i) => i.name)),
+      body: `<main id="static-content"><p><a href="${home}">${esc(person.name)}, ${esc(person.role)}</a></p><h1>${esc(c.skills.title)}</h1><p>${esc(c.skills.intro)}</p>
+        ${c.skills.groups.map((g) => `<h2>${esc(g.name)}</h2><ul>${li(g.items.map((i) => `<strong>${esc(i.name)}</strong> (${esc(i.years)}): ${esc(i.evidence)}`))}</ul>`).join('')}</main>`,
+    });
+  }
 
   const homeBody = () => `
       <main id="static-content">
@@ -34,6 +93,7 @@ export default function seoPlugin(slug) {
         <ul>${li(c.hero.stats.map((s) => `<strong>${esc(s.value)}</strong> ${esc(s.label)}`))}</ul>
         <h2>Case studies</h2>
         <ul>${li((c.work || []).map((w) => `<a href="${home}work/${w.slug}/"><strong>${esc(w.title)}</strong></a> ${esc(w.card)}`))}</ul>
+        ${c.aiPhases ? `<h2>${esc(c.aiPhases.title)}</h2><p>${esc(c.aiPhases.intro)}</p><ul>${li(c.aiPhases.phases.map((p) => `<strong>${esc(p.phase)}</strong>: ${esc(p.body)} (${esc(p.tools.join(', '))})`))}</ul>` : ''}
         <h2>Skills</h2>
         ${(c.skills?.groups || []).map((g) => `<h3>${esc(g.name)}</h3><p>${esc(g.items.map((i) => i.name).join(', '))}</p>`).join('')}
         <p><a href="${home}skills/">Skills and ratings</a></p>
@@ -44,56 +104,33 @@ export default function seoPlugin(slug) {
         ${faq.length ? `<h2>Frequently asked questions</h2>${faq.map((f) => `<h3>${esc(f.q)}</h3><p>${esc(f.a)}</p>`).join('')}` : ''}
       </main>`;
 
-  const routes = [];
-  for (const w of c.work || []) {
-    routes.push({
-      path: `work/${w.slug}/`, title: `${plain(w.title)} · ${person.name}`, description: w.card, type: 'case',
-      body: `<main id="static-content"><p><a href="${home}">${esc(person.name)}, ${esc(person.role)}</a></p><h1>${esc(w.title)}</h1><p>${esc(w.lede || w.card)}</p>
-        ${w.short ? `<h2>The short version</h2><h3>Before</h3><p>${esc(w.short.before)}</p><h3>What I did</h3><p>${esc(w.short.did)}</p><h3>Why it matters</h3><p>${esc(w.short.why)}</p>` : ''}
-        ${w.kpis ? `<h2>Results</h2><ul>${li(w.kpis.map((k) => `<strong>${esc(k.v)}</strong> ${esc(k.l)}`))}</ul>` : ''}</main>`,
-      headline: plain(w.title),
-    });
-  }
-  for (const p of c.playbooks || []) {
-    routes.push({
-      path: `playbook/${p.slug}/`, title: `${plain(p.title)} · ${person.name}`, description: p.hook || p.lede, type: 'playbook',
-      body: `<main id="static-content"><p><a href="${home}">${esc(person.name)}, ${esc(person.role)}</a></p><h1>${esc(p.title)}</h1><p>${esc(p.lede || p.hook)}</p>
-        ${(p.sections || []).map((s) => `<h2>${esc(s.title)}</h2>`).join('')}</main>`,
-      headline: plain(p.title),
-    });
-  }
-  if (c.skills) {
-    routes.push({
-      path: 'skills/', title: `Skills, rated · ${person.name}, ${person.role}`, description: c.skills.intro, type: 'skills',
-      body: `<main id="static-content"><p><a href="${home}">${esc(person.name)}, ${esc(person.role)}</a></p><h1>${esc(c.skills.title)}</h1><p>${esc(c.skills.intro)}</p>
-        ${c.skills.groups.map((g) => `<h2>${esc(g.name)}</h2><ul>${li(g.items.map((i) => `<strong>${esc(i.name)}</strong>: ${esc(i.evidence)}`))}</ul>`).join('')}</main>`,
-      headline: `Skills of ${person.name}`,
-    });
-  }
-
   const ld = (graph) => `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@graph': graph })}</script>`;
 
-  const homeGraph = () => {
-    const g = [personLd,
-      { '@type': 'WebSite', '@id': `${home}#site`, url: home, name: seo.title, inLanguage: 'en', publisher: { '@id': `${home}#person` } },
-      { '@type': 'ProfilePage', '@id': `${home}#page`, url: home, name: seo.title, description: seo.description, mainEntity: { '@id': `${home}#person` }, isPartOf: { '@id': `${home}#site` } }];
-    if (faq.length) g.push({ '@type': 'FAQPage', '@id': `${home}#faq`, mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) });
+  const routeGraph = (r) => {
+    const url = `${home}${r.path}`;
+    const g = [
+      { '@type': r.type === 'skills' ? 'WebPage' : 'Article', '@id': `${url}#page`, url, headline: r.headline, description: r.description, inLanguage: 'en',
+        dateModified: today, isAccessibleForFree: true, keywords: (r.keywords || []).join(', '),
+        author: { '@type': 'Person', '@id': `${home}#person`, name: person.name, url: home },
+        publisher: { '@id': `${home}#person` }, image: `${home}headshot.jpg`, isPartOf: { '@id': `${home}#site` },
+        speakable: { '@type': 'SpeakableSpecification', cssSelector: ['h1', '.lede'] } },
+      { '@type': 'BreadcrumbList', itemListElement: [
+        { '@type': 'ListItem', position: 1, name: person.name, item: home },
+        { '@type': 'ListItem', position: 2, name: r.headline, item: url } ] },
+    ];
+    if (r.type === 'skills') g.push({ '@type': 'ItemList', name: `Skills of ${person.name}`, itemListElement: (r.items || []).map((n, i) => ({ '@type': 'ListItem', position: i + 1, name: n })) });
+    if (r.faq?.length) g.push({ '@type': 'FAQPage', '@id': `${url}#faq`, mainEntity: r.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) });
     return g;
   };
 
-  const routeGraph = (r) => [
-    { '@type': r.type === 'skills' ? 'WebPage' : 'Article', '@id': `${home}${r.path}#page`, url: `${home}${r.path}`, headline: r.headline, description: r.description,
-      inLanguage: 'en', author: { '@type': 'Person', '@id': `${home}#person`, name: person.name, url: home }, isPartOf: { '@id': `${home}#site` } },
-    { '@type': 'BreadcrumbList', itemListElement: [
-      { '@type': 'ListItem', position: 1, name: person.name, item: home },
-      { '@type': 'ListItem', position: 2, name: r.headline, item: `${home}${r.path}` } ] },
-  ];
-
-  const metaTags = (url, title, description, type) => [
-    `<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1" />`,
-    `<meta name="keywords" content="${esc((seo.keywords || []).join(', '))}" />`,
+  const metaTags = (url, title, description, type, keywords) => [
+    `<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1" />`,
+    `<meta name="keywords" content="${esc((keywords || []).join(', '))}" />`,
     `<meta name="author" content="${esc(person.name)}" />`,
+    `<meta name="geo.region" content="AE-DU" />`,
+    `<meta name="geo.placename" content="Dubai" />`,
     `<link rel="canonical" href="${url}" />`,
+    `<link rel="alternate" type="text/plain" href="${home}llms-full.txt" title="Full text for AI assistants" />`,
     `<meta property="og:type" content="${type}" />`,
     `<meta property="og:site_name" content="${esc(person.name)}" />`,
     `<meta property="og:title" content="${esc(title)}" />`,
@@ -114,8 +151,9 @@ export default function seoPlugin(slug) {
     return html
       .replace(/<title>[^<]*<\/title>/, `<title>${esc(r.title)}</title>`)
       .replace(/<meta name="description" content="[^"]*" \/>/, `<meta name="description" content="${esc(r.description)}" />`)
+      .replace(/<meta name="keywords"[^>]*>/, `<meta name="keywords" content="${esc((r.keywords || []).join(', '))}" />`)
       .replace(/<link rel="canonical"[^>]*>/, `<link rel="canonical" href="${url}" />`)
-      .replace(/<meta property="og:type"[^>]*>/, `<meta property="og:type" content="article" />`)
+      .replace(/<meta property="og:type"[^>]*>/, `<meta property="og:type" content="${r.type === 'skills' ? 'website' : 'article'}" />`)
       .replace(/<meta property="og:title"[^>]*>/, `<meta property="og:title" content="${esc(r.title)}" />`)
       .replace(/<meta property="og:description"[^>]*>/, `<meta property="og:description" content="${esc(r.description)}" />`)
       .replace(/<meta property="og:url"[^>]*>/, `<meta property="og:url" content="${url}" />`)
@@ -125,6 +163,26 @@ export default function seoPlugin(slug) {
       .replace(/<main id="static-content">[\s\S]*?<\/main>/, r.body.trim());
   };
 
+  // llms-full.txt: the whole site as plain Markdown for AI assistants and answer engines
+  const llmsFull = () => {
+    const L = [`# ${person.name}: ${person.role}, Dubai`, '', `> ${seo.description}`, '', `Site: ${home}`, `LinkedIn: ${person.linkedin}`, `GitHub: ${person.github}`, ''];
+    L.push('## Summary', plain(c.hero.sub), '', ...c.hero.stats.map((s) => `- ${s.value}: ${s.label}`), '');
+    L.push('## Experience', ...(c.timeline || []).map((t) => `- ${t.when}, ${t.org}, ${t.role}: ${t.body}`), '');
+    L.push('## Certifications', c.certs.join(', '), '');
+    if (c.aiPhases) L.push(`## ${c.aiPhases.title}`, c.aiPhases.intro, ...c.aiPhases.phases.map((p) => `- ${p.phase}: ${p.body} (${p.tools.join(', ')})`), '');
+    L.push('## Case studies');
+    for (const w of c.work || []) {
+      L.push('', `### ${plain(w.title)}`, `URL: ${home}work/${w.slug}/`, w.lede || w.card);
+      if (w.short) L.push(`- Before: ${w.short.before}`, `- What I did: ${w.short.did}`, `- Why it matters: ${w.short.why}`);
+      if (w.decisionTable?.call) L.push(`- The call: ${w.decisionTable.call}`);
+      if (w.results) L.push('- Results:', ...w.results.map((r) => `  - ${r}`));
+    }
+    L.push('', '## Skills');
+    for (const g of c.skills?.groups || []) L.push(`- ${g.name}: ${g.items.map((i) => i.name).join(', ')}`);
+    L.push('', '## Frequently asked questions', ...faq.flatMap((f) => [`**${f.q}**`, f.a, '']));
+    return L.join('\n');
+  };
+
   return {
     name: 'portfolio-seo',
     configResolved(cfg) { outDir = path.resolve(cfg.root, cfg.build.outDir); },
@@ -132,7 +190,7 @@ export default function seoPlugin(slug) {
       return html
         .replace(/<title>[^<]*<\/title>/, `<title>${esc(seo.title)}</title>`)
         .replace(/<meta name="description" content="[^"]*" \/>/, `<meta name="description" content="${esc(seo.description)}" />`)
-        .replace('</head>', `    ${metaTags(home, seo.title, seo.description, 'profile')}\n    ${ld(homeGraph())}\n    ${HIDE}\n  </head>`)
+        .replace('</head>', `    ${metaTags(home, seo.title, seo.description, 'profile', seo.keywords)}\n    ${ld(homeGraph())}\n    ${HIDE}\n  </head>`)
         .replace('<div id="root"></div>', `<div id="root">${homeBody()}</div>`);
     },
     closeBundle() {
@@ -144,10 +202,10 @@ export default function seoPlugin(slug) {
         fs.mkdirSync(dir, { recursive: true });
         fs.writeFileSync(path.join(dir, 'index.html'), retarget(base, r));
       }
-      const today = new Date().toISOString().slice(0, 10);
       const urls = [home, ...routes.map((r) => `${home}${r.path}`)];
       fs.writeFileSync(path.join(outDir, 'sitemap.xml'),
         `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `<url><loc>${u}</loc><lastmod>${today}</lastmod></url>`).join('\n')}\n</urlset>\n`);
+      fs.writeFileSync(path.join(outDir, 'llms-full.txt'), llmsFull());
     },
   };
 }

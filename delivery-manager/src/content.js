@@ -15,13 +15,17 @@ export default {
     title: 'Mohit Singh · Technical Project & Delivery Manager',
     description:
       'Senior technical project and delivery manager in Dubai. $25M government contract delivered 3 weeks early, 40+ releases a year with zero failed deployments, $6M budget with zero overrun.',
-    keywords: ["Senior Technical Delivery Manager Dubai", "Technical Project Manager Dubai", "Senior Technical Project Manager UAE", "IT delivery manager", "release management", "vendor management", "SAFe", "PMP", "PMO", "Change Advisory Board", "major incident management", "telecom delivery manager", "government programme delivery"],
+    keywords: ['Mohit Singh', 'Mohit Singh Dubai', 'Mohit Singh technical delivery manager', 'subscription lifecycle management', 'Android STB delivery', 'B2B2C telco delivery', 'MyOSN app delivery', 'AI CMS delivery', 'AI recommendation engine delivery', 'multi-country vendor management', 'SOW management', 'ERP', 'AWS to Azure migration', 'microservices'],
     faq: [
       { q: "Who is Mohit Singh?", a: "Mohit Singh is a senior technical project and delivery manager based in Dubai, UAE, with 13+ years delivering enterprise platforms for telecom operators, government clients, airlines and banks. He is PMP and SAFe 6 POPM certified." },
       { q: "What has Mohit Singh delivered as a technical delivery manager?", a: "He delivered a $25M government contract 3 weeks early with a 9.6 / 10 client score across 8 quarterly milestones, ran 40+ production releases a year with zero failed deployments, and owned a $6M annual budget with zero overrun while cutting run costs 18%." },
       { q: "How does Mohit Singh manage vendors and release risk?", a: "He governs 7 vendor workstreams with final technical solution authority, enforces SOWs and SLAs including vendor credits, and runs a Change Advisory Board that approved 96% of 200+ change requests. Every release has production-readiness checks, staged rollout and a tested rollback." },
       { q: "Which certifications does Mohit Singh hold?", a: "PMP, SAFe 6 Product Owner / Product Manager, IBM AI Product Manager, AWS AI Bedrock Specialization and Oracle Certified Java Programmer, plus an MCA from GGSIP University." },
       { q: "Is Mohit Singh open to new roles?", a: "Yes. He is open to senior technical project and delivery manager roles in the UAE and beyond, and is willing to relocate." },
+      { q: 'What has Mohit Singh delivered for telco partners?', a: 'He delivered one Android set-top box platform for three telco partners (Vodafone Qatar, Omantel and du) and OSN’s own customers, covering 700K+ devices across 7 GCC markets, with partner onboarding cut from 6 months to 3 weeks.' },
+      { q: 'Does Mohit Singh have subscription lifecycle management experience?', a: 'Yes. He integrated BSS subscription, billing and customer management with OSS provisioning, cutting order processing time 60%, and delivered carrier billing across 4 markets at 99.8% payment success.' },
+      { q: 'What AI projects has Mohit Singh delivered?', a: 'An in-house AI CMS with a curation workflow, publishing scheduler and Whisper subtitles that cut publishing from 48 hours to 18 minutes, and a Google Vertex AI recommendation engine with a 32% retention uplift.' },
+      { q: 'How does Mohit Singh manage vendors across countries?', a: 'He governed seven vendor workstreams with final technical solution authority, led a 21-person team across 3 countries, and delivered across 7 GCC markets, enforcing SOWs, POs, invoices and SLAs.' },
     ],
   },
 
@@ -144,7 +148,7 @@ export default {
   workTitle: 'The work.',
   workKicker: 'Real projects, real numbers',
   workIntro:
-    'Five deliveries across media, telecom and aviation. For each one: the problem, how I ran it, and what it measured at the end.',
+    'Nine deliveries across media, telecom and aviation, from set-top boxes and consumer apps to subscriptions and AI. For each one: the problem, how I ran it, and what it measured at the end.',
 
   work: [
     {
@@ -619,6 +623,875 @@ export default {
       source: 'Source: Mohit Singh résumés (Systems Delivery, Senior Technical Manager IT, OSN STB).',
       playbook: 'definition-of-done',
     },
+    {
+      "slug": "myosn-app-delivery",
+      "code": "P/06",
+      "tags": [
+        "OSN",
+        "Consumer apps",
+        "Android · iOS · web"
+      ],
+      "title": "MyOSN and the consumer apps: 40+ releases a year, none failed.",
+      "card": "One consumer roadmap across the OSN apps, OSN.com and MyOSN retail. I ran the release train for all of it: a change board, staged rollouts and a tested rollback, with payments, billing and CRM behind every screen.",
+      "lede": "OSN’s consumer business reaches customers through its apps, OSN.com and MyOSN retail. All three sit on the same payments, billing and CRM stack and a 700K+ device estate. I owned the technology roadmap across them and the delivery of every release.",
+      "short": {
+        "before": "Consumer releases across mobile, web and set-top box firmware went out without one approval process, and incidents took around 90 minutes to detect.",
+        "did": "One roadmap across the apps, OSN.com and MyOSN, a Change Advisory Board for every change, staged rollouts with a tested rollback, and live monitoring.",
+        "why": "40+ releases a year with zero failed deployments, incident detection cut from 90 minutes to 2, and 99.8% uptime."
+      },
+      "kpis": [
+        {
+          "v": "40+",
+          "l": "releases a year, zero failed deployments"
+        },
+        {
+          "v": "3",
+          "l": "channels on one roadmap: apps, OSN.com, MyOSN"
+        },
+        {
+          "v": "90 → 2 min",
+          "l": "incident detection"
+        },
+        {
+          "v": "99.8%",
+          "l": "platform uptime"
+        }
+      ],
+      "flow": [
+        {
+          "label": "One consumer roadmap",
+          "sub": "Apps, OSN.com, MyOSN retail"
+        },
+        {
+          "label": "Integrated release plan",
+          "sub": "Mobile, web, backend and vendors"
+        },
+        {
+          "label": "Change board and readiness",
+          "sub": "Impact assessment, go / no-go"
+        },
+        {
+          "label": "Staged rollout, tested rollback",
+          "sub": "Android, iOS and web"
+        },
+        {
+          "label": "Monitor and learn",
+          "sub": "Datadog, Conviva, CleverTap, Firebase"
+        }
+      ],
+      "compare": [
+        {
+          "title": "Incident detection time",
+          "rows": [
+            {
+              "label": "Before",
+              "value": 90,
+              "display": "90 min"
+            },
+            {
+              "label": "After",
+              "value": 2,
+              "display": "2 min"
+            }
+          ],
+          "note": "Minutes, drawn to scale"
+        }
+      ],
+      "problem": [
+        "A consumer release is a customer-facing event on Android, iOS and web at once, and each one depends on the payments, billing and CRM behind it. A bad change reaches everyone who opens the app.",
+        "Without one plan across the channels, each team shipped on its own schedule, and nobody could say which change had caused which incident."
+      ],
+      "pull": "A consumer release is a promise to every customer who opens the app that day.",
+      "approach": [
+        {
+          "title": "One roadmap across the channels",
+          "body": "Shaped the technology roadmap across the apps, OSN.com and MyOSN retail with business leaders, prioritising initiatives on value, cost and risk."
+        },
+        {
+          "title": "One release plan",
+          "body": "Integrated release schedules across mobile, web, backend and vendor teams, so dependencies between channels were visible in one place."
+        },
+        {
+          "title": "Gate every change",
+          "body": "Every change went through the Change Advisory Board with an impact assessment, a maintenance window and a stakeholder notice."
+        },
+        {
+          "title": "Roll out in stages",
+          "body": "Staged rollouts with a tested rollback on every release, so a bad build could be pulled back before it reached everyone."
+        },
+        {
+          "title": "Watch it live",
+          "body": "Health KPIs and alerting on Datadog, Conviva, CleverTap and Firebase, with escalation paths into the service desk."
+        }
+      ],
+      "methods": [
+        "Roadmapping",
+        "Integrated release plan",
+        "Change Advisory Board",
+        "Staged rollout",
+        "Tested rollback",
+        "CI/CD gates",
+        "Datadog",
+        "Conviva",
+        "CleverTap",
+        "Firebase",
+        "ServiceNow",
+        "Jira"
+      ],
+      "decisionTable": {
+        "stake": "Customers reach OSN through three channels that share one payments, billing and CRM stack. A bad release in one channel can hit all of them.",
+        "options": [
+          {
+            "t": "Let each channel ship on its own schedule",
+            "why": "Each team looks fine while the dependencies between channels stay invisible."
+          },
+          {
+            "t": "One release plan and one change board for every channel",
+            "why": "40+ releases a year with zero failed deployments.",
+            "chosen": true
+          }
+        ],
+        "call": "No release without a proven rollback. If we hadn’t shown we could undo it, it didn’t ship.",
+        "scope": "Roadmap first, then the release plan and change board, then rollout stages and monitoring.",
+        "brought": "Mobile, web and backend teams, the vendors behind them, and the service desk through ServiceNow and Jira."
+      },
+      "results": [
+        "40+ releases a year with zero failed deployments across mobile, web and firmware",
+        "Incident detection cut from 90 minutes to 2, and production incidents down 42%",
+        "99.8% platform uptime",
+        "Manual release coordination cut 24% through CI/CD gates and dashboards"
+      ],
+      "source": "Source: Mohit Singh résumés. Platform-wide figures are shown for the whole programme. CONFIRM any that apply to one product only.",
+      "playbook": "change-advisory-board",
+      "sequence": seq(
+        [
+          {
+            "id": "me",
+            "label": "Mohit",
+            "sub": "delivery owner"
+          },
+          {
+            "id": "en",
+            "label": "App and web teams"
+          },
+          {
+            "id": "cab",
+            "label": "CAB",
+            "sub": "ServiceNow"
+          },
+          {
+            "id": "ro",
+            "label": "Staged rollout",
+            "sub": "Android · iOS · web"
+          },
+          {
+            "id": "mo",
+            "label": "Monitoring",
+            "sub": "Datadog · Conviva"
+          }
+        ],
+        [
+          {
+            "when": "Plan",
+            "from": "me",
+            "to": "en",
+            "label": "Integrated release plan"
+          },
+          {
+            "when": "Plan",
+            "from": "en",
+            "to": "me",
+            "label": "Build ready, test evidence",
+            "kind": "reply"
+          },
+          {
+            "when": "Gate",
+            "from": "me",
+            "to": "cab",
+            "label": "Impact assessment, window"
+          },
+          {
+            "when": "Gate",
+            "from": "cab",
+            "to": "me",
+            "label": "Approved",
+            "kind": "reply"
+          },
+          {
+            "when": "Release",
+            "from": "me",
+            "to": "ro",
+            "label": "Staged rollout, rollback tested"
+          },
+          {
+            "when": "Watch",
+            "from": "ro",
+            "to": "mo",
+            "label": "Health KPIs"
+          },
+          {
+            "when": "Watch",
+            "from": "mo",
+            "to": "me",
+            "label": "All clear, or roll back",
+            "kind": "reply"
+          }
+        ],
+        {
+          "v": "0",
+          "l": "failed deployments in 40+ releases a year"
+        },
+      )
+    },
+    {
+      "slug": "subscription-lifecycle",
+      "code": "P/07",
+      "tags": [
+        "OSN · Etisalat",
+        "Subscription management",
+        "BSS / OSS"
+      ],
+      "title": "Subscription lifecycle: from sign-up to billing to renewal.",
+      "card": "A subscriber’s journey crosses the app, the CRM, billing and provisioning. I delivered the BSS and OSS integrations behind it, with Evergent and ICC CRM at OSN and carrier billing across four markets.",
+      "lede": "A subscription is a chain: sign-up, provisioning, billing, support, renewal and cancellation. Each link is owned by a different system and often a different vendor. I delivered the integrations that join them, so the customer sees one product.",
+      "short": {
+        "before": "Orders took too long to move between subscription, billing, customer management and provisioning systems.",
+        "did": "Integrated BSS subscription, billing and customer management with OSS provisioning, and joined partner billing through Evergent and ICC CRM.",
+        "why": "Order processing time down 60%, and carrier billing live in 4 markets at 99.8% payment success."
+      },
+      "kpis": [
+        {
+          "v": "60%",
+          "l": "faster order processing"
+        },
+        {
+          "v": "99.8%",
+          "l": "payment success, carrier billing in 4 markets"
+        },
+        {
+          "v": "650K",
+          "l": "paid subscribers on Switch TV"
+        },
+        {
+          "v": "21%",
+          "l": "conversion to paid"
+        }
+      ],
+      "flow": [
+        {
+          "label": "Map the lifecycle",
+          "sub": "Sign-up, activate, bill, support, renew, cancel"
+        },
+        {
+          "label": "Integrate BSS with OSS",
+          "sub": "Subscription, billing, CRM, provisioning"
+        },
+        {
+          "label": "Connect partners",
+          "sub": "Evergent and ICC CRM for telcos"
+        },
+        {
+          "label": "Carrier billing",
+          "sub": "4 markets, payment success tracked"
+        },
+        {
+          "label": "Consent and communications",
+          "sub": "Preferences, calendar, rules engines"
+        }
+      ],
+      "compare": [
+        {
+          "title": "Order processing time",
+          "rows": [
+            {
+              "label": "Before",
+              "value": 100,
+              "display": "100"
+            },
+            {
+              "label": "After",
+              "value": 40,
+              "display": "40"
+            }
+          ],
+          "note": "Indexed, before = 100. Down 60%"
+        }
+      ],
+      "problem": [
+        "Each step of a subscription lives in a different system: the app, subscription management, billing, customer management and provisioning. A failure at any hand-off becomes a customer complaint or a lost payment.",
+        "Telco partners added another layer. Their subscribers had to be billed and managed through OSN’s systems, on two flavours of set-top box."
+      ],
+      "pull": "Customers don’t see systems. They see whether signing up, paying and cancelling work.",
+      "approach": [
+        {
+          "title": "Mapped the lifecycle end to end",
+          "body": "Walked a subscriber from sign-up to renewal and cancellation to find every hand-off between systems."
+        },
+        {
+          "title": "Integrated BSS and OSS",
+          "body": "Integrated subscription, billing and customer management with OSS provisioning, which cut order processing time 60%."
+        },
+        {
+          "title": "Joined partner billing",
+          "body": "Migrated telco partners’ subscribers onto OSN, integrating billing and subscriptions through Evergent and ICC CRM."
+        },
+        {
+          "title": "Delivered carrier billing",
+          "body": "Delivered carrier billing across 4 markets and tracked payment success to 99.8%."
+        },
+        {
+          "title": "Added consent and communications",
+          "body": "With Marketing, Growth and Compliance, delivered consent and preference management, a communication calendar and rules engines."
+        }
+      ],
+      "methods": [
+        "BSS / OSS",
+        "Evergent",
+        "ICC CRM",
+        "Carrier billing",
+        "Consent and preferences",
+        "Rules engines",
+        "UAT",
+        "SLAs",
+        "Power BI",
+        "Jira"
+      ],
+      "decisionTable": {
+        "stake": "A broken hand-off between billing, CRM and provisioning is a customer who can’t watch what they paid for, or who pays twice.",
+        "options": [
+          {
+            "t": "Fix each system on its own roadmap",
+            "why": "Every team improves its own step while the hand-offs stay slow."
+          },
+          {
+            "t": "Deliver the lifecycle as one chain with one owner",
+            "why": "Order processing time fell 60%.",
+            "chosen": true
+          }
+        ],
+        "call": "I delivered the lifecycle as one chain with one owner, instead of letting each system’s roadmap set the order.",
+        "scope": "Mapped the hand-offs first, integrated BSS with OSS second, then partner billing, carrier billing and consent.",
+        "brought": "BSS, OSS and platform vendors and SIs, telco partners’ billing teams, and Marketing, Growth and Compliance."
+      },
+      "results": [
+        "Order processing time cut 60% by integrating BSS subscription, billing and customer management with OSS provisioning",
+        "Carrier billing delivered across 4 markets at 99.8% payment success",
+        "650K paid subscribers at 21% conversion on Switch TV, and $38M year-one revenue",
+        "Partner subscribers migrated onto OSN with billing and subscriptions integrated through Evergent and ICC CRM"
+      ],
+      "source": "Source: Mohit Singh résumés (OSN and Etisalat roles).",
+      "playbook": "governance-rhythm",
+      "sequence": seq(
+        [
+          {
+            "id": "cu",
+            "label": "Subscriber"
+          },
+          {
+            "id": "ap",
+            "label": "App / STB"
+          },
+          {
+            "id": "bss",
+            "label": "BSS",
+            "sub": "subscription · billing · CRM"
+          },
+          {
+            "id": "oss",
+            "label": "OSS",
+            "sub": "provisioning"
+          },
+          {
+            "id": "pa",
+            "label": "Payment",
+            "sub": "carrier billing"
+          }
+        ],
+        [
+          {
+            "when": "Sign up",
+            "from": "cu",
+            "to": "ap",
+            "label": "Choose a plan"
+          },
+          {
+            "when": "Order",
+            "from": "ap",
+            "to": "bss",
+            "label": "Create the subscription"
+          },
+          {
+            "when": "Provision",
+            "from": "bss",
+            "to": "oss",
+            "label": "Provision the entitlement"
+          },
+          {
+            "when": "Provision",
+            "from": "oss",
+            "to": "bss",
+            "label": "Active",
+            "kind": "reply"
+          },
+          {
+            "when": "Bill",
+            "from": "bss",
+            "to": "pa",
+            "label": "Charge through carrier billing"
+          },
+          {
+            "when": "Bill",
+            "from": "pa",
+            "to": "bss",
+            "label": "99.8% success",
+            "kind": "reply"
+          },
+          {
+            "when": "Renew",
+            "from": "bss",
+            "to": "cu",
+            "label": "Renewal and preferences"
+          }
+        ],
+        {
+          "v": "-60%",
+          "l": "order processing time"
+        },
+      )
+    },
+    {
+      "slug": "telco-stb-b2b2c-b2c",
+      "code": "P/08",
+      "tags": [
+        "OSN",
+        "Android STB",
+        "B2B2C · B2C"
+      ],
+      "title": "One Android STB platform for telco partners and OSN’s own customers.",
+      "card": "Vodafone Qatar, Omantel and du each moved their set-top boxes onto OSN’s platform, while OSN served its own subscribers on the same one. I delivered both from one release plan.",
+      "lede": "OSN sells to consumers directly (B2C) and through telcos that resell it to their subscribers (B2B2C). Both run on the same Android set-top box platform, in hybrid and IP-only versions, certified in 7 GCC markets. I delivered the platform and each partner’s migration onto it.",
+      "short": {
+        "before": "Each telco’s migration looked like a separate project on a separate plan, while OSN’s own customers waited on the same platform releases.",
+        "did": "One release plan across seven vendor workstreams, one reusable integration approach for every partner, and phased OTA rollout to every device.",
+        "why": "700K+ devices across 7 GCC markets at 99.8% uptime, and partner onboarding cut from 6 months to 3 weeks."
+      },
+      "kpis": [
+        {
+          "v": "700K+",
+          "l": "devices across 7 GCC markets"
+        },
+        {
+          "v": "3",
+          "l": "telco partners live on the platform"
+        },
+        {
+          "v": "6 mo → 3 wk",
+          "l": "partner onboarding"
+        },
+        {
+          "v": "0",
+          "l": "critical regressions across 7 versions"
+        }
+      ],
+      "flow": [
+        {
+          "label": "One platform, two customer types",
+          "sub": "B2C direct and B2B2C through telcos"
+        },
+        {
+          "label": "Integrated release plan",
+          "sub": "7 vendor workstreams"
+        },
+        {
+          "label": "Partner migrations",
+          "sub": "Hybrid and IP-only boxes"
+        },
+        {
+          "label": "Certify every version",
+          "sub": "Google, Amazon, TDRA, TRA"
+        },
+        {
+          "label": "Phased OTA and monitoring",
+          "sub": "Fleet health at each step"
+        }
+      ],
+      "compare": [
+        {
+          "title": "Partner onboarding time",
+          "rows": [
+            {
+              "label": "Before",
+              "value": 26,
+              "display": "~26 wks"
+            },
+            {
+              "label": "After",
+              "value": 3,
+              "display": "3 wks"
+            }
+          ],
+          "note": "Weeks, drawn to scale. 6 months ≈ 26 weeks"
+        }
+      ],
+      "problem": [
+        "A B2C customer and a telco’s subscriber use the same set-top box software but are served by different contracts, billing paths and launch dates. Every platform release has to work for both.",
+        "Partners also had to move their existing boxes onto OSN’s platform, in hybrid and IP-only versions, while certification by Google, Amazon and national regulators gated every version."
+      ],
+      "pull": "Two kinds of customer, one platform, and no room for a release that works for only one of them.",
+      "approach": [
+        {
+          "title": "Planned one platform for both customer types",
+          "body": "Kept B2C and B2B2C on one platform and one release plan, so a fix for one reached the other."
+        },
+        {
+          "title": "Held final technical authority",
+          "body": "Held final solution authority over architecture and API contracts across seven vendor workstreams."
+        },
+        {
+          "title": "Ran each partner migration",
+          "body": "Owned pre-requirements, API integration, deployment and release cadence for moving each telco’s set-top box base to OSN."
+        },
+        {
+          "title": "Certified every version",
+          "body": "Google GMS/CTS, Amazon, TDRA, TRA Qatar and TRA Oman: 6+ submission cycles, zero failures."
+        },
+        {
+          "title": "Rolled out in phases",
+          "body": "Phased OTA updates with fleet health dashboards, so a problem stopped at a fraction of the fleet."
+        }
+      ],
+      "methods": [
+        "Integrated release plan",
+        "UAT device matrix",
+        "ADB debugging",
+        "OTA phased rollout",
+        "Google GMS/CTS",
+        "TDRA / TRA",
+        "Datadog",
+        "Conviva",
+        "Evergent",
+        "ICC CRM",
+        "SteerCo"
+      ],
+      "decisionTable": {
+        "stake": "A release that works for OSN’s own customers but breaks a telco’s subscribers, or the reverse, damages a partner relationship and a certification cycle at once.",
+        "options": [
+          {
+            "t": "Maintain a separate build for each partner",
+            "why": "A custom approach per partner, every one slower than the last."
+          },
+          {
+            "t": "One platform and one integration approach for B2C and every B2B2C partner",
+            "why": "Every later launch was faster. Onboarding fell from 6 months to 3 weeks.",
+            "chosen": true
+          }
+        ],
+        "call": "I insisted on one shared standard for all three partners, even when one partner wanted a custom approach for its own launch.",
+        "scope": "Platform and release plan first, partner migrations second, then certification and phased OTA on every version.",
+        "brought": "Seven vendor workstreams, Vodafone Qatar, Omantel and du, and Google, Amazon and the regulators for certification."
+      },
+      "results": [
+        "700K+ devices across 7 GCC markets at 99.8% uptime",
+        "Seven platform versions and 90+ features with zero critical regressions",
+        "Google, Amazon, TDRA, TRA Qatar and TRA Oman: 6+ submission cycles, zero failures",
+        "Partner onboarding cut from 6 months to 3 weeks across 30+ live integrations"
+      ],
+      "source": "Source: Mohit Singh résumés.",
+      "playbook": "definition-of-done",
+      "sequence": seq(
+        [
+          {
+            "id": "me",
+            "label": "Mohit",
+            "sub": "delivery owner"
+          },
+          {
+            "id": "vd",
+            "label": "Vendors",
+            "sub": "7 workstreams"
+          },
+          {
+            "id": "tp",
+            "label": "Telco partners",
+            "sub": "B2B2C"
+          },
+          {
+            "id": "cs",
+            "label": "OSN customers",
+            "sub": "B2C"
+          },
+          {
+            "id": "fl",
+            "label": "Device fleet",
+            "sub": "700K+ STBs"
+          }
+        ],
+        [
+          {
+            "when": "Plan",
+            "from": "me",
+            "to": "vd",
+            "label": "One integrated release plan"
+          },
+          {
+            "when": "Build",
+            "from": "vd",
+            "to": "me",
+            "label": "Weekly SteerCo, war rooms",
+            "kind": "reply"
+          },
+          {
+            "when": "Partner",
+            "from": "me",
+            "to": "tp",
+            "label": "Migration plan, same API framework"
+          },
+          {
+            "when": "Partner",
+            "from": "tp",
+            "to": "me",
+            "label": "Subscribers and boxes ready",
+            "kind": "reply"
+          },
+          {
+            "when": "Release",
+            "from": "me",
+            "to": "fl",
+            "label": "Phased OTA rollout"
+          },
+          {
+            "when": "Serve",
+            "from": "fl",
+            "to": "cs",
+            "label": "Same platform for B2C customers"
+          },
+          {
+            "when": "Serve",
+            "from": "fl",
+            "to": "tp",
+            "label": "Same platform for telco subscribers"
+          }
+        ],
+        {
+          "v": "700K+",
+          "l": "devices on one platform, B2C and B2B2C"
+        },
+      )
+    },
+    {
+      "slug": "ai-products-delivery",
+      "code": "P/09",
+      "tags": [
+        "OSN",
+        "AI delivery",
+        "CMS · Recommendations"
+      ],
+      "title": "Taking an in-house AI CMS and a recommendation engine to production.",
+      "card": "An AI-enabled CMS with a curation workflow and a publishing scheduler, moved in-house from a vendor, and a Google Vertex AI recommendation engine. I delivered both through vendors, UAT and release.",
+      "lede": "Two AI products had to reach production safely: a CMS that curates, subtitles and schedules content across apps, set-top boxes and web, and a recommendation engine for 380K monthly users. Data scientists and architects built the models. I owned delivery.",
+      "short": {
+        "before": "Content was curated and published by hand, every viewer saw the same rails, and the CMS sat on a vendor platform.",
+        "did": "Delivered the in-house AI CMS (workflow, scheduling, AI subtitles and ad markers) and the Vertex AI recommendation engine, holding the release two weeks when scale testing found a flaw.",
+        "why": "Publishing fell from 48 hours to 18 minutes, 2,280 hours a month were saved, and recommendations drove a 32% retention uplift."
+      },
+      "kpis": [
+        {
+          "v": "48 h → 18 min",
+          "l": "publishing time"
+        },
+        {
+          "v": "2,280",
+          "l": "hours saved a month"
+        },
+        {
+          "v": "32%",
+          "l": "retention uplift"
+        },
+        {
+          "v": "23",
+          "l": "experiments before production"
+        }
+      ],
+      "flow": [
+        {
+          "label": "Define the AI use case",
+          "sub": "Inputs, relevance bar, success metrics"
+        },
+        {
+          "label": "Build with data scientists",
+          "sub": "Vertex AI, Whisper pipeline"
+        },
+        {
+          "label": "Test at scale",
+          "sub": "UAT, relevance and load"
+        },
+        {
+          "label": "Cut over safely",
+          "sub": "Blue-green CMS migration"
+        },
+        {
+          "label": "Run and improve",
+          "sub": "Adoption, A/B tests, SLAs"
+        }
+      ],
+      "compare": [
+        {
+          "title": "Time to publish",
+          "rows": [
+            {
+              "label": "Before",
+              "value": 2880,
+              "display": "48 hours"
+            },
+            {
+              "label": "After",
+              "value": 18,
+              "display": "18 min"
+            }
+          ],
+          "note": "Minutes, drawn to scale"
+        }
+      ],
+      "problem": [
+        "AI features can look impressive in a demo and fail at scale. A recommendation model that looks fine on a sample can behave very differently across a whole subscriber base, and a CMS cutover touches every title and every viewer.",
+        "Both products also depended on vendors, partner telcos (the CMS was sold to telcos as B2B SaaS) and a live platform that could not go down."
+      ],
+      "pull": "An AI product is delivered when it works for everyone who uses it, not just in the demo.",
+      "approach": [
+        {
+          "title": "Agreed what good means first",
+          "body": "Relevance criteria and success metrics were written before model work, so every launch decision had a number behind it."
+        },
+        {
+          "title": "Delivered the CMS workflow and scheduler",
+          "body": "Ingestion, AI enrichment (English subtitles, transcripts, ad-break detection, metadata), curator approval and scheduled publishing across apps, set-top boxes and web."
+        },
+        {
+          "title": "Held the release",
+          "body": "Scale testing found recommendations filtered only by age rating. I held the release two weeks and we re-tested to about 9 in 10 relevant."
+        },
+        {
+          "title": "Cut over without downtime",
+          "body": "Led the move from a vendor CMS to the in-house one, with a blue-green migration for 680K active users and zero downtime."
+        },
+        {
+          "title": "Sold it as B2B SaaS",
+          "body": "Onboarded 3 telco customers onto the CMS, with 12 curators managing 25,000+ titles."
+        }
+      ],
+      "methods": [
+        "Google Vertex AI",
+        "OpenAI Whisper",
+        "Agentic curation",
+        "A/B testing",
+        "Blue-green migration",
+        "UAT",
+        "SteerCo",
+        "SLAs"
+      ],
+      "decisionTable": {
+        "stake": "AI that is wrong one time in three teaches users to ignore it, and a failed CMS cutover touches every title and every viewer.",
+        "options": [
+          {
+            "t": "Ship the recommendation engine on schedule",
+            "why": "Everyone wanted to ship."
+          },
+          {
+            "t": "Hold the release and re-test until about 9 in 10 were relevant",
+            "why": "Two weeks later it drove a 32% retention uplift.",
+            "chosen": true
+          }
+        ],
+        "call": "Two weeks before launch, scale testing showed recommendations were only being filtered by age rating. I held the release.",
+        "scope": "Defined relevance first, then the CMS workflow and scheduler, then scale testing, then cutover.",
+        "brought": "Data scientists and architects, the CMS and AI vendors, 12 content curators, and 3 telco customers on the B2B SaaS version."
+      },
+      "results": [
+        "Publishing cut from 48 hours to 18 minutes, saving 2,280 hours a month",
+        "32% retention uplift from the recommendation engine across 380K monthly active users",
+        "Recommendation release held 2 weeks and re-tested to about 9 in 10 relevant",
+        "CMS moved in-house with zero downtime for 680K active users",
+        "B2B SaaS to 3 telco customers, with 12 curators managing 25,000+ titles"
+      ],
+      "source": "Source: Mohit Singh résumés. The CMS scheduler is described as Mohit stated it. CONFIRM the detail.",
+      "playbook": "governance-rhythm",
+      "sequence": seq(
+        [
+          {
+            "id": "ds",
+            "label": "Data science"
+          },
+          {
+            "id": "me",
+            "label": "Mohit",
+            "sub": "delivery owner"
+          },
+          {
+            "id": "vd",
+            "label": "Vendors"
+          },
+          {
+            "id": "qa",
+            "label": "Scale test"
+          },
+          {
+            "id": "us",
+            "label": "Viewers and curators"
+          }
+        ],
+        [
+          {
+            "when": "Define",
+            "from": "me",
+            "to": "ds",
+            "label": "Use case, relevance bar"
+          },
+          {
+            "when": "Build",
+            "from": "ds",
+            "to": "me",
+            "label": "Models and AI pipeline",
+            "kind": "reply"
+          },
+          {
+            "when": "Test",
+            "from": "me",
+            "to": "qa",
+            "label": "Scale and relevance test"
+          },
+          {
+            "when": "Test",
+            "from": "qa",
+            "to": "me",
+            "label": "Flaw found: age filter only",
+            "kind": "reply"
+          },
+          {
+            "when": "Hold",
+            "from": "me",
+            "to": "me",
+            "label": "Release held 2 weeks",
+            "kind": "note"
+          },
+          {
+            "when": "Retest",
+            "from": "ds",
+            "to": "qa",
+            "label": "Re-test until relevant"
+          },
+          {
+            "when": "Launch",
+            "from": "me",
+            "to": "us",
+            "label": "Cutover, zero downtime"
+          }
+        ],
+        {
+          "v": "32%",
+          "l": "retention uplift, 380K monthly users"
+        },
+      )
+    },
   ],
 
   wont: {
@@ -644,6 +1517,21 @@ export default {
       { days: 'Days 1–30', name: 'Baseline', points: ['Read the contract, plan, RAID log and vendor SOWs', 'Review release history, incidents and SLA performance', 'Meet sponsors, engineering leads and every vendor', 'Agree what “done” means'], out: 'One honest status and a ranked risk register.' },
       { days: 'Days 31–60', name: 'Install the rhythm', points: ['Weekly status and RAID review, with a steering cadence for leadership', 'Change Advisory Board and a shared Definition of Done', 'Escalation paths with owners and response times', 'Re-baselined plan with named owners and dates'], out: 'A delivery cadence every team and vendor follows.' },
       { days: 'Days 61–90', name: 'Prove it', points: ['Push a release through readiness checks and a tested rollback', 'Dashboards for delivery, release and incident health', 'Vendor scorecards tied to SLAs and credits', 'Hand the habits to the team so they outlast me'], out: 'A measured release and a team that runs the cadence itself.' },
+    ],
+  },
+
+  aiPhases: {
+    id: 'ai-phases',
+    title: 'AI in every phase.',
+    kicker: 'From discovery to operations',
+    intro: 'AI is part of how I deliver, not a side project. Here is where I use it at each phase of a project, and what I shipped with it.',
+    phases: [
+      { n: '01', phase: 'Discover', title: 'Draft, then verify', body: 'AI-assisted documentation drafts charters, risk registers and acceptance criteria. The team reviews every line before it becomes a baseline.', tools: ['Claude Code', 'AI-assisted documentation'] },
+      { n: '02', phase: 'Plan', title: 'One tracker for the portfolio', body: 'My AI Program Manager tool, built with Claude Code, tracks 5 to 7 parallel projects: milestones, risks, dependencies and status in one place.', tools: ['AI Program Manager tool', 'Claude Code'] },
+      { n: '03', phase: 'Build', title: 'AI products, delivered to production', body: 'I delivered an in-house AI CMS (curation workflow, publishing scheduler, Whisper subtitles, ad-break detection) and a Google Vertex AI recommendation engine.', tools: ['Google Vertex AI', 'OpenAI Whisper', 'Agentic curation'] },
+      { n: '04', phase: 'Test', title: 'Agents that check the device', body: 'An ADB-based set-top box automation tool whose agents check subtitle and audio tracks. Relevance testing held one release two weeks.', tools: ['ADB automation agents', 'Relevance testing', 'A/B testing'] },
+      { n: '05', phase: 'Release', title: 'Read the logs faster', body: 'Claude Code reads logs and queries data during incidents, next to Datadog, Conviva, CleverTap and Firebase. Incident detection fell from 90 minutes to 2.', tools: ['Claude Code', 'Datadog', 'Conviva'] },
+      { n: '06', phase: 'Operate', title: 'Support that scales', body: 'KB Studio, an agentic RAG assistant for customer care, and ML personalisation measured through A/B tests.', tools: ['KB Studio (agentic RAG)', 'pgvector', 'ML personalisation'] },
     ],
   },
 
@@ -835,6 +1723,7 @@ export default {
           { name: 'Risk and RAID management', level: 5, years: '10+ yrs', evidence: 'Caught a cross-organisation dependency 6 weeks early and escalated it with an impact analysis, avoiding a 3-week launch delay.', link: 'government-contract' },
           { name: 'Executive reporting and SteerCo', level: 5, years: '6+ yrs', evidence: 'Weekly COO/VP steering, monthly steering committees and quarterly business reviews at OSN.', link: 'government-contract' },
           { name: 'Vendor and contract management', level: 5, years: '6+ yrs', evidence: '7 vendor workstreams with final solution authority, SOWs, POs, invoices and SLA credits enforced.', link: 'android-stb-platform' },
+          { name: 'Multi-country vendor and team management', level: 5, years: '10+ yrs', evidence: 'Seven vendor workstreams, a 21-person team across 3 countries, offshore teams at Etisalat, and delivery across 7 GCC markets.', link: 'government-contract' },
           { name: 'SOW management', level: 5, years: '8+ yrs', evidence: 'Ran SOWs, POs, invoices and SLAs across 7 vendor workstreams, enforced vendor credits and held a $6M budget with zero overrun.', link: 'android-stb-platform' },
           { name: 'Budget and cost control', level: 4, years: '6+ yrs', evidence: '$6M annual budget with zero overrun, run costs cut 18%, $4.2M freed. Switch TV 8% under budget.', link: 'switch-tv-platform' },
           { name: 'PMO set-up and standards', level: 4, years: '4+ yrs', evidence: 'Stage gates, RACI, charters and templates across 5 to 7 parallel projects. Mentored 3 associate PMs.', link: 'government-contract' },
@@ -875,6 +1764,9 @@ export default {
         summary: 'Using AI to run delivery, and delivering AI products to production.',
         items: [
           { name: 'AI-assisted delivery (Claude Code)', level: 5, years: '2+ yrs', evidence: 'Built my own AI Program Manager tool with Claude Code and ran the whole OSN portfolio of 5 to 7 parallel projects on it.', link: 'government-contract' },
+          { name: 'AI in discovery and documentation', level: 5, years: '2+ yrs', evidence: 'Claude Code drafts charters, risk registers, acceptance criteria and test cases, and the team reviews every line before it becomes a baseline.', link: 'government-contract' },
+          { name: 'AI-assisted testing and QA agents', level: 4, years: '2+ yrs', evidence: 'An ADB-based set-top box automation tool whose agents check subtitle and audio tracks, plus relevance testing that held a release two weeks.', link: 'ai-products-delivery' },
+          { name: 'AI in release and operations', level: 4, years: '2+ yrs', evidence: 'Claude Code reads logs and queries data during incidents, alongside Datadog, Conviva, CleverTap and Firebase. Detection fell from 90 minutes to 2.', link: 'release-governance' },
           { name: 'Delivering AI products to production', level: 4, years: '4+ yrs', evidence: 'Google Recommendation AI on STB and companion app (32% retention uplift) and the AI-enabled CMS migration.', link: 'android-stb-platform' },
           { name: 'Agentic AI tools', level: 4, years: '2+ yrs', evidence: 'An ADB-based set-top box automation tool whose agents check subtitle and audio tracks, and an agentic OCR crawler.' },
           { name: 'ML in production', level: 3, years: '5+ yrs', evidence: 'ML personalisation from pilot to production in 8 months at Etisalat. ML fraud models in banking (89% accuracy).' },
@@ -895,6 +1787,8 @@ export default {
           { name: 'Android TV and STB platforms', level: 5, years: '4+ yrs', evidence: 'Debugged devices over ADB and shipped 7 platform versions to 700K+ devices.', link: 'android-stb-platform' },
           { name: 'Java and SQL', level: 5, years: '5+ yrs', evidence: 'Started as a Java developer. SQL optimisation cut latency 93% (30 seconds to 2).' },
           { name: 'Mobile apps (Android and iOS)', level: 5, years: '8+ yrs', evidence: 'Delivered mobile apps on Android and iOS: 40+ releases a year across mobile, web and firmware with zero failed deployments.', link: 'release-governance' },
+          { name: 'Subscription lifecycle management', level: 5, years: '6+ yrs', evidence: 'Integrated BSS subscription, billing and customer management with OSS provisioning, cutting order processing time 60%, with carrier billing in 4 markets.', link: 'subscription-lifecycle' },
+          { name: 'Android STB delivery for B2B2C and B2C', level: 5, years: '4+ yrs', evidence: 'One Android STB platform for three telco partners and OSN’s own customers: 700K+ devices, 7 GCC markets, partner onboarding down to 3 weeks.', link: 'telco-stb-b2b2c-b2c' },
         ],
       },
       {
@@ -935,7 +1829,7 @@ export default {
       when: 'Jul 2022 – present',
       org: 'OSN (Orbit Showtime Network)',
       role: 'Senior Technical Software Delivery Manager',
-      body: '7 products, 5 to 7 parallel projects, 7 vendor workstreams and a $6M budget. A $25M government contract 3 weeks early, 40+ releases a year with zero failed deployments, Project of the Year 2025.',
+      body: 'Delivery owner for 7 products: the Android STB platform for telco B2B2C and B2C customers, MyOSN and the consumer apps, subscription lifecycle integrations, and an in-house AI CMS and recommendation engine. 7 vendor workstreams across several countries, a $6M budget, 40+ releases a year with zero failed deployments, Project of the Year 2025.',
     },
     {
       when: 'Feb 2020 – Jul 2022',

@@ -49,3 +49,15 @@ Each case study now has a "The decision" table (what was at stake, options I wei
 how I scoped it, who I brought along). The "call I made" rows reuse the hard calls from your résumés. The
 **"options I weighed" rows are inferred** from what each project's text implies, so read each one and edit the
 option you actually considered in `decisionTable.options` in `src/content.js`. Delete any row you can't stand behind.
+
+## 5. New case studies and AI sections (added in the latest update)
+
+New case studies (MyOSN and the consumer apps, subscription lifecycle, Android STB for telco B2B2C and B2C, and the AI CMS
+and recommendation engine as delivery stories) are written **only from facts already in your résumés**. Please check:
+
+- **MyOSN:** the résumé mentions MyOSN retail as part of the roadmap you shaped. The release and uptime figures shown are
+  platform-wide. Tell me which apply to MyOSN specifically, and what you delivered there.
+- **Subscription lifecycle:** the 60% order-processing cut, 4-market carrier billing and Evergent / ICC CRM facts come from
+  the résumés. The "call I made" and "options weighed" rows are inferred.
+- **AI CMS "workflow and scheduler":** the résumé says "curation workflow". The scheduler is as you described it.
+- **"AI in every phase":** every tool named (Claude Code, Vertex AI, Whisper, KB Studio, ADB agents) is from your résumés.

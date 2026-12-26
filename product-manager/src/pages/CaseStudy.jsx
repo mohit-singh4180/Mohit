@@ -6,6 +6,7 @@ import SequenceDiagram from '../components/SequenceDiagram.jsx';
 import { DecisionTable, Emph, SectionNav } from '../components/CaseParts.jsx';
 import { Reveal } from '../components/Motion.jsx';
 import NotFound from './NotFound.jsx';
+import caseFaq from '../caseFaq.js';
 
 function Body({ id, title, children }) {
   return (
@@ -23,6 +24,7 @@ export default function CaseStudy() {
   const others = content.work.filter((x) => x.slug !== slug);
   const pb = content.playbooks.find((p) => p.slug === w.playbook);
   const hasCompare = w.compare?.length > 0;
+  const faq = caseFaq(w);
   const navItems = [
     { id: 'figs', label: 'Figures' },
     { id: 'problem', label: 'Problem' },
@@ -30,6 +32,7 @@ export default function CaseStudy() {
     { id: 'ran', label: 'How it ran' },
     w.sequence && { id: 'workflow', label: 'Workflow' },
     { id: 'results', label: 'Results' },
+    faq.length > 0 && { id: 'faq', label: 'Quick answers' },
   ].filter(Boolean);
 
   return (
@@ -98,6 +101,19 @@ export default function CaseStudy() {
           <ul className="results">{w.results.map((r) => <li key={r}><Emph text={r} /></li>)}</ul>
           {w.source && <p className="source">{w.source}</p>}
         </Body>
+
+        {faq.length > 0 && (
+          <Body id="faq" title="Quick answers">
+            <div className="qa">
+              {faq.map((f) => (
+                <details key={f.q}>
+                  <summary>{f.q}</summary>
+                  <p><Emph text={f.a} /></p>
+                </details>
+              ))}
+            </div>
+          </Body>
+        )}
 
         {w.next && <Body id="next" title="What I’d do next"><p><Emph text={w.next} /></p></Body>}
 

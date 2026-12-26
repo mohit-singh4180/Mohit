@@ -15,13 +15,17 @@ export default {
     title: 'Mohit Singh · Technical Program Manager',
     description:
       'Senior technical program manager in Dubai. A 7-product portfolio with 5 to 7 parallel projects, a B2B2C telco programme worth $12M+ ARR, and SAFe across 5 teams that cut cycle time 82%.',
-    keywords: ["Senior Technical Program Manager Dubai", "Technical Program Manager UAE", "programme manager Dubai", "portfolio manager", "SAFe program manager", "dependency management", "PMO set-up", "B2B2C telecom programme", "cross-functional programme delivery"],
+    keywords: ['Mohit Singh', 'Mohit Singh Dubai', 'Mohit Singh technical program manager', 'subscription lifecycle programme', 'Android STB programme', 'B2B2C telco programme', 'MyOSN programme', 'AI programme delivery', 'multi-country vendor management', 'SOW management', 'microservices'],
     faq: [
       { q: "Who is Mohit Singh?", a: "Mohit Singh is a senior technical program manager in Dubai with 13+ years running technology programmes across teams, vendors, countries and companies. He is PMP and SAFe 6 POPM certified." },
       { q: "What programmes has Mohit Singh run?", a: "A B2B2C programme joining Vodafone Qatar, Omantel and du that reached $12M+ ARR and Project of the Year 2025, SAFe PI planning across 5 engineering teams that cut cycle time 82%, and a portfolio of 7 products and 5 to 7 parallel projects run on an AI Program Manager tool he built." },
       { q: "How does Mohit Singh manage cross-team dependencies?", a: "He maps dependencies across engineering, product, operations, legal, finance and partners, then escalates early with an impact analysis. He caught one cross-organisation dependency 6 weeks early, avoiding a 3-week launch delay." },
       { q: "Which certifications does Mohit Singh hold?", a: "PMP, SAFe 6 Product Owner / Product Manager, IBM AI Product Manager and AWS AI Bedrock Specialization." },
       { q: "Is Mohit Singh open to new roles?", a: "Yes. He is open to senior technical program manager roles in the UAE and beyond, and is willing to relocate." },
+      { q: 'What programmes has Mohit Singh run for telcos?', a: 'A B2B2C programme joining Vodafone Qatar, Omantel and du with one plan and one API standard, and Android STB delivery for those telcos and OSN’s own customers across 7 GCC markets.' },
+      { q: 'Does Mohit Singh have subscription lifecycle programme experience?', a: 'Yes. He delivered BSS, OSS, billing, CRM and partner systems as one chain, cutting order processing time 60%, with carrier billing across 4 markets at 99.8% payment success.' },
+      { q: 'How does Mohit Singh manage vendors across countries?', a: 'He ran seven vendor workstreams and three telco partners in different countries under one programme, with weekly steering, shared standards and enforced SLAs.' },
+      { q: 'How does Mohit Singh use AI as a programme manager?', a: 'He built an AI Program Manager tool with Claude Code that tracks 5 to 7 parallel projects, and delivered the in-house AI CMS and a Vertex AI recommendation engine.' },
     ],
   },
 
@@ -144,7 +148,7 @@ export default {
   workTitle: 'The programmes.',
   workKicker: 'Cross-team, cross-company, measured',
   workIntro:
-    'Five programmes where the hard part was getting many teams, vendors and organisations to move as one. For each: what was connected, how I ran it, and what it delivered.',
+    'Eight programmes where the hard part was getting many teams, vendors and organisations to move as one. For each: what was connected, how I ran it, and what it delivered.',
 
   work: [
     {
@@ -611,6 +615,640 @@ export default {
       source: 'Source: Mohit Singh résumés (Senior Technical Manager IT, Systems Delivery, IT Service Delivery).',
       playbook: 'pi-planning',
     },
+    {
+      "slug": "myosn-app-programme",
+      "code": "P/06",
+      "tags": [
+        "OSN",
+        "Consumer apps",
+        "Cross-channel programme"
+      ],
+      "title": "MyOSN, OSN.com and the apps: one programme across three channels.",
+      "card": "Three customer channels, one payments, billing and CRM stack and a 700K+ device estate. I joined the dependencies between them into one programme and one release plan.",
+      "lede": "OSN’s consumer business runs through its apps, OSN.com and MyOSN retail. Each channel depends on the same backend, the same vendors and the same release train. I ran them as one programme, because the risks sit between the channels.",
+      "short": {
+        "before": "Three channels planning and releasing separately, with shared dependencies on billing, CRM and vendors that nobody owned.",
+        "did": "One roadmap and one integrated release plan across the channels, a change board for every release, and staged rollout with tested rollback.",
+        "why": "40+ releases a year with zero failed deployments, 99.8% uptime and incident detection cut from 90 minutes to 2."
+      },
+      "kpis": [
+        {
+          "v": "3",
+          "l": "channels run as one programme"
+        },
+        {
+          "v": "40+",
+          "l": "releases a year, zero failed deployments"
+        },
+        {
+          "v": "99.8%",
+          "l": "platform uptime"
+        },
+        {
+          "v": "24%",
+          "l": "less manual release coordination"
+        }
+      ],
+      "flow": [
+        {
+          "label": "Map the shared dependencies",
+          "sub": "Payments, billing, CRM, vendors"
+        },
+        {
+          "label": "One roadmap and plan",
+          "sub": "Apps, OSN.com, MyOSN retail"
+        },
+        {
+          "label": "Common governance",
+          "sub": "Change board, stage gates, RACI"
+        },
+        {
+          "label": "Release together",
+          "sub": "Staged rollout, tested rollback"
+        },
+        {
+          "label": "Report to leadership",
+          "sub": "Weekly steering, Power BI dashboards"
+        }
+      ],
+      "compare": [
+        {
+          "title": "Manual release coordination",
+          "rows": [
+            {
+              "label": "Before",
+              "value": 100,
+              "display": "100"
+            },
+            {
+              "label": "After",
+              "value": 76,
+              "display": "76"
+            }
+          ],
+          "note": "Indexed, before = 100. Down 24%"
+        }
+      ],
+      "problem": [
+        "Each channel owned its own backlog, but all three leaned on the same billing, CRM and vendor teams. A change in one could break another, and no team had that on its risk list.",
+        "Leadership wanted one view of consumer delivery, and got three separate status reports."
+      ],
+      "pull": "Each channel can be green while the customer’s journey across them is broken.",
+      "approach": [
+        {
+          "title": "Mapped what the channels share",
+          "body": "Listed every dependency on payments, billing, CRM and vendors across the apps, OSN.com and MyOSN retail."
+        },
+        {
+          "title": "Planned them as one programme",
+          "body": "One roadmap, shared milestones and one integrated release plan."
+        },
+        {
+          "title": "Governed lightly",
+          "body": "Stage gates, RACI and a Change Advisory Board for every change, applied the same way to every channel."
+        },
+        {
+          "title": "Released in stages",
+          "body": "Staged rollouts with a tested rollback, so a problem stopped before it reached everyone."
+        },
+        {
+          "title": "Reported once",
+          "body": "Weekly steering and Power BI dashboards on ARPU, NPS/CSAT, OKRs, risks and benefits."
+        }
+      ],
+      "methods": [
+        "Dependency map",
+        "Integrated release plan",
+        "Change Advisory Board",
+        "Stage gates",
+        "RACI",
+        "Power BI",
+        "Datadog",
+        "Jira",
+        "ServiceNow"
+      ],
+      "decisionTable": {
+        "stake": "A shared dependency that nobody owns is the cheapest risk to ignore and the most expensive to meet late.",
+        "options": [
+          {
+            "t": "Let each channel run its own programme",
+            "why": "Three green reports and no view of the shared risk."
+          },
+          {
+            "t": "One programme with one release plan across the channels",
+            "why": "40+ releases a year, zero failed deployments.",
+            "chosen": true
+          }
+        ],
+        "call": "I took ownership of the dependencies between the channels, since no channel team had them on its list.",
+        "scope": "Dependencies first, then the shared plan, then common governance, then rollout and reporting.",
+        "brought": "Mobile, web and backend teams, the vendors behind them, the C-suite through weekly steering, and the service desk."
+      },
+      "results": [
+        "40+ releases a year with zero failed deployments across mobile, web and firmware",
+        "99.8% platform uptime, with incident detection cut from 90 minutes to 2",
+        "Manual release coordination cut 24%",
+        "One programme view of three customer channels for leadership"
+      ],
+      "source": "Source: Mohit Singh résumés. Platform-wide figures are shown for the whole programme. CONFIRM any that apply to one product only.",
+      "playbook": "dependency-escalation",
+      "sequence": seq(
+        [
+          {
+            "id": "me",
+            "label": "Mohit",
+            "sub": "programme owner"
+          },
+          {
+            "id": "ch",
+            "label": "Channel teams",
+            "sub": "apps · web · MyOSN"
+          },
+          {
+            "id": "vd",
+            "label": "Shared vendors",
+            "sub": "billing · CRM"
+          },
+          {
+            "id": "ld",
+            "label": "Leadership",
+            "sub": "COO / VP"
+          }
+        ],
+        [
+          {
+            "when": "Map",
+            "from": "me",
+            "to": "ch",
+            "label": "Shared dependencies and owners"
+          },
+          {
+            "when": "Map",
+            "from": "ch",
+            "to": "me",
+            "label": "Risks and constraints",
+            "kind": "reply"
+          },
+          {
+            "when": "Plan",
+            "from": "me",
+            "to": "vd",
+            "label": "One integrated release plan"
+          },
+          {
+            "when": "Plan",
+            "from": "vd",
+            "to": "me",
+            "label": "Commitments and dates",
+            "kind": "reply"
+          },
+          {
+            "when": "Release",
+            "from": "me",
+            "to": "ch",
+            "label": "Staged rollout, rollback tested"
+          },
+          {
+            "when": "Report",
+            "from": "me",
+            "to": "ld",
+            "label": "One view, risks and decisions"
+          }
+        ],
+        {
+          "v": "40+",
+          "l": "releases a year, none failed"
+        },
+      )
+    },
+    {
+      "slug": "subscription-lifecycle",
+      "code": "P/07",
+      "tags": [
+        "OSN · Etisalat",
+        "Subscription programme",
+        "BSS / OSS"
+      ],
+      "title": "Subscription lifecycle: BSS, OSS, billing and partners as one programme.",
+      "card": "Sign-up, provisioning, billing, CRM and renewal each belong to a different system and vendor. I sequenced the dependencies between them and delivered the lifecycle end to end.",
+      "lede": "A subscriber’s journey crosses BSS, OSS, billing, CRM, partner systems and carrier billing. The risk lives in the hand-offs, and no vendor owns a hand-off. As programme manager I did.",
+      "short": {
+        "before": "Subscription, billing, customer management and provisioning were delivered by separate teams and vendors, with slow hand-offs between them.",
+        "did": "One programme plan across BSS and OSS, partner billing through Evergent and ICC CRM, and carrier billing in 4 markets.",
+        "why": "Order processing time down 60%, 99.8% payment success, and 650K paid subscribers at 21% conversion."
+      },
+      "kpis": [
+        {
+          "v": "60%",
+          "l": "faster order processing"
+        },
+        {
+          "v": "4",
+          "l": "markets with carrier billing"
+        },
+        {
+          "v": "99.8%",
+          "l": "payment success"
+        },
+        {
+          "v": "650K",
+          "l": "paid subscribers"
+        }
+      ],
+      "flow": [
+        {
+          "label": "Map the hand-offs",
+          "sub": "App, BSS, billing, CRM, OSS"
+        },
+        {
+          "label": "Sequence the dependencies",
+          "sub": "Which integration unblocks which"
+        },
+        {
+          "label": "Deliver BSS with OSS",
+          "sub": "Subscription, billing, provisioning"
+        },
+        {
+          "label": "Onboard partners",
+          "sub": "Evergent and ICC CRM"
+        },
+        {
+          "label": "Go live market by market",
+          "sub": "Carrier billing in 4 markets"
+        }
+      ],
+      "compare": [
+        {
+          "title": "Order processing time",
+          "rows": [
+            {
+              "label": "Before",
+              "value": 100,
+              "display": "100"
+            },
+            {
+              "label": "After",
+              "value": 40,
+              "display": "40"
+            }
+          ],
+          "note": "Indexed, before = 100. Down 60%"
+        }
+      ],
+      "problem": [
+        "Every system in a subscription chain was delivered correctly on its own and the chain was still slow, because the failures sat in the hand-offs between systems and vendors.",
+        "Four carrier-billing markets and three telco partners multiplied the dependencies, each with its own go-live date."
+      ],
+      "pull": "In a subscription chain, the weakest hand-off sets the customer’s experience.",
+      "approach": [
+        {
+          "title": "Mapped every hand-off",
+          "body": "Walked sign-up to renewal across the app, BSS, billing, CRM and OSS to find each dependency and its owner."
+        },
+        {
+          "title": "Sequenced the work",
+          "body": "Ordered the integrations by what unblocked what, so no team waited on another."
+        },
+        {
+          "title": "Delivered BSS and OSS together",
+          "body": "Integrated subscription, billing and customer management with OSS provisioning, cutting order processing time 60%."
+        },
+        {
+          "title": "Brought partners onto one path",
+          "body": "Migrated telco partners’ subscribers onto OSN through Evergent and ICC CRM."
+        },
+        {
+          "title": "Went live by market",
+          "body": "Carrier billing across 4 markets, each tracked to payment success of 99.8%."
+        }
+      ],
+      "methods": [
+        "Dependency mapping",
+        "Integrated plan",
+        "BSS / OSS",
+        "Evergent",
+        "ICC CRM",
+        "Carrier billing",
+        "UAT sign-off",
+        "SLAs",
+        "RAID log",
+        "SteerCo"
+      ],
+      "decisionTable": {
+        "stake": "Delivering each system on time is not the same as delivering a subscription that works. The customer meets the chain, not the parts.",
+        "options": [
+          {
+            "t": "Hold each vendor to its own milestones",
+            "why": "Every milestone met while the hand-offs stayed slow."
+          },
+          {
+            "t": "Own the hand-offs as part of the programme plan",
+            "why": "Order processing time fell 60%.",
+            "chosen": true
+          }
+        ],
+        "call": "I made the hand-offs between systems an explicit deliverable with an owner and a date.",
+        "scope": "Hand-off map first, sequencing second, BSS with OSS third, then partners and markets.",
+        "brought": "BSS, OSS and platform vendors and SIs, telco partners, carrier-billing teams and Compliance."
+      },
+      "results": [
+        "Order processing time cut 60% across BSS, billing, CRM and OSS",
+        "Carrier billing delivered across 4 markets at 99.8% payment success",
+        "650K paid subscribers at 21% conversion, and $38M year-one revenue on Switch TV",
+        "Partner subscribers migrated onto OSN through Evergent and ICC CRM"
+      ],
+      "source": "Source: Mohit Singh résumés (OSN and Etisalat roles).",
+      "playbook": "dependency-escalation",
+      "sequence": seq(
+        [
+          {
+            "id": "me",
+            "label": "Mohit",
+            "sub": "programme owner"
+          },
+          {
+            "id": "bss",
+            "label": "BSS and billing",
+            "sub": "vendors"
+          },
+          {
+            "id": "oss",
+            "label": "OSS",
+            "sub": "provisioning"
+          },
+          {
+            "id": "pa",
+            "label": "Partners",
+            "sub": "telcos"
+          },
+          {
+            "id": "ld",
+            "label": "Leadership"
+          }
+        ],
+        [
+          {
+            "when": "Map",
+            "from": "me",
+            "to": "bss",
+            "label": "Hand-offs and owners"
+          },
+          {
+            "when": "Sequence",
+            "from": "me",
+            "to": "oss",
+            "label": "What unblocks what"
+          },
+          {
+            "when": "Deliver",
+            "from": "bss",
+            "to": "oss",
+            "label": "Order to provisioning"
+          },
+          {
+            "when": "Deliver",
+            "from": "oss",
+            "to": "bss",
+            "label": "Active entitlement",
+            "kind": "reply"
+          },
+          {
+            "when": "Partner",
+            "from": "me",
+            "to": "pa",
+            "label": "Migration through Evergent and ICC CRM"
+          },
+          {
+            "when": "Go live",
+            "from": "me",
+            "to": "ld",
+            "label": "Market by market, risks and decisions"
+          }
+        ],
+        {
+          "v": "-60%",
+          "l": "order processing time"
+        },
+      )
+    },
+    {
+      "slug": "telco-stb-b2b2c-b2c",
+      "code": "P/08",
+      "tags": [
+        "OSN",
+        "Android STB",
+        "B2B2C · B2C programme"
+      ],
+      "title": "Android STB for three telcos and OSN’s own customers, run as one programme.",
+      "card": "Vodafone Qatar, Omantel and du moved their set-top boxes onto OSN’s platform while OSN’s own customers stayed on it. Seven vendors, seven markets and one dependency map.",
+      "lede": "One Android STB platform serves B2C and B2B2C customers across 7 GCC markets, in hybrid and IP-only versions. Every partner migration and every platform release depends on the same seven vendor workstreams and the same certifiers. I ran it as one programme.",
+      "short": {
+        "before": "Each telco’s migration was planned as a separate project, so shared vendors and certifiers were over-committed and lessons never travelled.",
+        "did": "One plan and dependency map across 7 vendor workstreams and 3 partners, one governance model, and a reusable integration playbook.",
+        "why": "Partner onboarding cut from 6 months to 3 weeks, 700K+ devices at 99.8% uptime, and 100% on-time partner launches."
+      },
+      "kpis": [
+        {
+          "v": "3 + 1",
+          "l": "telcos plus OSN direct, one platform"
+        },
+        {
+          "v": "7",
+          "l": "vendor workstreams in one plan"
+        },
+        {
+          "v": "6 mo → 3 wk",
+          "l": "partner onboarding"
+        },
+        {
+          "v": "100%",
+          "l": "on-time partner launches"
+        }
+      ],
+      "flow": [
+        {
+          "label": "Map vendors and certifiers",
+          "sub": "7 workstreams, Google, Amazon, TDRA, TRA"
+        },
+        {
+          "label": "One plan for B2C and B2B2C",
+          "sub": "Shared milestones and governance"
+        },
+        {
+          "label": "Run each partner migration",
+          "sub": "Hybrid and IP-only boxes"
+        },
+        {
+          "label": "Certify and roll out",
+          "sub": "6+ cycles, phased OTA"
+        },
+        {
+          "label": "Feed lessons forward",
+          "sub": "Blameless post-mortems into a playbook"
+        }
+      ],
+      "compare": [
+        {
+          "title": "Partner onboarding time",
+          "rows": [
+            {
+              "label": "Before",
+              "value": 26,
+              "display": "~26 wks"
+            },
+            {
+              "label": "After",
+              "value": 3,
+              "display": "3 wks"
+            }
+          ],
+          "note": "Weeks, drawn to scale. 6 months ≈ 26 weeks"
+        }
+      ],
+      "problem": [
+        "Three telcos and OSN’s own customers all depended on the same vendors, device certification cycles and platform releases. Planned separately, they competed for the same people and dates.",
+        "Each partner also wanted a different launch date and, in some cases, a custom approach."
+      ],
+      "pull": "Four customers, one set of vendors. The dependencies were the programme.",
+      "approach": [
+        {
+          "title": "Mapped the shared dependencies",
+          "body": "Put vendors, certifiers, releases and partner dates in one dependency map."
+        },
+        {
+          "title": "Linked the projects",
+          "body": "Joined the partner integrations into one B2B2C programme with one plan, shared milestones and one governance model."
+        },
+        {
+          "title": "Standardised the interface",
+          "body": "A reusable REST API framework, so every partner integrated the same way."
+        },
+        {
+          "title": "Ran the migrations",
+          "body": "Owned pre-requirements, API integration, deployment and release cadence for each partner’s set-top box base."
+        },
+        {
+          "title": "Turned lessons into a playbook",
+          "body": "Blameless post-mortems after each launch fed a reusable integration playbook."
+        }
+      ],
+      "methods": [
+        "Dependency map",
+        "Integrated release plan",
+        "RAID log",
+        "SteerCo",
+        "REST API framework",
+        "UAT sign-off",
+        "Google GMS/CTS",
+        "TDRA / TRA",
+        "Integration playbook"
+      ],
+      "decisionTable": {
+        "stake": "Shared vendors and certifiers are a fixed capacity. Three partners on separate plans would have asked for the same people at the same time.",
+        "options": [
+          {
+            "t": "Run each telco as its own project",
+            "why": "The same problems solved three times."
+          },
+          {
+            "t": "One programme with one plan and one standard",
+            "why": "A harder conversation up front. Every later launch was faster.",
+            "chosen": true
+          }
+        ],
+        "call": "I insisted on one shared standard for all three partners, even when one wanted a custom approach for its own launch.",
+        "scope": "Dependency map first, shared plan second, partner migrations third, lessons last.",
+        "brought": "Vodafone Qatar, Omantel and du, seven vendor workstreams, and Google, Amazon and the regulators for certification."
+      },
+      "results": [
+        "Partner onboarding cut from 6 months to 3 weeks across 30+ live integrations",
+        "100% on-time partner launches, 100% contract renewals and 98.9% satisfaction",
+        "700K+ devices across 7 GCC markets at 99.8% uptime",
+        "$12M+ ARR and Project of the Year 2025"
+      ],
+      "source": "Source: Mohit Singh résumés.",
+      "playbook": "integration-playbook",
+      "sequence": seq(
+        [
+          {
+            "id": "me",
+            "label": "Mohit",
+            "sub": "programme owner"
+          },
+          {
+            "id": "vd",
+            "label": "Vendors",
+            "sub": "7 workstreams"
+          },
+          {
+            "id": "tp",
+            "label": "Telco partners",
+            "sub": "3"
+          },
+          {
+            "id": "ct",
+            "label": "Certifiers",
+            "sub": "Google · TDRA · TRA"
+          },
+          {
+            "id": "cs",
+            "label": "OSN customers",
+            "sub": "B2C"
+          }
+        ],
+        [
+          {
+            "when": "Map",
+            "from": "me",
+            "to": "vd",
+            "label": "Dependencies and dates"
+          },
+          {
+            "when": "Plan",
+            "from": "me",
+            "to": "tp",
+            "label": "One programme plan, one API standard"
+          },
+          {
+            "when": "Plan",
+            "from": "tp",
+            "to": "me",
+            "label": "Launch dates, constraints",
+            "kind": "reply"
+          },
+          {
+            "when": "Certify",
+            "from": "me",
+            "to": "ct",
+            "label": "Firmware submission"
+          },
+          {
+            "when": "Certify",
+            "from": "ct",
+            "to": "me",
+            "label": "Approved, zero failures",
+            "kind": "reply"
+          },
+          {
+            "when": "Launch",
+            "from": "me",
+            "to": "cs",
+            "label": "Same platform, B2C customers"
+          },
+          {
+            "when": "Learn",
+            "from": "tp",
+            "to": "me",
+            "label": "Post-mortem into the playbook",
+            "kind": "reply"
+          }
+        ],
+        {
+          "v": "3 wk",
+          "l": "partner onboarding, down from 6 months"
+        },
+      )
+    },
   ],
 
   wont: {
@@ -636,6 +1274,21 @@ export default {
       { days: 'Days 1–30', name: 'Map', points: ['Put projects, owners, dependencies, RAID, vendors and budgets in one view', 'Meet sponsors and every team lead', 'Review the plans, contracts and release history', 'Spot the dependencies nobody owns'], out: 'One dependency map and a ranked risk list.' },
       { days: 'Days 31–60', name: 'Align', points: ['Run a joint planning session across every team', 'Set stage gates, RACI and a steering cadence', 'Agree escalation paths with owners and response times', 'Re-baseline into one integrated plan'], out: 'One plan every team has signed up to.' },
       { days: 'Days 61–90', name: 'Run', points: ['Run the first full cycle with a weekly dependency review', 'Report status, risk and spend on one dashboard', 'Hold a retrospective and tune the governance', 'Hand the cadence to the team so it outlasts me'], out: 'A programme that reports itself honestly, run by the team.' },
+    ],
+  },
+
+  aiPhases: {
+    id: 'ai-phases',
+    title: 'AI in every phase.',
+    kicker: 'From discovery to operations',
+    intro: 'AI runs through how I manage programmes, from tracking to delivery. Here is where I use it in each phase, and what it let me do.',
+    phases: [
+      { n: '01', phase: 'Map', title: 'Dependencies on one page', body: 'AI-assisted documentation turns plans, contracts and RAID logs into one dependency map, which the teams then check and own.', tools: ['Claude Code', 'AI-assisted documentation'] },
+      { n: '02', phase: 'Plan', title: 'A tracker I built', body: 'My AI Program Manager tool, built with Claude Code, tracks 5 to 7 parallel projects, so my time goes into decisions instead of spreadsheets.', tools: ['AI Program Manager tool', 'Claude Code'] },
+      { n: '03', phase: 'Align', title: 'Reports that write themselves, reviewed by me', body: 'Steering decks and status reports are drafted from tracked data, then checked before they reach the COO and VPs.', tools: ['Claude Code', 'Power BI'] },
+      { n: '04', phase: 'Deliver', title: 'AI programmes to production', body: 'I ran the in-house AI CMS (workflow, scheduler, Whisper subtitles) and the Vertex AI recommendation engine across data science, vendors and telco customers.', tools: ['Google Vertex AI', 'OpenAI Whisper', 'Agentic curation'] },
+      { n: '05', phase: 'Test', title: 'Agents in the test cycle', body: 'ADB-based set-top box automation agents check subtitle and audio tracks across the device matrix before each partner launch.', tools: ['ADB automation agents', 'UAT device matrix'] },
+      { n: '06', phase: 'Operate', title: 'Watch the whole portfolio', body: 'Observability on Datadog, Conviva, CleverTap and Firebase, and KB Studio, an agentic RAG assistant, for customer care.', tools: ['Datadog', 'Conviva', 'KB Studio (agentic RAG)'] },
     ],
   },
 
@@ -847,6 +1500,7 @@ export default {
           { name: 'SOW management', level: 5, years: '8+ yrs', evidence: 'Ran SOWs, POs, invoices and SLAs across 7 vendor workstreams, enforced vendor credits and held a $6M budget with zero overrun.', link: 'portfolio-pmo' },
           { name: 'Influencing without authority', level: 4, years: '10+ yrs', evidence: '8 functions aligned for 6 regulatory approvals 3 weeks early.', link: 'government-programme' },
           { name: 'Distributed teams', level: 5, years: '10+ yrs', evidence: '21 people across 3 countries at OSN, offshore teams at Etisalat.', link: 'government-programme' },
+          { name: 'Multi-country vendor management', level: 5, years: '10+ yrs', evidence: 'Seven vendor workstreams, three telco partners in different countries, and 7 GCC markets under one programme.', link: 'telco-stb-b2b2c-b2c' },
           { name: 'Coaching and mentoring', level: 4, years: '4+ yrs', evidence: 'Coached 3 Scrum Masters (velocity up 50%) and mentored 3 associate PMs.', link: 'safe-at-scale' },
         ],
       },
@@ -857,6 +1511,9 @@ export default {
         summary: 'Using AI to run programmes, and running programmes that ship AI.',
         items: [
           { name: 'AI-assisted programme management', level: 5, years: '2+ yrs', evidence: 'Built an AI Program Manager tool with Claude Code and ran the OSN portfolio on it.', link: 'portfolio-pmo' },
+          { name: 'AI in discovery and documentation', level: 5, years: '2+ yrs', evidence: 'Claude Code drafts plans, steering reports and RAID entries from tracked data. The teams check and own them.', link: 'portfolio-pmo' },
+          { name: 'AI-assisted testing and QA agents', level: 4, years: '2+ yrs', evidence: 'ADB-based set-top box automation agents that check subtitle and audio tracks across the device matrix.', link: 'telco-stb-b2b2c-b2c' },
+          { name: 'AI in release and operations', level: 4, years: '2+ yrs', evidence: 'Observability on Datadog, Conviva, CleverTap and Firebase, with Claude Code reading logs during incidents.', link: 'myosn-app-programme' },
           { name: 'Delivering AI programmes', level: 4, years: '4+ yrs', evidence: 'Google Recommendation AI (32% retention uplift) and the AI-enabled CMS at OSN.' },
           { name: 'Agentic AI tools', level: 4, years: '2+ yrs', evidence: 'Agentic OCR crawler and ADB-based set-top box automation with QA agents.' },
           { name: 'ML in production', level: 3, years: '5+ yrs', evidence: 'ML personalisation from pilot to production in 8 months across 3 vendor teams at Etisalat.', link: 'switch-tv-modernisation' },
@@ -874,6 +1531,8 @@ export default {
           { name: 'Release governance and CI/CD', level: 5, years: '6+ yrs', evidence: '40+ releases a year with zero failed deployments, coordination cut 24%.', link: 'portfolio-pmo' },
           { name: 'APIs and integration', level: 4, years: '10+ yrs', evidence: 'Reusable REST API framework for telco partners. API gateway at Emirates (5K requests a second).', link: 'b2b2c-programme' },
           { name: 'Observability', level: 4, years: '4+ yrs', evidence: 'Datadog, Conviva, CleverTap and Firebase. Detection from 90 minutes to 2.' },
+          { name: 'Subscription lifecycle programmes', level: 5, years: '6+ yrs', evidence: 'BSS, OSS, billing, CRM and partner systems delivered as one chain. Order processing time down 60%.', link: 'subscription-lifecycle' },
+          { name: 'Android STB programmes (B2B2C and B2C)', level: 5, years: '4+ yrs', evidence: 'Three telcos and OSN’s own customers on one Android STB platform, across 7 vendor workstreams.', link: 'telco-stb-b2b2c-b2c' },
           { name: 'Java and SQL', level: 5, years: '5+ yrs', evidence: 'Started as a Java developer.' },
           { name: 'Mobile apps (Android and iOS)', level: 5, years: '8+ yrs', evidence: 'Ran mobile app delivery on Android and iOS inside a portfolio with 40+ releases a year and zero failed deployments.', link: 'portfolio-pmo' },
           { name: 'Multi-tenant SaaS and BSS / OSS', level: 4, years: '4+ yrs', evidence: 'White-label telco platform joining Vodafone Qatar, Omantel and du, with partner onboarding cut from 6 months to 3 weeks.', link: 'b2b2c-programme' },
@@ -915,7 +1574,7 @@ export default {
       when: 'Jul 2022 – present',
       org: 'OSN (Orbit Showtime Network)',
       role: 'Senior Technical Program Manager',
-      body: 'A 7-product portfolio with 5 to 7 parallel projects. The B2B2C programme with Vodafone Qatar, Omantel and du (Project of the Year 2025), and a $25M government contract 3 weeks early.',
+      body: 'Ran a 7-product portfolio and 5 to 7 parallel projects across several countries: the B2B2C telco programme (Project of the Year 2025), Android STB delivery, MyOSN and the apps, subscription lifecycle and the AI programmes, plus a $25M government contract delivered 3 weeks early.',
     },
     {
       when: 'Feb 2020 – Jul 2022',

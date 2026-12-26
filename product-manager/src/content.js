@@ -15,13 +15,17 @@ export default {
     title: 'Mohit Singh · Technical Product Manager',
     description:
       'Technical and AI product manager in Dubai. A $12M+ ARR white-label SaaS platform, an AI recommendation engine with 32% retention uplift, and AI workflows that save 2,280 hours a month.',
-    keywords: ["Technical Product Manager Dubai", "AI Product Manager UAE", "Senior Product Manager Dubai", "platform product manager", "B2B SaaS product manager", "API product manager", "recommendation engine product manager", "agentic AI product manager", "multi-tenant SaaS", "SAFe POPM"],
+    keywords: ['Mohit Singh', 'Mohit Singh Dubai', 'Mohit Singh technical product manager', 'subscription lifecycle management', 'Android TV product manager', 'B2B2C and B2C product', 'MyOSN app product manager', 'AI CMS product manager', 'AI recommendation engine product manager', 'AI product manager Dubai', 'vendor and partner management', 'microservices'],
     faq: [
       { q: "Who is Mohit Singh?", a: "Mohit Singh is a technical and AI product manager in Dubai with 13+ years in SaaS and complex platforms. He started as a software engineer and is certified as a SAFe 6 POPM, IBM AI Product Manager and PMP." },
       { q: "What products has Mohit Singh shipped?", a: "A multi-tenant white-label SaaS platform for telcos that reached $12M+ ARR and Project of the Year 2025, an AI recommendation engine with a 32% retention uplift, and an agentic content workflow that cut publishing from 48 hours to 18 minutes and saves 2,280 hours a month." },
       { q: "What is Mohit Singh's technical depth as a product manager?", a: "He writes technical PRDs, data flows, schemas and API contracts across 30+ integrations (REST, SOAP, OAuth 2.0, JWT), has approved microservices architecture on AWS and Kubernetes, and uses SQL and Python for analysis and prototypes." },
       { q: "Has Mohit Singh worked in regulated industries?", a: "Yes: GDPR and UAE PDPL across 6M+ users, PCI-DSS payments, FINRA banking, HIPAA healthcare, AML and KYC automation, and SOC 2 readiness. He secured 6 regulatory approvals 3 weeks ahead of deadline." },
       { q: "Is Mohit Singh open to new roles?", a: "Yes. He is open to technical product manager and AI product manager roles in the UAE and beyond, and is willing to relocate." },
+      { q: 'What has Mohit Singh built as a product manager for telcos?', a: 'A white-label B2B2C platform for Vodafone Qatar, Omantel and du that reached $12M+ ARR, and an Android TV product that serves both telco subscribers and OSN’s own customers.' },
+      { q: 'Does Mohit Singh have subscription product experience?', a: 'Yes. He owned the subscriber journey from plans and pricing to carrier billing, consent and renewal communications. Switch TV reached 650K paid subscribers at 21% conversion, and 30+ pricing experiments lifted conversion 22%.' },
+      { q: 'What AI products has Mohit Singh built?', a: 'An in-house AI CMS with a curation workflow, scheduler and Whisper subtitles that cut publishing from 48 hours to 18 minutes, and a Google Vertex AI recommendation engine with a 32% retention uplift.' },
+      { q: 'How does Mohit Singh use AI in product work?', a: 'In every phase: Claude Code for PRDs and user stories, AI evaluation before launch, prototypes such as KB Studio, human-in-the-loop curation, and A/B-tested personalisation.' },
     ],
   },
 
@@ -144,7 +148,7 @@ export default {
   workTitle: 'The work.',
   workKicker: 'Products I owned, from discovery to results',
   workIntro:
-    'Five products across B2B SaaS, AI and streaming. For each one: the customer problem, the product decisions, and what it measured after launch.',
+    'Eight products across B2B SaaS, subscriptions, consumer apps, AI and streaming. For each one: the customer problem, the product decisions, and what it measured after launch.',
 
   work: [
     {
@@ -398,7 +402,7 @@ export default {
       pull: 'Automate the repetitive work, keep a human on the decisions.',
       approach: [
         { title: 'Mapped the end-to-end process', body: 'Followed a title from ingestion to publication to find where the hours went.' },
-        { title: 'Agentic curation', body: 'Recommendations based on user behaviour suggest placement. Curators approve rather than build each rail from scratch.' },
+        { title: 'Agentic curation', body: 'Recommendations based on user behaviour suggest placement. Curators approve rather than build each rail from scratch. Approved titles go into a publishing workflow and scheduler, so content goes live across apps, set-top boxes and web on a plan, not by hand.' },
         { title: 'Multi-language AI pipeline', body: 'OpenAI Whisper and Python generate English and Arabic subtitles, transcripts and metadata, detect ad breaks and prepare ad markers for server-side ad insertion.' },
         { title: 'Productised it', body: 'Packaged the CMS as B2B SaaS for 3 telco customers, used by 12 content curators to manage 25,000+ titles.' },
         { title: 'Moved it in-house', body: 'Led the CMS migration from a vendor platform to an in-house solution, covering content and metadata migration, integration and cutover.' },
@@ -591,6 +595,644 @@ export default {
       source: 'Source: Mohit Singh résumés (OSN STB, Field AI PM, AI Customer Service PM).',
       playbook: 'discovery-to-mlp',
     },
+    {
+      "slug": "myosn-app",
+      "code": "P/06",
+      "tags": [
+        "OSN",
+        "Consumer app",
+        "Android · iOS · web"
+      ],
+      "title": "MyOSN and the OSN apps: one product, three channels.",
+      "card": "I set the product direction across the OSN apps, OSN.com and MyOSN retail, then measured what customers actually used. Feature adoption rose from 40% to 75% and 30+ pricing experiments lifted conversion 22%.",
+      "lede": "OSN’s consumers meet the product in its apps, on OSN.com and through MyOSN retail. As the technical product manager I owned the roadmap across all three, the specifications behind each release and the measures that showed whether it worked.",
+      "short": {
+        "before": "Three customer channels, each with its own priorities and no shared way to tell which features customers used.",
+        "did": "One roadmap across the channels, PRDs and acceptance criteria for 40+ features a year, and funnels in CleverTap, Firebase and Google Analytics.",
+        "why": "Feature adoption rose from 40% to 75%, and 30+ pricing experiments lifted conversion 22%."
+      },
+      "kpis": [
+        {
+          "v": "40% → 75%",
+          "l": "feature adoption"
+        },
+        {
+          "v": "30+",
+          "l": "pricing experiments, conversion up 22%"
+        },
+        {
+          "v": "40+",
+          "l": "features specified a year"
+        },
+        {
+          "v": "380K",
+          "l": "monthly active users"
+        }
+      ],
+      "flow": [
+        {
+          "label": "Listen to customers",
+          "sub": "Interviews, usability tests, funnels"
+        },
+        {
+          "label": "One roadmap",
+          "sub": "Apps, OSN.com, MyOSN retail"
+        },
+        {
+          "label": "Specify and prioritise",
+          "sub": "PRDs, user stories, WSJF and RICE"
+        },
+        {
+          "label": "Ship and experiment",
+          "sub": "A/B tests, staged rollout"
+        },
+        {
+          "label": "Measure adoption",
+          "sub": "Funnels, retention, pricing"
+        }
+      ],
+      "compare": [
+        {
+          "title": "Feature adoption",
+          "rows": [
+            {
+              "label": "Before",
+              "value": 40,
+              "display": "40%"
+            },
+            {
+              "label": "After",
+              "value": 75,
+              "display": "75%"
+            }
+          ],
+          "note": "Share of active users, drawn to scale"
+        }
+      ],
+      "problem": [
+        "Customers meet OSN in three places, and each had its own backlog. Features shipped in one channel and nobody checked whether customers used them, so the roadmap was driven by opinion.",
+        "Behind every screen sat payments, billing, CRM and a device estate of 700K+ boxes, so a poorly specified feature cost rework in several systems at once."
+      ],
+      "pull": "A feature nobody uses is a cost, not a release.",
+      "approach": [
+        {
+          "title": "Listened first",
+          "body": "Customer interviews and usability tests, with the biggest funnel drop-offs fixed first."
+        },
+        {
+          "title": "Built one roadmap",
+          "body": "Shaped the roadmap across the apps, OSN.com and MyOSN retail with business leaders, on value, cost and risk."
+        },
+        {
+          "title": "Specified for engineers",
+          "body": "Technical PRDs, workflows, user stories and acceptance criteria for 40+ features a year."
+        },
+        {
+          "title": "Prioritised in the open",
+          "body": "WSJF, RICE and ICE across 200+ user stories a quarter, against value, dependencies and regulatory deadlines."
+        },
+        {
+          "title": "Measured use, not launches",
+          "body": "Funnels in CleverTap, Firebase and Google Analytics, and 30+ pricing experiments, so adoption and conversion drove the next release."
+        }
+      ],
+      "methods": [
+        "Product roadmap",
+        "PRDs",
+        "User stories",
+        "WSJF",
+        "RICE",
+        "A/B testing",
+        "CleverTap",
+        "Firebase",
+        "Google Analytics",
+        "Figma",
+        "Jira",
+        "Aha!"
+      ],
+      "decisionTable": {
+        "stake": "Three channels, one customer. Without shared measures, each channel optimised for its own launches and the customer saw an inconsistent product.",
+        "options": [
+          {
+            "t": "Let each channel keep its own backlog and metrics",
+            "why": "Each looks fine alone while customers meet three different products."
+          },
+          {
+            "t": "One roadmap and one set of adoption measures",
+            "why": "Feature adoption rose from 40% to 75%.",
+            "chosen": true
+          }
+        ],
+        "call": "I prioritised by measured adoption and value, not by which channel asked loudest.",
+        "scope": "Customer evidence first, then one roadmap, then specifications, then experiments and measurement.",
+        "brought": "Business leaders on value, cost and risk, engineering and design on each release, and Marketing and Growth on pricing experiments."
+      },
+      "results": [
+        "Feature adoption from 40% to 75%",
+        "30+ pricing experiments lifted conversion 22%",
+        "40+ features specified a year across the apps, OSN.com and MyOSN",
+        "Funnels and adoption tracked in CleverTap, Firebase and Google Analytics"
+      ],
+      "source": "Source: Mohit Singh résumés. Platform-wide figures are shown for the whole programme. CONFIRM any that apply to one product only.",
+      "playbook": "prioritisation",
+      "sequence": seq(
+        [
+          {
+            "id": "cu",
+            "label": "Customers"
+          },
+          {
+            "id": "me",
+            "label": "Mohit",
+            "sub": "product owner"
+          },
+          {
+            "id": "en",
+            "label": "Engineering and design"
+          },
+          {
+            "id": "an",
+            "label": "Analytics",
+            "sub": "CleverTap · Firebase"
+          }
+        ],
+        [
+          {
+            "when": "Discover",
+            "from": "cu",
+            "to": "me",
+            "label": "Interviews, funnel drop-offs"
+          },
+          {
+            "when": "Define",
+            "from": "me",
+            "to": "en",
+            "label": "PRD, stories, acceptance criteria"
+          },
+          {
+            "when": "Build",
+            "from": "en",
+            "to": "me",
+            "label": "Working release",
+            "kind": "reply"
+          },
+          {
+            "when": "Release",
+            "from": "me",
+            "to": "cu",
+            "label": "Staged rollout, experiment on"
+          },
+          {
+            "when": "Measure",
+            "from": "cu",
+            "to": "an",
+            "label": "Usage and conversion events"
+          },
+          {
+            "when": "Measure",
+            "from": "an",
+            "to": "me",
+            "label": "Adoption 40% to 75%",
+            "kind": "reply"
+          },
+          {
+            "when": "Decide",
+            "from": "me",
+            "to": "me",
+            "label": "Next release from the data",
+            "kind": "note"
+          }
+        ],
+        {
+          "v": "75%",
+          "l": "feature adoption, up from 40%"
+        },
+      )
+    },
+    {
+      "slug": "subscription-lifecycle",
+      "code": "P/07",
+      "tags": [
+        "OSN · Etisalat",
+        "Subscription product",
+        "Pricing · Billing · Consent"
+      ],
+      "title": "Subscription lifecycle as a product: sign-up, billing, renewal.",
+      "card": "I owned the subscriber journey as a product: plans and pricing, carrier billing, consent and preferences, and the communication rules around renewal. 650K paid subscribers at 21% conversion.",
+      "lede": "A subscription is a product with a lifecycle: choose a plan, pay, get access, be reminded, renew or leave. Every step has a measure. I specified each one and the BSS and OSS integrations behind it.",
+      "short": {
+        "before": "Sign-up, billing and renewal were separate systems with separate owners, so no one owned the subscriber’s whole journey.",
+        "did": "Specified the lifecycle end to end, ran 30+ pricing experiments, delivered carrier billing in 4 markets, and built consent, preferences and a communication calendar with rules engines.",
+        "why": "650K paid subscribers at 21% conversion, order processing down 60%, and 99.8% carrier billing payment success."
+      },
+      "kpis": [
+        {
+          "v": "21%",
+          "l": "conversion to paid"
+        },
+        {
+          "v": "650K",
+          "l": "paid subscribers"
+        },
+        {
+          "v": "22%",
+          "l": "conversion lift from pricing experiments"
+        },
+        {
+          "v": "99.8%",
+          "l": "carrier billing payment success"
+        }
+      ],
+      "flow": [
+        {
+          "label": "Define the journey",
+          "sub": "Sign-up to renewal and cancellation"
+        },
+        {
+          "label": "Price and package",
+          "sub": "30+ pricing experiments"
+        },
+        {
+          "label": "Specify the integrations",
+          "sub": "BSS, OSS, CRM, billing"
+        },
+        {
+          "label": "Pay anywhere",
+          "sub": "Carrier billing in 4 markets"
+        },
+        {
+          "label": "Respect the customer",
+          "sub": "Consent, preferences, communication calendar"
+        }
+      ],
+      "compare": [
+        {
+          "title": "Order processing time",
+          "rows": [
+            {
+              "label": "Before",
+              "value": 100,
+              "display": "100"
+            },
+            {
+              "label": "After",
+              "value": 40,
+              "display": "40"
+            }
+          ],
+          "note": "Indexed, before = 100. Down 60%"
+        }
+      ],
+      "problem": [
+        "Subscription products fail between systems: a plan chosen in the app that billing doesn’t recognise, a renewal reminder sent to someone who opted out, a payment that fails silently.",
+        "Switch TV had to convert viewers to paid and keep them. That needed pricing, billing and communication to behave as one journey."
+      ],
+      "pull": "The subscriber doesn’t care which system failed. They only see that it did.",
+      "approach": [
+        {
+          "title": "Owned the whole journey",
+          "body": "Specified the lifecycle from sign-up to renewal and cancellation, with a measure at each step."
+        },
+        {
+          "title": "Tested pricing",
+          "body": "Ran 30+ pricing experiments that lifted conversion 22%."
+        },
+        {
+          "title": "Specified the integrations",
+          "body": "Integrated BSS subscription, billing and customer management with OSS provisioning, cutting order processing time 60%."
+        },
+        {
+          "title": "Delivered carrier billing",
+          "body": "Carrier billing across 4 markets at 99.8% payment success."
+        },
+        {
+          "title": "Built in consent",
+          "body": "Consent and preference management, a communication calendar and rules engines, with Marketing, Growth and Compliance."
+        }
+      ],
+      "methods": [
+        "Pricing experiments",
+        "BSS / OSS",
+        "Evergent",
+        "ICC CRM",
+        "Carrier billing",
+        "Consent and preferences",
+        "Rules engines",
+        "Funnels",
+        "A/B testing",
+        "PRDs"
+      ],
+      "decisionTable": {
+        "stake": "Subscription revenue depends on conversion and retention. Each broken hand-off costs both, and consent mistakes carry regulatory risk.",
+        "options": [
+          {
+            "t": "Optimise sign-up, billing and renewal as separate features",
+            "why": "Each improves locally while the journey stays broken."
+          },
+          {
+            "t": "Own the lifecycle as one product, with one set of measures",
+            "why": "21% conversion and 650K paid subscribers.",
+            "chosen": true
+          }
+        ],
+        "call": "I specified consent and communication rules as part of the product, not as a later compliance add-on.",
+        "scope": "Journey and measures first, then pricing, then integrations and carrier billing, then consent and communications.",
+        "brought": "Marketing, Growth and Compliance on consent and rules, BSS and OSS vendors, and billing teams."
+      },
+      "results": [
+        "650K paid subscribers at 21% conversion on Switch TV, and $38M year-one revenue",
+        "30+ pricing experiments lifted conversion 22%",
+        "Order processing time cut 60%",
+        "Carrier billing across 4 markets at 99.8% payment success",
+        "Consent and preference management, a communication calendar and rules engines delivered"
+      ],
+      "source": "Source: Mohit Singh résumés (OSN and Etisalat roles).",
+      "playbook": "prioritisation",
+      "sequence": seq(
+        [
+          {
+            "id": "cu",
+            "label": "Subscriber"
+          },
+          {
+            "id": "me",
+            "label": "Mohit",
+            "sub": "product owner"
+          },
+          {
+            "id": "bss",
+            "label": "BSS and billing"
+          },
+          {
+            "id": "cm",
+            "label": "Consent and comms",
+            "sub": "rules engines"
+          }
+        ],
+        [
+          {
+            "when": "Choose",
+            "from": "cu",
+            "to": "me",
+            "label": "Plan and price"
+          },
+          {
+            "when": "Order",
+            "from": "me",
+            "to": "bss",
+            "label": "Subscription and entitlement spec"
+          },
+          {
+            "when": "Pay",
+            "from": "bss",
+            "to": "cu",
+            "label": "Carrier billing, 99.8% success",
+            "kind": "reply"
+          },
+          {
+            "when": "Consent",
+            "from": "cu",
+            "to": "cm",
+            "label": "Preferences and consent"
+          },
+          {
+            "when": "Engage",
+            "from": "cm",
+            "to": "cu",
+            "label": "Calendar-driven messages"
+          },
+          {
+            "when": "Renew",
+            "from": "bss",
+            "to": "cu",
+            "label": "Renewal"
+          },
+          {
+            "when": "Learn",
+            "from": "cu",
+            "to": "me",
+            "label": "Conversion and churn data",
+            "kind": "reply"
+          }
+        ],
+        {
+          "v": "21%",
+          "l": "conversion to paid"
+        },
+      )
+    },
+    {
+      "slug": "telco-stb-b2b2c-b2c",
+      "code": "P/08",
+      "tags": [
+        "OSN",
+        "Android TV",
+        "B2B2C · B2C"
+      ],
+      "title": "One Android TV product for B2C and B2B2C, white-label by design.",
+      "card": "OSN’s own customers and three telcos’ subscribers use the same Android set-top box product. I specified it once, with the partner differences as configuration, not forks.",
+      "lede": "The same Android TV product serves OSN’s consumers (B2C) and the subscribers of Vodafone Qatar, Omantel and du (B2B2C), on hybrid and IP-only boxes. As product manager I decided what is shared, what is configurable per partner and what is never custom.",
+      "short": {
+        "before": "Each partner expected its own custom product, so every launch added a fork and every fork added support load.",
+        "did": "One multi-tenant product with partner branding and billing as configuration, standard APIs, and a self-service onboarding path.",
+        "why": "Partner onboarding fell from 6 months to 3 weeks, with 100% on-time launches and 7 platform versions shipped."
+      },
+      "kpis": [
+        {
+          "v": "6 mo → 3 wk",
+          "l": "partner onboarding"
+        },
+        {
+          "v": "7",
+          "l": "platform versions specified"
+        },
+        {
+          "v": "3",
+          "l": "telco partners, plus OSN direct"
+        },
+        {
+          "v": "$12M+",
+          "l": "ARR from the white-label platform"
+        }
+      ],
+      "flow": [
+        {
+          "label": "Two audiences, one product",
+          "sub": "B2C and B2B2C"
+        },
+        {
+          "label": "Decide what is shared",
+          "sub": "Core experience, APIs, billing hooks"
+        },
+        {
+          "label": "Configure, don’t fork",
+          "sub": "Partner branding, entitlements"
+        },
+        {
+          "label": "Specify every version",
+          "sub": "PRDs for 7 platform versions"
+        },
+        {
+          "label": "Measure each audience",
+          "sub": "Adoption by partner and by channel"
+        }
+      ],
+      "compare": [
+        {
+          "title": "Partner onboarding time",
+          "rows": [
+            {
+              "label": "Before",
+              "value": 26,
+              "display": "~26 wks"
+            },
+            {
+              "label": "After",
+              "value": 3,
+              "display": "3 wks"
+            }
+          ],
+          "note": "Weeks, drawn to scale. 6 months ≈ 26 weeks"
+        }
+      ],
+      "problem": [
+        "B2C and B2B2C customers use the same screens but sit under different contracts, brands, billing paths and launch dates. A product built for one breaks the other, and a custom build per partner never stops costing.",
+        "The set-top box added hard limits: chipset capability, Google’s Operator Tier rules, DRM and hybrid versus IP-only hardware."
+      ],
+      "pull": "The product decision is what stays the same for everyone.",
+      "approach": [
+        {
+          "title": "Separated shared from configurable",
+          "body": "Listed what every customer gets, what a partner can configure, and what is never custom."
+        },
+        {
+          "title": "Specified for many tenants",
+          "body": "A multi-tenant architecture with tenant isolation and custom branding, so one codebase served every partner."
+        },
+        {
+          "title": "Wrote the PRDs for 7 versions",
+          "body": "PRDs, workflows and acceptance criteria for 7 platform versions and 90+ features."
+        },
+        {
+          "title": "Added revenue inside the rules",
+          "body": "TVOD rentals and addressable pre-roll, designed against Google’s Operator Tier guidelines with zero UX flags in certification."
+        },
+        {
+          "title": "Measured by audience",
+          "body": "Adoption and conversion tracked separately for OSN’s own customers and each partner’s subscribers."
+        }
+      ],
+      "methods": [
+        "Multi-tenant SaaS",
+        "PRDs",
+        "Android TV Operator Tier",
+        "Widevine DRM",
+        "ABR streaming",
+        "TVOD",
+        "Conviva",
+        "API governance",
+        "Evergent"
+      ],
+      "decisionTable": {
+        "stake": "Whatever is custom for one partner must be supported for years. Partner onboarding speed and support cost both depend on what stays shared.",
+        "options": [
+          {
+            "t": "Build each partner’s product on request",
+            "why": "Wins the next launch conversation and loses every later one."
+          },
+          {
+            "t": "One product with partner differences as configuration",
+            "why": "Onboarding fell from 6 months to 3 weeks.",
+            "chosen": true
+          }
+        ],
+        "call": "I prioritised platform capabilities over a partner’s one-off request, even when the partner was pushing for it.",
+        "scope": "Shared core first, then configuration points, then per-version PRDs, then measurement by audience.",
+        "brought": "Vodafone Qatar, Omantel and du in discovery, OSN’s commercial team, and seven vendors on the device platform."
+      },
+      "results": [
+        "Partner onboarding cut from 6 months to 3 weeks",
+        "7 platform versions and 90+ features with zero critical regressions",
+        "Zero UX flags across all Google certification submissions",
+        "$12M+ ARR from the white-label platform, Project of the Year 2025"
+      ],
+      "source": "Source: Mohit Singh résumés.",
+      "playbook": "discovery-to-mlp",
+      "sequence": seq(
+        [
+          {
+            "id": "pa",
+            "label": "Telco partners",
+            "sub": "B2B2C"
+          },
+          {
+            "id": "me",
+            "label": "Mohit",
+            "sub": "product owner"
+          },
+          {
+            "id": "en",
+            "label": "Engineering and vendors"
+          },
+          {
+            "id": "cs",
+            "label": "OSN customers",
+            "sub": "B2C"
+          }
+        ],
+        [
+          {
+            "when": "Discover",
+            "from": "pa",
+            "to": "me",
+            "label": "Needs and launch dates"
+          },
+          {
+            "when": "Decide",
+            "from": "me",
+            "to": "me",
+            "label": "Shared, configurable, never custom",
+            "kind": "note"
+          },
+          {
+            "when": "Specify",
+            "from": "me",
+            "to": "en",
+            "label": "Multi-tenant PRD, APIs"
+          },
+          {
+            "when": "Build",
+            "from": "en",
+            "to": "me",
+            "label": "Release candidate",
+            "kind": "reply"
+          },
+          {
+            "when": "Launch",
+            "from": "me",
+            "to": "pa",
+            "label": "Partner on configuration, not a fork"
+          },
+          {
+            "when": "Launch",
+            "from": "me",
+            "to": "cs",
+            "label": "Same product, OSN brand"
+          },
+          {
+            "when": "Measure",
+            "from": "pa",
+            "to": "me",
+            "label": "Adoption by audience",
+            "kind": "reply"
+          }
+        ],
+        {
+          "v": "3 wk",
+          "l": "partner onboarding, down from 6 months"
+        },
+      )
+    },
   ],
 
   wont: {
@@ -616,6 +1258,21 @@ export default {
       { days: 'Days 1–30', name: 'Discover', points: ['Interview the people who pay and the people who use', 'Read the funnel and analytics, support tickets and partner feedback', 'Review the current roadmap, specs and integrations', 'Map the platform’s APIs and data flows with engineering'], out: 'A ranked list of problems, each backed by evidence.' },
       { days: 'Days 31–60', name: 'Define', points: ['Write success measures and a business case for each initiative', 'Draft PRDs, user stories and acceptance criteria', 'Prioritise with WSJF or RICE, in the open with stakeholders', 'Agree API contracts and dependencies with engineering'], out: 'A roadmap tied to outcomes your leadership can check.' },
       { days: 'Days 61–90', name: 'Ship and measure', points: ['Release the first improvement behind an experiment', 'Instrument funnels and adoption before launch', 'Review results with stakeholders and partners', 'Feed what we learn into the next planning cycle'], out: 'One shipped, measured improvement and a repeatable loop.' },
+    ],
+  },
+
+  aiPhases: {
+    id: 'ai-phases',
+    title: 'AI in every phase.',
+    kicker: 'From discovery to operations',
+    intro: 'I use AI at every phase of a product, and I ship AI as a product. Here is where it sits in the loop, and what I measured.',
+    phases: [
+      { n: '01', phase: 'Discover', title: 'Synthesise, then go and talk to people', body: 'Claude Code helps turn interviews, tickets and funnels into PRDs, user stories and acceptance criteria. I still run the customer conversations.', tools: ['Claude Code', 'AI-assisted documentation'] },
+      { n: '02', phase: 'Define', title: 'Agree what good means first', body: 'For AI features I write the relevance criteria, data inputs and success metrics before any model work, so a launch decision has a number behind it.', tools: ['AI evaluation', 'Relevance criteria', 'Success metrics'] },
+      { n: '03', phase: 'Build', title: 'Prototype in days, ship in weeks', body: 'KB Studio (agentic RAG on Supabase and pgvector), Bookaroundyou.com and AI Pulse were built with Claude Code. LLM pipelines run on GPT-4o-mini and Gemini.', tools: ['Claude Code', 'GPT-4o-mini', 'Gemini', 'pgvector'] },
+      { n: '04', phase: 'Test', title: 'Relevance gate before release', body: '23 experiments on the recommendation engine. A scale test found an age-rating-only filter, and I held the release two weeks.', tools: ['A/B testing', 'AI evaluation', 'Relevance gate'] },
+      { n: '05', phase: 'Launch', title: 'A human in the loop', body: 'Agentic content curation suggests placement, and curators approve it. OpenAI Whisper produces English and Arabic subtitles and ad-break markers.', tools: ['Agentic AI', 'OpenAI Whisper', 'Human-in-the-loop'] },
+      { n: '06', phase: 'Optimise', title: 'Measure what AI changes', body: 'Google Vertex AI recommendations lifted retention 32%. ML personalisation lifted engagement 35%. Each was measured against a control.', tools: ['Google Vertex AI', 'Think Analytics', 'A/B testing'] },
     ],
   },
 
@@ -834,6 +1491,9 @@ export default {
           { name: 'Speech and multi-language AI', level: 4, years: '2+ yrs', evidence: 'OpenAI Whisper pipeline for English and Arabic subtitles, transcripts and ad-break detection.', link: 'ai-content-workflow' },
           { name: 'ML in production', level: 4, years: '6+ yrs', evidence: 'ML personalisation from pilot to production in 8 months (+35% engagement). ML fraud models at 89% accuracy.', link: 'switch-tv' },
           { name: 'AI-assisted building (Claude Code)', level: 5, years: '2+ yrs', evidence: 'Built KB Studio, Bookaroundyou.com, AI Pulse and an AI Program Manager tool with Claude Code.' },
+          { name: 'AI in discovery and documentation', level: 5, years: '2+ yrs', evidence: 'Claude Code turns interviews, tickets and funnels into PRDs, user stories, acceptance criteria and test cases. I still run the customer conversations.', link: 'myosn-app' },
+          { name: 'AI-assisted testing and QA agents', level: 4, years: '2+ yrs', evidence: 'An ADB-based set-top box automation tool whose agents check subtitle and audio tracks, and relevance testing for recommendations.', link: 'ai-recommendations' },
+          { name: 'AI in release and operations', level: 4, years: '2+ yrs', evidence: 'Claude Code reads logs and queries data to find the cause of a problem, next to Conviva, CleverTap and Firebase analytics.', link: 'myosn-app' },
           { name: 'MLOps', level: 2, years: '2+ yrs', evidence: 'Worked with real-time inference on Vertex AI and model monitoring as a product owner, not as an ML engineer.' },
         ],
       },
@@ -852,6 +1512,9 @@ export default {
           { name: 'SQL and Python', level: 5, years: '10+ yrs', evidence: 'Started as a Java developer. Use SQL and Python for analysis and prototypes.' },
           { name: 'Mobile apps (Android and iOS)', level: 5, years: '8+ yrs', evidence: 'Companion app for 380K MAU and the Bookaroundyou.com booking platform on Android and iOS, from specification to store release.', link: 'android-tv-platform' },
           { name: 'Integration partnerships and onboarding', level: 5, years: '6+ yrs', evidence: 'Cut partner onboarding from 6 months to 3 weeks and integration support tickets 45% across 30+ integrations.', link: 'white-label-saas' },
+          { name: 'Partner and vendor management across countries', level: 4, years: '6+ yrs', evidence: 'Three telco partners in different markets, seven vendors on the device platform, and onboarding cut from 6 months to 3 weeks.', link: 'telco-stb-b2b2c-b2c' },
+          { name: 'Subscription lifecycle management', level: 5, years: '6+ yrs', evidence: 'Plans, pricing, carrier billing, consent and communications as one journey. 650K paid subscribers at 21% conversion.', link: 'subscription-lifecycle' },
+          { name: 'Android STB product for B2B2C and B2C', level: 5, years: '4+ yrs', evidence: 'One Android TV product for OSN’s own customers and three telcos’ subscribers, with partner differences as configuration.', link: 'telco-stb-b2b2c-b2c' },
           { name: 'SOW management', level: 5, years: '8+ yrs', evidence: 'Ran SOWs, POs, invoices and SLAs across 7 vendor workstreams, enforced vendor credits and held a $6M budget with zero overrun.', link: 'white-label-saas' },
         ],
       },
@@ -892,7 +1555,7 @@ export default {
       when: 'Jul 2022 – present',
       org: 'OSN (Orbit Showtime Network)',
       role: 'Technical Product Manager (AI)',
-      body: 'Vision and roadmap for 7 products, including the $12M+ ARR white-label SaaS platform (Project of the Year 2025), the AI recommendation engine and the AI-powered CMS.',
+      body: 'Vision and roadmap for 7 products: the white-label B2B2C SaaS platform ($12M+ ARR, Project of the Year 2025), the Android TV product for telco and direct customers, MyOSN and the apps, subscription lifecycle, the in-house AI CMS with workflow and scheduler, and the AI recommendation engine.',
     },
     {
       when: 'Feb 2020 – Jul 2022',

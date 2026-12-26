@@ -42,6 +42,7 @@ export default function Layout({ children }) {
           <nav className="links" aria-label="Primary">
             <Link to="/#work">Work</Link>
             <Link to="/#approach" className="hide-sm">Approach</Link>
+            <Link to="/#ai-phases" className="hide-sm">AI</Link>
             <Link to="/#first-90" className="hide-sm">First 90 days</Link>
             <NavLink to="/skills">Skills</NavLink>
             <Link to="/#playbooks" className="hide-sm">Playbooks</Link>

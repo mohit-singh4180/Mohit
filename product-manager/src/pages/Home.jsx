@@ -129,6 +129,28 @@ function Work() {
   );
 }
 
+function AiPhases() {
+  const a = c.aiPhases;
+  if (!a) return null;
+  return (
+    <section className="sec" id={a.id}>
+      <div className="wrap wide">
+        <SectionHead title={a.title} kicker={a.kicker} intro={a.intro} />
+        <Stagger className="aiph" gap={0.07}>
+          {a.phases.map((p) => (
+            <motion.div className="aiph-item" key={p.n} variants={item}>
+              <div className="aiph-top"><span className="mono">{p.n}</span><span className="aiph-phase mono">{p.phase}</span></div>
+              <h3>{p.title}</h3>
+              <p>{p.body}</p>
+              <div className="chips">{p.tools.map((x) => <span className="chip" key={x}>{x}</span>)}</div>
+            </motion.div>
+          ))}
+        </Stagger>
+      </div>
+    </section>
+  );
+}
+
 function Wont() {
   const w = c.wont;
   if (!w) return null;
@@ -370,6 +392,7 @@ export default function Home() {
       <Snapshot />
       <Roadmap />
       <Work />
+      <AiPhases />
       <Wont />
       <First90 />
       <Highlights />
