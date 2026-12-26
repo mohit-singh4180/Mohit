@@ -27,13 +27,38 @@ claims in front of employers that you cannot back up.
 | `llms.txt` + `llms-full.txt` per site | `/Mohit/llms.txt` | A clean Markdown copy of each site for AI assistants and answer engines |
 | Semantic HTML, one `h1` per page, alt text, mobile layout | all pages | Accessibility and ranking signals |
 
+## AI Lab pages (`/ai-lab/` and `/ai-lab/<project>/`)
+
+The AI Lab has its own index page and one page per project (Devta, Asha, Program Board, KB Studio, Bookaroundyou,
+Omega Tools, the OCR data builder and Mondroid). Each is built and optimised like a case study.
+
+| Technique | How it is applied |
+|---|---|
+| Title | `<Project>: <one-line headline> | Mohit Singh`. Project and name first, so name and project searches both match |
+| Description | The headline, then the resolution. Leads with what it does |
+| Canonical URL and sitemap | Every project page has its own address and is listed in each site's `sitemap.xml` |
+| Keywords | Site keywords plus the project name, its tag (for example "Agentic RAG") and its stack |
+| Schema | `WebPage` for the index, `Article` for projects, plus `BreadcrumbList` and `FAQPage` |
+| Quick answers (AEO) | Three questions per project: "What is X?", "What problem does X solve?", "What AI technology does X use?" |
+| Crawlable copy | Problem, resolution, AI technology, stack, features and sub-features, and the workflow steps in plain HTML |
+| AI assistants | Every project is also in `llms-full.txt`, with its problem, resolution, AI technology and features |
+| Internal links | Home teaser, the menu link "AI Lab", and "More from the AI Lab" on every project |
+| Role-specific story | The same project is told once per designation, so each site ranks for its own role and avoids duplicate text across sites |
+
+Query phrases these pages are written to match: "AI spec-driven development", "agentic RAG knowledge base",
+"AI meeting minutes tool", "face recognition missing children app", "AI venue booking assistant",
+"RFQ platform for industrial tools", "OCR business data crawler" and "autonomous set-top box test agents".
+
+Accuracy rules for these pages: only facts from each project's own notes, honest status ("in development" for Asha, "no AI
+feature in the product" for Omega Tools), no links to private repositories, and no secrets.
+
 ## Keyword plan per site
 
 | Site | Primary phrases | Secondary phrases |
 |---|---|---|
-| Delivery | Senior Technical Delivery Manager Dubai, Technical Project Manager Dubai | subscription lifecycle management, Android STB delivery, B2B2C telco delivery, MyOSN app delivery, AI CMS delivery, multi-country vendor management, SOW management, AWS to Azure migration |
-| Product | Technical Product Manager Dubai, AI Product Manager UAE | subscription lifecycle management, Android TV product manager, AI CMS product manager, recommendation engine product manager, vendor and partner management |
-| Program | Senior Technical Program Manager Dubai, Programme Manager UAE | subscription lifecycle programme, Android STB programme, B2B2C telco programme, multi-country vendor management |
+| Delivery | AI Delivery Manager Dubai, Senior Technical Delivery Manager Dubai, Technical Project Manager Dubai | subscription lifecycle management, Android STB delivery, B2B2C telco delivery, MyOSN app delivery, AI CMS delivery, multi-country vendor management, SOW management, AWS to Azure migration |
+| Product | Forward Deployed AI Product Manager Dubai, Technical Product Manager Dubai, AI Product Manager UAE | subscription lifecycle management, Android TV product manager, AI CMS product manager, recommendation engine product manager, vendor and partner management |
+| Program | AI Delivery Manager Dubai, Senior Technical Program Manager Dubai, Programme Manager UAE | subscription lifecycle programme, Android STB programme, B2B2C telco programme, multi-country vendor management |
 
 Name variants (`Mohit Singh`, `Mohit Singh Dubai`, `Mohit Singh <designation>`) are in every site's `seo.keywords`
 and the Person schema's `alternateName`.
