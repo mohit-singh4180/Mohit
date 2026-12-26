@@ -18,7 +18,7 @@ export default {
     keywords: ['Forward Deployed AI Product Manager', 'AI Delivery Manager', 'AI Delivery Manager Dubai', 'Forward Deployed AI Product Manager Dubai', 'AI product manager UAE', 'Mohit Singh', 'Mohit Singh Dubai', 'Mohit Singh technical delivery manager', 'subscription lifecycle management', 'Android STB delivery', 'B2B2C telco delivery', 'MyOSN app delivery', 'AI CMS delivery', 'AI recommendation engine delivery', 'multi-country vendor management', 'SOW management', 'ERP', 'AWS to Azure migration', 'microservices'],
     faq: [
       { q: 'Who is Mohit Singh?', a: 'Mohit Singh is an AI Delivery Manager and Forward Deployed AI Product Manager based in Dubai, UAE, with 13+ years delivering enterprise platforms for telecom operators, government clients, airlines and banks. He is PMP and SAFe 6 POPM certified, and builds AI tools with Claude Code.' },
-      { q: "What has Mohit Singh delivered as a technical delivery manager?", a: "He delivered a $25M government contract 3 weeks early with a 9.6 / 10 client score across 8 quarterly milestones, ran 40+ production releases a year with zero failed deployments, and owned a $6M annual budget with zero overrun while cutting run costs 18%." },
+      { q: "What has Mohit Singh delivered as a technical delivery manager?", a: "He delivered a $25M government contract 3 weeks early with a 9.6 / 10 client score across 8 quarterly milestones, shipped 40+ production releases a year with zero failed deployments, and owned a $6M annual budget with zero overrun while cutting run costs 18%." },
       { q: "How does Mohit Singh manage vendors and release risk?", a: "He governs 7 vendor workstreams with final technical solution authority, enforces SOWs and SLAs including vendor credits, and runs a Change Advisory Board that approved 96% of 200+ change requests. Every release has production-readiness checks, staged rollout and a tested rollback." },
       { q: "Which certifications does Mohit Singh hold?", a: "PMP, SAFe 6 Product Owner / Product Manager, IBM AI Product Manager, AWS AI Bedrock Specialization and Oracle Certified Java Programmer, plus an MCA from GGSIP University." },
       { q: "Is Mohit Singh open to new roles?", a: "Yes. He is open to senior technical project and delivery manager roles in the UAE and beyond, and is willing to relocate." },
@@ -47,7 +47,7 @@ export default {
   hero: {
     headline: 'AI delivery, <em>landed on the date I commit to.</em>',
     sub:
-      'AI Delivery Manager and Forward Deployed AI Product Manager with 13+ years across telecom, government, aviation and banking. I take AI from prototype to production, embed with customers and partners until it is adopted, and run delivery with AI too: an in-house AI CMS, a Vertex AI recommendation engine and a tracker I built with Claude Code. Seven vendors held to their commitments, 40+ releases a year, zero failed deployments.',
+      'AI Delivery Manager and Forward Deployed AI Product Manager. I take AI from prototype to production, embed with customers and partners until it is adopted, and hold seven vendors to their commitments. 13+ years across telecom, government, aviation and banking.',
     stats: [
       { value: '2,280', label: 'hours a month saved by an in-house AI CMS, publishing cut from 48 hours to 18 minutes', link: 'ai-products-delivery' },
       { value: '32%', label: 'retention uplift from an AI recommendation engine I delivered to production', link: 'ai-products-delivery' },
@@ -149,7 +149,7 @@ export default {
   workTitle: 'The work.',
   workKicker: 'Real projects, real numbers',
   workIntro:
-    'Nine deliveries across media, telecom and aviation, from set-top boxes and consumer apps to subscriptions and AI. For each one: the problem, how I ran it, and what it measured at the end.',
+    'Nine deliveries across media, telecom and aviation, from set-top boxes and consumer apps to subscriptions and AI. For each one: the problem, how I led it, and what it measured at the end.',
 
   work: [
     {
@@ -160,7 +160,7 @@ export default {
       card:
         'A 120-page statement of work, a 21-person team across 3 countries, 8 quarterly milestones and a client who scores every one. I turned the contract into a plan and delivered it ahead of schedule.',
       lede:
-        'OSN signed a $25M contract with a government client. The commitment lived in a 120-page statement of work, and the team that had to deliver it was spread across three countries. As primary partner manager, I owned the plan, the milestones and the relationship.',
+        'OSN signed a $25M contract with a government client. The commitment lived in a 120-page statement of work, and the team that had to deliver it was spread across three countries. As primary partner manager, I led the plan, the milestones and the relationship.',
       short: {
         before: 'A large contract written in legal language, a distributed team, and a client reviewing progress every quarter.',
         did: 'Broke the contract into milestones with owners and dates, tracked risk weekly, and reported to the client and leadership on a fixed rhythm.',
@@ -216,9 +216,9 @@ export default {
       approach: [
         { title: 'Decomposed the contract', body: 'Broke the SOW into deliverables with acceptance criteria, then into a work breakdown structure with owners and estimates from the team that would build it.' },
         { title: 'Built the plan around the critical path', body: 'Sequenced milestones by dependency, agreed a RACI, and set a baseline the client, the team and leadership all signed up to.' },
-        { title: 'Ran a fixed reporting rhythm', body: 'Weekly status reports and COO/VP steering, monthly steering committees and quarterly business reviews, each driven by the RAID log.' },
+        { title: 'Drove a fixed reporting rhythm', body: 'Weekly status reports and COO/VP steering, monthly steering committees and quarterly business reviews, each driven by the RAID log.' },
         { title: 'Caught risk early', body: 'Spotted a cross-organisation dependency risk 6 weeks out and escalated it to C-level with an impact analysis. The resources it secured avoided a 3-week launch delay.' },
-        { title: 'Owned the client relationship', body: 'Acted as primary contact for the government client, so issues reached a decision-maker quickly and the client always heard the honest status.' },
+        { title: 'Led the client relationship', body: 'Led the government client relationship as primary contact, so issues reached a decision-maker quickly and the client always heard the honest status.' },
       ],
       methods: ['Project charter', 'WBS', 'Critical path', 'RACI', 'RAID log', 'Stage gates', 'COO/VP SteerCo', 'Quarterly business reviews', 'MS Project', 'Jira'],
       decision:
@@ -250,7 +250,7 @@ export default {
       card:
         'OSN’s Android set-top box platform, from chipset and firmware to launcher, player and CMS, built by seven vendor workstreams. I delivered seven versions to 700K+ devices in 7 GCC markets without a critical regression.',
       lede:
-        'OSN TV runs on Android set-top boxes in homes across seven GCC markets. Every version touches a chipset vendor, an OEM, firmware, the launcher, the CMS and Google certification. I owned delivery end to end, with final technical solution authority over every vendor.',
+        'OSN TV runs on Android set-top boxes in homes across seven GCC markets. Every version touches a chipset vendor, an OEM, firmware, the launcher, the CMS and Google certification. I led delivery end to end, with final technical solution authority over every vendor.',
       short: {
         before: 'A TV platform built by seven different vendors, each shipping on its own schedule, with Google and national regulators certifying every release.',
         did: 'One plan across all vendors, a strict test and sign-off process, weekly steering and war rooms, and over-the-air updates rolled out in phases.',
@@ -343,7 +343,7 @@ export default {
       tags: ['OSN', 'Release and change management', 'ITIL'],
       title: '40+ releases a year. None failed.',
       card:
-        'Mobile, web and device firmware releasing to a live subscriber base. I set up the Change Advisory Board, readiness checks and monitoring that kept 40+ releases a year at zero failed deployments.',
+        'Mobile, web and device firmware releasing to a live subscriber base. I established the Change Advisory Board, readiness checks and monitoring that held 40+ releases a year at zero failed deployments.',
       lede:
         'OSN ships to mobile, web and set-top boxes at the same time. A failed release reaches hundreds of thousands of paying subscribers within minutes. I built the release and change process that let the platform ship often without breaking.',
       short: {
@@ -417,20 +417,20 @@ export default {
       ],
       methods: ['ITIL change management', 'Change Advisory Board', 'ServiceNow', 'Jira', 'CI/CD gates', 'Staged rollout', 'Rollback testing', 'Datadog', 'Conviva', 'CleverTap', 'Blameless post-mortems'],
       decision:
-        'During a CDN outage affecting 800K users, I took major incident command: coordinated engineering and vendors, kept stakeholders updated, restored service in 20 minutes with zero data loss, then documented the SLA breach so OSN recovered vendor credits.',
+        'During a CDN outage affecting 800K users, I took major incident command: directed engineering and vendors, briefed stakeholders, restored service in 20 minutes with zero data loss, then documented the SLA breach so OSN recovered vendor credits.',
       decisionTable: {
         stake: 'A bad change to the app, the web player or the set-top box firmware reaches the whole subscriber base at once. Incidents took around 90 minutes to detect, by which time customers had already noticed.',
         options: [
           { t: 'Approve changes the way each team always had', why: 'No shared impact assessment, and no consistent record of who signed off what.' },
           { t: 'One Change Advisory Board for every change', why: 'Impact assessment, maintenance window, stakeholder notice and multi-party sign-off. Adopted organisation-wide.', chosen: true },
         ],
-        call: 'During a CDN outage affecting 800K users, I took major incident command: coordinated engineering and vendors, kept stakeholders updated and restored service in 20 minutes with zero data loss. I then documented the SLA breach so OSN recovered vendor credits.',
+        call: 'During a CDN outage affecting 800K users, I took major incident command: directed engineering and vendors, briefed stakeholders and restored service in 20 minutes with zero data loss. I then documented the SLA breach so OSN recovered vendor credits.',
         scope: 'Governance first (the CAB), then readiness checks and CI/CD gates, then tested rollback on every release, and monitoring and alerting last.',
         brought: 'Engineering, vendors and stakeholders in every CAB sign-off. The service desk, in ServiceNow and Jira, so recurring incidents became fixes.',
       },
       results: [
         '40+ releases a year with zero failed deployments, 92% on schedule',
-        '200+ change requests through CAB, 96% approved',
+        '200+ change requests cleared through CAB, 96% approved',
         'Incident detection cut from 90 minutes to 2, incidents down 42%, 99.8% uptime',
         'Support tickets down 40% through self-service fixes',
         'CDN outage affecting 800K users restored in 20 minutes with zero data loss',
@@ -446,7 +446,7 @@ export default {
       card:
         'Etisalat’s OTT platform, rebuilt from a monolith to microservices and rolled out in three phases. I led a 35-person team and 3 vendor teams to 650K paid subscribers and $38M in year-one revenue.',
       lede:
-        'Switch TV was Etisalat’s streaming platform. It had to move from a monolith to microservices on AWS and Kubernetes, integrate with BSS and OSS systems, and launch commercially during COVID lockdowns, with teams in several countries.',
+        'Switch TV was Etisalat’s streaming platform. It had to move from a monolith to microservices on AWS and Kubernetes, integrate with BSS and OSS systems, and launch commercially during COVID lockdowns, with teams in multiple countries.',
       short: {
         before: 'An old, tightly coupled platform, three vendor teams, offshore engineers locked down by COVID, and a commercial launch date.',
         did: 'A phased plan with clear milestones, daily cross-time-zone coordination, release control through CAB, and fast recovery when things went wrong.',
@@ -511,9 +511,9 @@ export default {
       approach: [
         { title: 'Phased delivery', body: 'Split the programme into a 3-phase rollout with quarterly milestones, so each phase delivered something real and the budget was checked at every step.' },
         { title: 'Vendor governance', body: 'Led a 35-person team and 3 vendor teams (25+ engineers) from requirements to UAT sign-off, with procurement and legal on SOWs.' },
-        { title: 'Recovered the COVID slip', body: 'Re-planned around a 5-week offshore delay and ran daily cross-time-zone coordination, regaining 3 weeks.' },
+        { title: 'Recovered the COVID slip', body: 'Re-planned around a 5-week offshore delay and drove daily cross-time-zone execution, regaining 3 weeks.' },
         { title: 'Fast, clean rollback', body: 'When a migration failed for 680K users, led a 2-hour rollback and root-cause analysis, then re-ran it with zero data loss.' },
-        { title: 'Kept compliance on schedule', body: 'Coordinated legal, compliance and external audits across 11 markets without missing a committed date, with zero compliance violations for 2.1M users.' },
+        { title: 'Held compliance to schedule', body: 'Aligned legal, compliance and external auditors across 11 markets without missing a committed date, with zero compliance violations for 2.1M users.' },
       ],
       methods: ['Phased rollout', 'SAFe PI planning', 'Vendor SOWs', 'CAB', 'UAT sign-off', 'Root cause analysis', 'AWS', 'Kubernetes', 'BSS / OSS'],
       decision:
@@ -611,7 +611,7 @@ export default {
           { t: 'A big-bang cutover in a downtime window', why: 'No acceptable window exists for an always-on platform.' },
           { t: 'Migrate in stages while the live system keeps serving members', why: 'Each stage validated before the next. Traffic switched to Couchbase with zero downtime.', chosen: true },
         ],
-        call: 'I put a number on the exposure ($16M) so the business could weigh the plan properly, then classified the data and governed access before moving a single record.',
+        call: 'I quantified the exposure ($16M) so the business could weigh the plan properly, then classified the data and governed access before moving a single record.',
         scope: 'Risk quantified and data classified first, staged moves second, cutover last.',
         brought: 'The business, who could weigh the plan once the exposure was a number. Data owners, for classification and access governance.',
       },
@@ -633,8 +633,8 @@ export default {
         "Android · iOS · web"
       ],
       "title": "MyOSN and the consumer apps: 40+ releases a year, none failed.",
-      "card": "One consumer roadmap across the OSN apps, OSN.com and MyOSN retail. I ran the release train for all of it: a change board, staged rollouts and a tested rollback, with payments, billing and CRM behind every screen.",
-      "lede": "OSN’s consumer business reaches customers through its apps, OSN.com and MyOSN retail. All three sit on the same payments, billing and CRM stack and a 700K+ device estate. I owned the technology roadmap across them and the delivery of every release.",
+      "card": "One consumer roadmap across the OSN apps, OSN.com and MyOSN retail. I led the release train for all of it: a change board, staged rollouts and a tested rollback, with payments, billing and CRM behind every screen.",
+      "lede": "OSN’s consumer business reaches customers through its apps, OSN.com and MyOSN retail. All three sit on the same payments, billing and CRM stack and a 700K+ device estate. I shaped the technology roadmap across them and led the delivery of every release.",
       "short": {
         "before": "Consumer releases across mobile, web and set-top box firmware went out without one approval process, and incidents took around 90 minutes to detect.",
         "did": "One roadmap across the apps, OSN.com and MyOSN, a Change Advisory Board for every change, staged rollouts with a tested rollback, and live monitoring.",
@@ -714,7 +714,7 @@ export default {
         },
         {
           "title": "Gate every change",
-          "body": "Every change went through the Change Advisory Board with an impact assessment, a maintenance window and a stakeholder notice."
+          "body": "Every change cleared the Change Advisory Board with an impact assessment, a maintenance window and a stakeholder notice."
         },
         {
           "title": "Roll out in stages",
@@ -1142,15 +1142,15 @@ export default {
       "approach": [
         {
           "title": "Planned one platform for both customer types",
-          "body": "Kept B2C and B2B2C on one platform and one release plan, so a fix for one reached the other."
+          "body": "Unified B2C and B2B2C on one platform and one release plan, so a fix for one reached the other."
         },
         {
           "title": "Held final technical authority",
           "body": "Held final solution authority over architecture and API contracts across seven vendor workstreams."
         },
         {
-          "title": "Ran each partner migration",
-          "body": "Owned pre-requirements, API integration, deployment and release cadence for moving each telco’s set-top box base to OSN."
+          "title": "Led each partner migration",
+          "body": "Drove pre-requirements, API integration, deployment and release cadence for moving each telco’s set-top box base to OSN."
         },
         {
           "title": "Certified every version",
@@ -1289,7 +1289,7 @@ export default {
       ],
       "title": "Taking an in-house AI CMS and a recommendation engine to production.",
       "card": "An AI-enabled CMS with a curation workflow and a publishing scheduler, moved in-house from a vendor, and a Google Vertex AI recommendation engine. I delivered both through vendors, UAT and release.",
-      "lede": "Two AI products had to reach production safely: a CMS that curates, subtitles and schedules content across apps, set-top boxes and web, and a recommendation engine for 380K monthly users. Data scientists and architects built the models. I owned delivery.",
+      "lede": "Two AI products had to reach production safely: a CMS that curates, subtitles and schedules content across apps, set-top boxes and web, and a recommendation engine for 380K monthly users. Data scientists and architects built the models. I led delivery.",
       "short": {
         "before": "Content was curated and published by hand, every viewer saw the same rails, and the CMS sat on a vendor platform.",
         "did": "Delivered the in-house AI CMS (workflow, scheduling, AI subtitles and ad markers) and the Vertex AI recommendation engine, holding the release two weeks when scale testing found a flaw.",
@@ -1521,6 +1521,43 @@ export default {
     ],
   },
 
+  recruiter: {
+    id: 'recruiter',
+    title: 'Skim in 30 seconds.',
+    kicker: 'For recruiters and hiring managers',
+    bullets: [
+      'Delivered a $25M government contract 3 weeks early, scored 9.6 / 10 by the client',
+      'Shipped 40+ releases a year with zero failed deployments',
+      'Led an in-house AI CMS to production: publishing cut from 48 hours to 18 minutes',
+      'Launched a Vertex AI recommendation engine: 32% retention uplift',
+      'Governed 7 vendor workstreams across multiple countries',
+      'Held a $6M budget at zero overrun and cut run costs 18%',
+    ],
+    facts: [
+      { k: 'Target roles', v: 'AI Delivery Manager · Forward Deployed AI Product Manager · Senior Technical Delivery Manager' },
+      { k: 'Based in', v: 'Dubai, UAE. Open to roles in the UAE and beyond' },
+      { k: 'Experience', v: '13+ years' },
+      { k: 'Certifications', v: 'PMP · SAFe 6 POPM · IBM AI Product Manager · AWS AI Bedrock' },
+      { k: 'Education', v: 'MCA and BCA, GGSIP University' },
+      { k: 'Contact', v: 'mohitt1989@gmail.com · +971 50 786 7825' },
+    ],
+  },
+
+  atsSkills: {
+    id: 'skills-glance',
+    title: 'Skills at a glance.',
+    kicker: 'The terms employers search for',
+    intro: 'Each skill below is backed by a project on this site. Open the Skills page for ratings and evidence.',
+    groups: [
+      { name: 'Delivery and governance', items: ['Project planning', 'Programme delivery', 'Release management', 'Change management', 'Risk management', 'RAID logs', 'Stakeholder management', 'Vendor management', 'SOW management', 'Budget management', 'PMO', 'Incident management', 'SLA management', 'Project recovery', 'UAT'] },
+      { name: 'Methods', items: ['Agile', 'Scrum', 'Kanban', 'SAFe', 'Waterfall', 'Hybrid delivery', 'ITIL', 'PMP', 'WSJF', 'Definition of Done'] },
+      { name: 'Tools', items: ['Jira', 'Confluence', 'ServiceNow', 'MS Project', 'Smartsheet', 'Azure DevOps', 'Power BI', 'Datadog', 'Conviva', 'CleverTap', 'Firebase'] },
+      { name: 'Platforms', items: ['AWS', 'Azure', 'GCP', 'Kubernetes', 'Microservices', 'REST APIs', 'BSS / OSS', 'Android TV', 'Set-top boxes', 'ERP', 'SQL'] },
+      { name: 'AI', items: ['Claude Code', 'Google Vertex AI', 'OpenAI Whisper', 'RAG', 'Agentic AI', 'AI-assisted delivery'] },
+      { name: 'Compliance', items: ['GDPR', 'UAE PDPL', 'PCI-DSS', 'HIPAA', 'FINRA', 'SOC 2 readiness', 'ISO 27001'] },
+    ],
+  },
+
   titlesProof: {
     id: 'titles',
     title: 'What the titles mean.',
@@ -1572,7 +1609,7 @@ export default {
         "tag": "Agentic delivery",
         "status": "Working platform, v1.0.52",
         "headline": "An AI engineering team that delivers features from requirement to production.",
-        "problem": "Software delivery loses time between roles: requirements are vague, specs drift from code, QA and documentation trail behind, and nobody sees the whole pipeline. AI coding tools help one person write code but do not run delivery.",
+        "problem": "Software delivery loses time between roles: requirements are vague, specs drift from code, QA and documentation trail behind, and nobody sees the whole pipeline. AI coding tools accelerate one person’s coding but do not run delivery.",
         "resolution": "Devta orchestrates a team of six AI roles (TPM, enterprise architect, solution architect, lead QA, documentation, toolsmith) through a 9-phase pipeline: intake, clarify, spec, design, spec approval, implement, validate, document, release approval, deploy, close. Humans approve two gates with full context. Progress streams live, and only the TPM role talks to the user.",
         "tech": [
           "Claude API (Sonnet for spec, design, implement and validate; Haiku for docs and team sizing)",
@@ -2214,7 +2251,7 @@ export default {
         "status": "Live",
         "headline": "A venue booking marketplace with AI assistants for customers and operators.",
         "problem": "Finding and booking venues is slow for customers, and onboarding venue operators means checking claims and writing listings by hand.",
-        "resolution": "Bookaroundyou is a venue booking platform on web, Android and iOS. A role-aware assistant helps customers and operators in their own context, and an onboarding agent verifies a venue against grounded sources and prepares the listing, with a human approving before anything is published.",
+        "resolution": "Bookaroundyou is a venue booking platform on web, Android and iOS. A role-aware assistant guides customers and operators in their own context, and an onboarding agent verifies a venue against grounded sources and prepares the listing, with a human approving before anything is published.",
         "tech": [
           "Role-aware AI assistant (customer and operator)",
           "Onboarding agent with grounded verification",
@@ -2795,9 +2832,9 @@ export default {
     intro: 'Every delivery manager has a plan. What matters is what happens when it breaks.',
     items: [
       { v: '4 weeks', title: 'Slip recovered, delivered on time', body: 'A lead engineer resigned mid-project. I re-planned milestones, rebalanced capacity and accelerated UAT. No partner impact.', where: 'OSN', link: 'government-contract' },
-      { v: '20 min', title: 'CDN outage, 800K users', body: 'Took major incident command, coordinated engineering and vendors, restored service with zero data loss and secured vendor credits.', where: 'OSN', link: 'release-governance' },
+      { v: '20 min', title: 'CDN outage, 800K users', body: 'Commanded the major incident, directed engineering and vendors, restored service with zero data loss and secured vendor credits.', where: 'OSN', link: 'release-governance' },
       { v: '2 hours', title: 'Failed migration rolled back', body: 'A migration failed for 680K users. Led the rollback and root-cause analysis, then re-ran it with zero data loss.', where: 'Etisalat (e&)', link: 'switch-tv-platform' },
-      { v: '3 of 5', title: 'Weeks regained during COVID', body: 'Offshore teams locked down. Re-planned and ran daily cross-time-zone coordination to win back 3 of 5 lost weeks.', where: 'Etisalat (e&)', link: 'switch-tv-platform' },
+      { v: '3 of 5', title: 'Weeks regained during COVID', body: 'Offshore teams locked down. Re-planned and drove daily cross-time-zone execution to win back 3 of 5 lost weeks.', where: 'Etisalat (e&)', link: 'switch-tv-platform' },
       { v: '30 min', title: 'Partner API outage contained', body: 'An 8-hour partner outage. Switched to a backup provider within 30 minutes and enforced the SLA penalties.', where: 'Emirates Airlines' },
       { v: '3 months', title: 'Regulatory delay recovered', body: 'Brought a healthcare claims platform for 5M+ members back on track and held it at a 99.5% SLA.', where: 'Sun Life Financial' },
     ],
@@ -2813,7 +2850,7 @@ export default {
       { tag: 'Scope', title: 'Protect the date with scope.', body: '14 scope changes absorbed without a budget overrun. Trade-offs happen in the open with the sponsor, not on the team’s weekends.' },
       { tag: 'Vendors', title: 'Evidence, not opinions.', body: 'I pull the logs and bring the data. Vendor disputes then take hours, not weeks.' },
       { tag: 'Release', title: 'No rollback, no release.', body: 'If we haven’t proven we can undo it, we’re not ready to do it.' },
-      { tag: 'AI', title: 'Automate the coordination.', body: 'I built my own AI Program Manager tool with Claude Code and ran the whole OSN portfolio on it.' },
+      { tag: 'AI', title: 'Automate the coordination.', body: 'I built my own AI Program Manager tool with Claude Code and drove the whole OSN portfolio from it.' },
     ],
   },
 
@@ -2824,7 +2861,7 @@ export default {
     {
       slug: 'definition-of-done',
       tag: 'Quality and readiness',
-      title: 'The Definition of Done that kept 7 vendors aligned.',
+      title: 'The Definition of Done that aligned 7 vendors.',
       hook: 'One shared standard for “finished”, enforced at every sprint review and every go/no-go.',
       lede: 'With seven vendor workstreams, “done” meant seven different things. I replaced them with one definition, agreed with engineering leads, QA and every vendor.',
       caseStudy: 'android-stb-platform',
@@ -2867,9 +2904,9 @@ export default {
     {
       slug: 'change-advisory-board',
       tag: 'Release and change',
-      title: 'How 200+ changes went through CAB without a failed release.',
+      title: 'How 200+ changes cleared CAB without a failed release.',
       hook: 'Impact assessment, maintenance window, stakeholder notice, multi-party sign-off. Every time.',
-      lede: 'The Change Advisory Board I set up at OSN was adopted organisation-wide. This is how it works.',
+      lede: 'The Change Advisory Board I established at OSN was adopted organisation-wide. This is how it works.',
       caseStudy: 'release-governance',
       sections: [
         {
@@ -2977,11 +3014,11 @@ export default {
           { name: 'Executive reporting and SteerCo', level: 5, years: '6+ yrs', evidence: 'Weekly COO/VP steering, monthly steering committees and quarterly business reviews at OSN.', link: 'government-contract' },
           { name: 'Vendor and contract management', level: 5, years: '6+ yrs', evidence: '7 vendor workstreams with final solution authority, SOWs, POs, invoices and SLA credits enforced.', link: 'android-stb-platform' },
           { name: 'Multi-country vendor and team management', level: 5, years: '10+ yrs', evidence: 'Seven vendor workstreams, a 21-person team across 3 countries, offshore teams at Etisalat, and delivery across 7 GCC markets.', link: 'government-contract' },
-          { name: 'SOW management', level: 5, years: '8+ yrs', evidence: 'Ran SOWs, POs, invoices and SLAs across 7 vendor workstreams, enforced vendor credits and held a $6M budget with zero overrun.', link: 'android-stb-platform' },
+          { name: 'SOW management', level: 5, years: '8+ yrs', evidence: 'Enforced SOWs, POs, invoices and SLAs across 7 vendor workstreams, secured vendor credits and held a $6M budget with zero overrun.', link: 'android-stb-platform' },
           { name: 'Budget and cost control', level: 4, years: '6+ yrs', evidence: '$6M annual budget with zero overrun, run costs cut 18%, $4.2M freed. Switch TV 8% under budget.', link: 'switch-tv-platform' },
           { name: 'PMO set-up and standards', level: 4, years: '4+ yrs', evidence: 'Stage gates, RACI, charters and templates across 5 to 7 parallel projects. Mentored 3 associate PMs.', link: 'government-contract' },
           { name: 'Project recovery', level: 5, years: '10+ yrs', evidence: 'Recovered a 4-week slip, 3 of 5 weeks lost to COVID, and a 3-month regulatory delay.', link: 'switch-tv-platform' },
-          { name: 'Stakeholder management and negotiation', level: 5, years: '10+ yrs', evidence: 'Won a $6M annual budget from the C-suite, ran weekly COO/VP steering, and settled vendor disputes in hours by bringing the logs.', link: 'government-contract' },
+          { name: 'Stakeholder management and negotiation', level: 5, years: '10+ yrs', evidence: 'Won a $6M annual budget from the C-suite, led weekly COO/VP steering, and settled vendor disputes in hours by bringing the logs.', link: 'government-contract' },
           { name: 'Portfolio reporting and dashboards (Power BI)', level: 4, years: '6+ yrs', evidence: 'KPI dashboards and CI/CD gates cut manual release coordination 24% and gave leadership one view of 5 to 7 parallel projects.', link: 'release-governance' },
           { name: 'Handover to operations', level: 4, years: '8+ yrs', evidence: 'Production-readiness checks, staged rollouts and a tested rollback before every go-live, so support teams inherit a stable platform.', link: 'release-governance' },
         ],
@@ -3016,7 +3053,7 @@ export default {
         highlight: 'AI experience',
         summary: 'Using AI to run delivery, and delivering AI products to production.',
         items: [
-          { name: 'AI-assisted delivery (Claude Code)', level: 5, years: '2+ yrs', evidence: 'Built my own AI Program Manager tool with Claude Code and ran the whole OSN portfolio of 5 to 7 parallel projects on it.', link: 'government-contract' },
+          { name: 'AI-assisted delivery (Claude Code)', level: 5, years: '2+ yrs', evidence: 'Built my own AI Program Manager tool with Claude Code and drove the whole OSN portfolio of 5 to 7 parallel projects from it.', link: 'government-contract' },
           { name: 'AI in discovery and documentation', level: 5, years: '2+ yrs', evidence: 'Claude Code drafts charters, risk registers, acceptance criteria and test cases, and the team reviews every line before it becomes a baseline.', link: 'government-contract' },
           { name: 'AI-assisted testing and QA agents', level: 4, years: '2+ yrs', evidence: 'An ADB-based set-top box automation tool whose agents check subtitle and audio tracks, plus relevance testing that held a release two weeks.', link: 'ai-products-delivery' },
           { name: 'AI in release and operations', level: 4, years: '2+ yrs', evidence: 'Claude Code reads logs and queries data during incidents, alongside Datadog, Conviva, CleverTap and Firebase. Detection fell from 90 minutes to 2.', link: 'release-governance' },
@@ -3053,7 +3090,7 @@ export default {
           { name: 'GDPR and UAE PDPL', level: 4, years: '6+ yrs', evidence: '6 regulatory approvals 3 weeks ahead of deadline at OSN, and zero compliance violations for 2.1M users at Etisalat.' },
           { name: 'Audits across markets', level: 4, years: '6+ yrs', evidence: 'Legal, compliance and external audits across 11 markets without missing a committed date.', link: 'switch-tv-platform' },
           { name: 'PCI-DSS, HIPAA and FINRA', level: 3, years: '5+ yrs', evidence: 'PCI-DSS payment gateway, HIPAA claims platform for 5M+ members, FINRA banking applications.' },
-          { name: 'SOC 2 readiness and ISO 27001', level: 3, years: '4+ yrs', evidence: 'Supported SOC 2 readiness through annual penetration testing and security audits.' },
+          { name: 'SOC 2 readiness and ISO 27001', level: 3, years: '4+ yrs', evidence: 'Drove SOC 2 readiness through annual penetration testing and security audits.' },
         ],
       },
     ],
@@ -3082,7 +3119,7 @@ export default {
       when: 'Jul 2022 – present',
       org: 'OSN (Orbit Showtime Network)',
       role: 'Senior Technical Software Delivery Manager',
-      body: 'Delivery owner for 7 products: the Android STB platform for telco B2B2C and B2C customers, MyOSN and the consumer apps, subscription lifecycle integrations, and an in-house AI CMS and recommendation engine. 7 vendor workstreams across several countries, a $6M budget, 40+ releases a year with zero failed deployments, Project of the Year 2025.',
+      body: 'Delivery owner for 7 products: the Android STB platform for telco B2B2C and B2C customers, MyOSN and the consumer apps, subscription lifecycle integrations, and an in-house AI CMS and recommendation engine. 7 vendor workstreams across multiple countries, a $6M budget, 40+ releases a year with zero failed deployments, Project of the Year 2025.',
     },
     {
       when: 'Feb 2020 – Jul 2022',
@@ -3104,6 +3141,8 @@ export default {
     },
   ],
   certs: ['PMP', 'SAFe 6 POPM', 'IBM AI Product Manager', 'AWS AI Bedrock Specialization', 'Oracle Certified Java Programmer', 'MCA, GGSIP University'],
+
+  education: ['Master of Computer Applications (MCA), GGSIP University', 'Bachelor of Computer Applications (BCA), GGSIP University'],
 
   cta: {
     title: 'Have a programme that has to land?',

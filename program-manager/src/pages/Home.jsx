@@ -3,6 +3,7 @@ import { motion } from 'motion/react';
 import content from '../content.js';
 import { Flow, Kpis } from '../components/Figures.jsx';
 import { AnimatedNumber, item, Reveal, Stagger } from '../components/Motion.jsx';
+import { SectionNav } from '../components/CaseParts.jsx';
 
 const c = content;
 const MLink = motion.create(Link);
@@ -18,6 +19,18 @@ function SectionHead({ title, kicker, intro }) {
     </>
   );
 }
+
+const HOME_NAV = [
+  { id: 'recruiter', label: 'Skim' },
+  { id: 'titles', label: 'Titles' },
+  { id: 'skills-glance', label: 'Skills' },
+  { id: 'work', label: 'Work' },
+  { id: 'ai-phases', label: 'AI' },
+  { id: 'ai-lab', label: 'AI Lab' },
+  { id: 'background', label: 'Experience' },
+  { id: 'contact', label: 'Contact' },
+];
+function HomeNav() { return <SectionNav items={HOME_NAV} />; }
 
 function Hero() {
   const { person, hero } = c;
@@ -125,6 +138,50 @@ function Work() {
             </Reveal>
           ))}
         </div>
+      </div>
+    </section>
+  );
+}
+
+function Recruiter() {
+  const r = c.recruiter;
+  if (!r) return null;
+  return (
+    <section className="sec recruiter" id={r.id}>
+      <div className="wrap wide">
+        <SectionHead title={r.title} kicker={r.kicker} />
+        <div className="rec">
+          <Reveal as="ul" className="rec-list">
+            {r.bullets.map((x) => {
+              const [verb, ...rest] = x.split(' ');
+              return <li key={x}><b>{verb}</b> {rest.join(' ')}</li>;
+            })}
+          </Reveal>
+          <Reveal as="dl" className="rec-facts" delay={0.1}>
+            {r.facts.map((f) => <div key={f.k}><dt className="mono">{f.k}</dt><dd>{f.v}</dd></div>)}
+          </Reveal>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+function AtsSkills() {
+  const a = c.atsSkills;
+  if (!a) return null;
+  return (
+    <section className="sec" id={a.id}>
+      <div className="wrap wide">
+        <SectionHead title={a.title} kicker={a.kicker} intro={a.intro} />
+        <div className="ats">
+          {a.groups.map((g) => (
+            <Reveal className="ats-g" key={g.name}>
+              <h3 className="mono">{g.name}</h3>
+              <ul>{g.items.map((x) => <li key={x}>{x}</li>)}</ul>
+            </Reveal>
+          ))}
+        </div>
+        <p style={{ textAlign: 'center', marginTop: 24 }}><Link className="chev" to="/skills">See ratings and evidence for each skill</Link></p>
       </div>
     </section>
   );
@@ -382,6 +439,7 @@ function Background() {
           ))}
         </Stagger>
         <div className="certs">{c.certs.map((x) => <span className="tag" key={x}>{x}</span>)}</div>
+        {c.education && <p className="edu mono">Education: {c.education.join(' · ')}</p>}
         <p style={{ textAlign: 'center', marginTop: 24 }}><Link className="chev" to="/skills">See skills and ratings</Link></p>
       </div>
     </section>
@@ -437,8 +495,10 @@ export default function Home() {
   return (
     <>
       <Hero />
-      <Snapshot />
+      <HomeNav />
+      <Recruiter />
       <Titles />
+      <AtsSkills />
       <Roadmap />
       <Work />
       <AiPhases />

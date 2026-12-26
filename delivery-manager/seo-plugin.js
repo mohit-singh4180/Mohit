@@ -20,6 +20,7 @@ export default function seoPlugin(slug) {
   const home = `${ORIGIN}/Mohit/${slug}/`;
   const faq = seo.faq || [];
   const titles = person.titles?.length ? person.titles : [person.role];
+  const atsList = (c.atsSkills?.groups || []).flatMap((g) => g.items);
   const headTitles = titles.slice(0, 2).join(' and ');
   const today = new Date().toISOString().slice(0, 10);
   let outDir;
@@ -32,8 +33,8 @@ export default function seoPlugin(slug) {
     address: { '@type': 'PostalAddress', addressLocality: 'Dubai', addressCountry: 'AE' },
     worksFor: { '@type': 'Organization', name: 'OSN (Orbit Showtime Network)' },
     alumniOf: { '@type': 'CollegeOrUniversity', name: 'GGSIP University' },
-    hasOccupation: titles.map((x) => ({ '@type': 'Occupation', name: x, occupationLocation: { '@type': 'City', name: 'Dubai' }, skills: (seo.keywords || []).join(', ') })),
-    knowsAbout: seo.keywords,
+    hasOccupation: titles.map((x) => ({ '@type': 'Occupation', name: x, occupationLocation: { '@type': 'City', name: 'Dubai' }, skills: atsList.join(', ') })),
+    knowsAbout: [...new Set([...(seo.keywords || []), ...atsList])],
     hasCredential: c.certs.map((n) => ({ '@type': 'EducationalOccupationalCredential', name: n })),
     sameAs: [person.linkedin, person.github, person.githubOrg].filter(Boolean),
   };
@@ -120,6 +121,8 @@ export default function seoPlugin(slug) {
         <h1>${esc(person.name)}: ${esc(headTitles)} in Dubai</h1>
         <p>${esc(plain(c.hero.sub))}</p>
         <ul>${li(c.hero.stats.map((s) => `<strong>${esc(s.value)}</strong> ${esc(s.label)}`))}</ul>
+        ${c.recruiter ? `<h2>${esc(c.recruiter.title)}</h2><ul>${li(c.recruiter.bullets.map(esc))}</ul><dl>${c.recruiter.facts.map((f) => `<dt>${esc(f.k)}</dt><dd>${esc(f.v)}</dd>`).join('')}</dl>` : ''}
+        ${c.atsSkills ? `<h2>${esc(c.atsSkills.title)}</h2>${c.atsSkills.groups.map((g) => `<h3>${esc(g.name)}</h3><p>${esc(g.items.join(', '))}</p>`).join('')}` : ''}
         <h2>Case studies</h2>
         <ul>${li((c.work || []).map((w) => `<a href="${home}work/${w.slug}/"><strong>${esc(w.title)}</strong></a> ${esc(w.card)}`))}</ul>
         ${c.aiPhases ? `<h2>${esc(c.aiPhases.title)}</h2><p>${esc(c.aiPhases.intro)}</p><ul>${li(c.aiPhases.phases.map((p) => `<strong>${esc(p.phase)}</strong>: ${esc(p.body)} (${esc(p.tools.join(', '))})`))}</ul>` : ''}
@@ -131,6 +134,7 @@ export default function seoPlugin(slug) {
         <ul>${li((c.timeline || []).map((t) => `<strong>${esc(t.org)}</strong>, ${esc(t.role)} (${esc(t.when)}). ${esc(t.body)}`))}</ul>
         <h2>Certifications</h2>
         <p>${esc(c.certs.join(', '))}</p>
+        ${c.education ? `<h2>Education</h2><p>${esc(c.education.join('; '))}</p>` : ''}
         ${faq.length ? `<h2>Frequently asked questions</h2>${faq.map((f) => `<h3>${esc(f.q)}</h3><p>${esc(f.a)}</p>`).join('')}` : ''}
       </main>`;
 
@@ -199,6 +203,9 @@ export default function seoPlugin(slug) {
     L.push('## Summary', plain(c.hero.sub), '', ...c.hero.stats.map((s) => `- ${s.value}: ${s.label}`), '');
     L.push('## Experience', ...(c.timeline || []).map((t) => `- ${t.when}, ${t.org}, ${t.role}: ${t.body}`), '');
     L.push('## Certifications', c.certs.join(', '), '');
+    if (c.education) L.push('## Education', ...c.education.map((e) => `- ${e}`), '');
+    if (c.recruiter) L.push(`## ${c.recruiter.title}`, ...c.recruiter.bullets.map((b) => `- ${b}`), '', ...c.recruiter.facts.map((f) => `- ${f.k}: ${f.v}`), '');
+    if (c.atsSkills) L.push('## Skills at a glance', ...c.atsSkills.groups.map((g) => `- ${g.name}: ${g.items.join(', ')}`), '');
     if (c.aiPhases) L.push(`## ${c.aiPhases.title}`, c.aiPhases.intro, ...c.aiPhases.phases.map((p) => `- ${p.phase}: ${p.body} (${p.tools.join(', ')})`), '');
     L.push('## Case studies');
     for (const w of c.work || []) {

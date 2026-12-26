@@ -23,7 +23,7 @@ export default {
       { q: "Has Mohit Singh worked in regulated industries?", a: "Yes: GDPR and UAE PDPL across 6M+ users, PCI-DSS payments, FINRA banking, HIPAA healthcare, AML and KYC automation, and SOC 2 readiness. He secured 6 regulatory approvals 3 weeks ahead of deadline." },
       { q: "Is Mohit Singh open to new roles?", a: "Yes. He is open to technical product manager and AI product manager roles in the UAE and beyond, and is willing to relocate." },
       { q: 'What has Mohit Singh built as a product manager for telcos?', a: 'A white-label B2B2C platform for Vodafone Qatar, Omantel and du that reached $12M+ ARR, and an Android TV product that serves both telco subscribers and OSN’s own customers.' },
-      { q: 'Does Mohit Singh have subscription product experience?', a: 'Yes. He owned the subscriber journey from plans and pricing to carrier billing, consent and renewal communications. Switch TV reached 650K paid subscribers at 21% conversion, and 30+ pricing experiments lifted conversion 22%.' },
+      { q: 'Does Mohit Singh have subscription product experience?', a: 'Yes. He led the subscriber journey from plans and pricing to carrier billing, consent and renewal communications. Switch TV reached 650K paid subscribers at 21% conversion, and 30+ pricing experiments lifted conversion 22%.' },
       { q: 'What AI products has Mohit Singh built?', a: 'An in-house AI CMS with a curation workflow, scheduler and Whisper subtitles that cut publishing from 48 hours to 18 minutes, and a Google Vertex AI recommendation engine with a 32% retention uplift.' },
       { q: 'How does Mohit Singh use AI in product work?', a: 'In every phase: Claude Code for PRDs and user stories, AI evaluation before launch, prototypes such as KB Studio, human-in-the-loop curation, and A/B-tested personalisation.' },
     ],
@@ -47,7 +47,7 @@ export default {
   hero: {
     headline: 'Forward deployed AI products <em>that pay for themselves.</em>',
     sub:
-      'Forward Deployed AI Product Manager and AI Delivery Manager with 13+ years in SaaS and complex platforms. I sit with customers and telco partners, find the problem worth solving with AI, write the spec engineers can build, ship it to production and measure it in revenue, retention and hours saved. I started as an engineer, and I build with Claude Code myself.',
+      'Forward Deployed AI Product Manager and AI Delivery Manager. I sit with customers and telco partners, pick the problem worth solving with AI, write the spec engineers can build, and measure the result in revenue, retention and hours saved. 13+ years in SaaS and complex platforms.',
     stats: [
       { value: '32%', label: 'retention uplift from an AI recommendation engine taken from discovery to production', link: 'ai-recommendations' },
       { value: '2,280', label: 'hours a month saved by an AI content workflow, publishing cut from 48 hours to 18 minutes', link: 'ai-content-workflow' },
@@ -119,7 +119,7 @@ export default {
         why: 'A wrong answer costs more trust than no answer. AI needs relevance testing before users ever see it.',
         did: [
           'Defined use cases, data inputs, relevance criteria and success metrics before building',
-          'Ran 23 experiments before production, and held a release when relevance wasn’t good enough',
+          'Executed 23 experiments before production, and held a release when relevance wasn’t good enough',
           'Human-in-the-loop and grounded verification on agentic workflows',
         ],
         metrics: [
@@ -158,9 +158,9 @@ export default {
       tags: ['OSN', 'B2B SaaS', 'APIs and integrations'],
       title: 'A white-label SaaS platform worth $12M+ ARR.',
       card:
-        'A multi-tenant platform that lets telcos launch OSN’s service under their own brand. I owned vision, positioning and roadmap, and turned bespoke six-month integrations into a three-week self-service onboarding.',
+        'A multi-tenant platform that lets telcos launch OSN’s service under their own brand. I set the vision, positioning and roadmap, and turned bespoke six-month integrations into a three-week self-service onboarding.',
       lede:
-        'Telecom operators across the Gulf wanted to offer OSN’s streaming service to their own customers, under their own brand. Each one had different billing, identity and branding needs. I owned the product that made that repeatable: a multi-tenant, white-label SaaS platform with tenant isolation and custom branding.',
+        'Telecom operators across the Gulf wanted to offer OSN’s streaming service to their own customers, under their own brand. Each one had different billing, identity and branding needs. I drove the product that made that repeatable: a multi-tenant, white-label SaaS platform with tenant isolation and custom branding.',
       short: {
         before: 'Every telco partner was a custom project. Onboarding took around six months and generated a stream of integration tickets.',
         did: 'One multi-tenant platform with tenant isolation and custom branding, standard APIs with clear rules, and a self-service onboarding path.',
@@ -221,7 +221,7 @@ export default {
       ],
       pull: 'The product wasn’t the app. It was making the tenth partner as easy as the first.',
       approach: [
-        { title: 'Started with the partners', body: 'Ran discovery with Vodafone Qatar, Omantel and du alongside the commercial team, mapping what each needed and, more importantly, what they had in common.' },
+        { title: 'Started with the partners', body: 'Led discovery with Vodafone Qatar, Omantel and du alongside the commercial team, mapping what each needed and, more importantly, what they had in common.' },
         { title: 'Designed for many tenants', body: 'Specified a multi-tenant architecture with tenant isolation and custom branding, so one codebase could serve every partner safely.' },
         { title: 'Set the API rules', body: 'API governance standards (versioning, rate limiting, partner SLAs, OAuth 2.0, JWT) across 30+ integrations, so partners could build without constant support.' },
         { title: 'Turned integrations into self-service', body: 'Every problem found in one partner deployment became a platform capability, so the next partner started from solved problems.' },
@@ -255,9 +255,9 @@ export default {
       tags: ['OSN', 'AI product', 'Google Vertex AI'],
       title: 'An AI recommendation engine I was willing to delay.',
       card:
-        'Personalised recommendations for OSN’s TV and companion app. I owned it from use case to relevance criteria, ran 23 experiments, and held the launch two weeks when testing showed it wasn’t good enough yet.',
+        'Personalised recommendations for OSN’s TV and companion app. I led it from use case to relevance criteria, executed 23 experiments, and held the launch two weeks when testing showed it wasn’t good enough yet.',
       lede:
-        'OSN wanted personalised recommendations across its set-top box and companion app. I owned the product from the use case and data inputs to the relevance criteria, the personalised rail specification, ranking signals and the A/B framework.',
+        'OSN wanted personalised recommendations across its set-top box and companion app. I led the product from the use case and data inputs to the relevance criteria, the personalised rail specification, ranking signals and the A/B framework.',
       short: {
         before: 'Every subscriber saw the same rails, so finding something to watch took effort, and people drifted away.',
         did: 'Defined what “relevant” meant, tested 23 versions, held the release when scale testing showed a flaw, and launched on Google Vertex AI.',
@@ -313,7 +313,7 @@ export default {
       pull: 'Shipping two weeks late was cheaper than shipping something users would learn to ignore.',
       approach: [
         { title: 'Defined relevance first', body: 'Wrote the use case, data inputs, relevance criteria and success metrics before any model work, so “good” was agreed in advance.' },
-        { title: 'Experimented deliberately', body: 'Ran 23 experiments on ranking signals and personalised rails, with an A/B framework to compare them on real behaviour.' },
+        { title: 'Experimented deliberately', body: 'Executed 23 experiments on ranking signals and personalised rails, with an A/B framework to compare them on real behaviour.' },
         { title: 'Tested at real scale', body: 'Scale testing showed the engine was filtering by age rating only. I held the release two weeks and re-tested until about 9 in 10 recommendations were relevant.' },
         { title: 'Shipped on Vertex AI', body: 'Production on Google Vertex AI with real-time inference, integrated into the set-top box and companion app.' },
         { title: 'Built on a proven pattern', body: 'At Etisalat I had integrated the Think Analytics engine for Switch TV, A/B tested across 120K users for 19% more watch time and $1.6M incremental revenue.' },
@@ -348,7 +348,7 @@ export default {
       card:
         'An AI-powered CMS sold to telco customers as B2B SaaS, with agentic recommendations and an English and Arabic subtitle pipeline. It replaced a manual content process and saves 2,280 hours a month.',
       lede:
-        'Curating a streaming catalogue was manual: editors placed titles, wrote metadata and prepared subtitles by hand. I owned the AI-powered CMS that replaced that process, first for OSN and then as a B2B SaaS product for telco customers.',
+        'Curating a streaming catalogue was manual: editors placed titles, wrote metadata and prepared subtitles by hand. I led the AI-powered CMS that replaced that process, first for OSN and then as a B2B SaaS product for telco customers.',
       short: {
         before: 'Content teams curated, tagged and published titles by hand. Each publishing cycle took about two days.',
         did: 'An AI CMS with agentic recommendations based on viewing behaviour, plus an AI pipeline that writes English and Arabic subtitles and marks ad breaks.',
@@ -357,7 +357,7 @@ export default {
       kpis: [
         { v: '2,280', l: 'hours saved a month' },
         { v: '48h → 18m', l: 'publishing time' },
-        { v: '25,000+', l: 'titles managed by 12 curators' },
+        { v: '25,000+', l: 'titles curated by 12 curators' },
         { v: '3', l: 'telco customers on the B2B SaaS' },
       ],
       flow: [
@@ -402,7 +402,7 @@ export default {
       ],
       pull: 'Automate the repetitive work, keep a human on the decisions.',
       approach: [
-        { title: 'Mapped the end-to-end process', body: 'Followed a title from ingestion to publication to find where the hours went.' },
+        { title: 'Mapped the end-to-end process', body: 'Traced a title from ingestion to publication to locate where the hours went.' },
         { title: 'Agentic curation', body: 'Recommendations based on user behaviour suggest placement. Curators approve rather than build each rail from scratch. Approved titles go into a publishing workflow and scheduler, so content goes live across apps, set-top boxes and web on a plan, not by hand.' },
         { title: 'Multi-language AI pipeline', body: 'OpenAI Whisper and Python generate English and Arabic subtitles, transcripts and metadata, detect ad breaks and prepare ad markers for server-side ad insertion.' },
         { title: 'Productised it', body: 'Packaged the CMS as B2B SaaS for 3 telco customers, used by 12 content curators to manage 25,000+ titles.' },
@@ -416,7 +416,7 @@ export default {
           { t: 'Agentic curation, where curators approve instead of building each rail', why: 'Publishing fell to 18 minutes and 2,280 hours a month were saved.', chosen: true },
         ],
         call: 'I treated it as a product, not only an internal tool, because telco partners had the same problem. I packaged the CMS as B2B SaaS for 3 telco customers.',
-        scope: 'Followed one title from ingestion to publication to find where the hours went. Then curation, the subtitle and ad-marker pipeline, then the move from a vendor platform to an in-house CMS.',
+        scope: 'Traced one title from ingestion to publication to locate where the hours went. Then curation, the subtitle and ad-marker pipeline, then the move from a vendor platform to an in-house CMS.',
         brought: '12 content curators, who approve rather than build each rail. 3 telco customers on the B2B SaaS version.',
       },
       results: [
@@ -439,7 +439,7 @@ export default {
         'I was the end-to-end product owner of OSN TV on Android set-top boxes and the companion app, from product vision and roadmap down to the launcher, video player, content discovery and monetisation.',
       short: {
         before: 'A TV platform with one way to make money (subscriptions) and a home screen that had to meet Google’s strict Operator Tier rules.',
-        did: 'Wrote the PRDs for 7 platform versions, owned the launcher and player specs, and added rentals and targeted ads as new revenue streams.',
+        did: 'Wrote the PRDs for 7 platform versions, specified the launcher and player, and added rentals and targeted ads as new revenue streams.',
         why: '90+ features with zero critical regressions, zero UX flags in Google certification, and two new revenue streams.',
       },
       kpis: [
@@ -481,7 +481,7 @@ export default {
       ],
       pull: 'Check the design against the rules before engineering starts, not after certification fails.',
       approach: [
-        { title: 'Owned the launcher end to end', body: 'Launcher strategy, tray architecture, home-screen UX, deep-link routing, partner app placement and the OTA update lifecycle.' },
+        { title: 'Led the launcher end to end', body: 'Launcher strategy, tray architecture, home-screen UX, deep-link routing, partner app placement and the OTA update lifecycle.' },
         { title: 'Validated designs early', body: 'Reviewed UI proposals against Google’s Operator Tier guidelines (hero schema, tray hierarchy, EPG layout, trickplay) before development. Zero UX flags in certification.' },
         { title: 'Specified the player', body: 'ABR streaming, the video ladder, Widevine DRM, trickplay with seek accuracy under 200 ms, 7-day catch-up and start-over TV.' },
         { title: 'Added new revenue', body: 'Launched the TVOD purchase and rental flow from zero in V4, and introduced addressable on-demand pre-roll, a first for OSN set-top boxes, with Conviva ad analytics.' },
@@ -513,9 +513,9 @@ export default {
       tags: ['Etisalat (e&)', '0 to 1', 'OTT'],
       title: 'Switch TV: zero to 680K monthly users in 8 months.',
       card:
-        'Etisalat’s streaming product, from launch to market. I owned the 3-year roadmap, approved the architecture and took personalisation from pilot to production, reaching $38M in year-one revenue.',
+        'Etisalat’s streaming product, from launch to market. I set the 3-year roadmap, approved the architecture and drove personalisation from pilot to production, reaching $38M in year-one revenue.',
       lede:
-        'Switch TV was Etisalat’s new streaming service. I owned the three-year product roadmap, approved the microservices architecture on AWS and Kubernetes, and governed a three-phase rollout.',
+        'Switch TV was Etisalat’s new streaming service. I set the three-year product roadmap, approved the microservices architecture on AWS and Kubernetes, and governed a three-phase rollout.',
       short: {
         before: 'A new streaming product with no users, competing in a market with established players.',
         did: 'A 3-year roadmap, a phased rollout, a build-versus-buy decision on personalisation, and recommendations tested on 120K users.',
@@ -568,22 +568,22 @@ export default {
       ],
       pull: 'The right build-versus-buy call is a product decision, not a procurement one.',
       approach: [
-        { title: 'Owned the roadmap', body: 'A 3-year product roadmap delivered in three phases, each one adding users and revenue.' },
+        { title: 'Set the roadmap', body: 'A 3-year product roadmap delivered in three phases, each one adding users and revenue.' },
         { title: 'Approved the architecture', body: 'A microservices platform on AWS and Kubernetes processing 20K transactions an hour.' },
         { title: 'Made the build-versus-buy call', body: 'Took an ML personalisation platform from pilot to production in 8 months across 3 vendor teams, lifting engagement 35% and saving $2.4M.' },
         { title: 'Tested before scaling', body: 'Integrated the Think Analytics recommendation engine and A/B tested it across 120K users: 19% more watch time and $1.6M incremental revenue.' },
-        { title: 'Owned consent and engagement', body: 'Consent and preference management, a communication calendar and rules engines, built with Marketing, Growth and Compliance.' },
+        { title: 'Built consent and engagement', body: 'Consent and preference management, a communication calendar and rules engines, built with Marketing, Growth and Compliance.' },
       ],
       methods: ['Product roadmap', 'Phased rollout', 'Build versus buy', 'A/B testing', 'ML personalisation', 'AWS', 'Kubernetes', 'SAFe PI planning'],
       decision:
-        'For personalisation, I ran a build-versus-buy analysis instead of defaulting to a vendor. The result saved $2.4M and still reached production in 8 months.',
+        'For personalisation, I led a build-versus-buy analysis instead of defaulting to a vendor. The result saved $2.4M and still reached production in 8 months.',
       decisionTable: {
         stake: 'Launching a streaming service means competing for attention from day one. Personalisation was essential, but building it in-house and buying it carried very different costs and timelines.',
         options: [
           { t: 'Default to a vendor personalisation product', why: 'Quickest to start.' },
           { t: 'Run a build-versus-buy analysis first', why: 'Saved $2.4M and still reached production in 8 months.', chosen: true },
         ],
-        call: 'For personalisation, I ran a build-versus-buy analysis instead of defaulting to a vendor. The result saved $2.4M and still reached production in 8 months.',
+        call: 'For personalisation, I led a build-versus-buy analysis instead of defaulting to a vendor. The result saved $2.4M and still reached production in 8 months.',
         scope: 'A 3-year roadmap in three phases, each adding users and revenue. Recommendations A/B tested across 120K users before scaling.',
         brought: 'The CFO, on the business case ($4.2M approved). 3 vendor teams. Marketing, Growth and Compliance on consent and engagement.',
       },
@@ -606,7 +606,7 @@ export default {
       ],
       "title": "MyOSN and the OSN apps: one product, three channels.",
       "card": "I set the product direction across the OSN apps, OSN.com and MyOSN retail, then measured what customers actually used. Feature adoption rose from 40% to 75% and 30+ pricing experiments lifted conversion 22%.",
-      "lede": "OSN’s consumers meet the product in its apps, on OSN.com and through MyOSN retail. As the technical product manager I owned the roadmap across all three, the specifications behind each release and the measures that showed whether it worked.",
+      "lede": "OSN’s consumers meet the product in its apps, on OSN.com and through MyOSN retail. As the technical product manager I set the roadmap across all three, the specifications behind each release and the measures that showed whether it worked.",
       "short": {
         "before": "Three customer channels, each with its own priorities and no shared way to tell which features customers used.",
         "did": "One roadmap across the channels, PRDs and acceptance criteria for 40+ features a year, and funnels in CleverTap, Firebase and Google Analytics.",
@@ -819,11 +819,11 @@ export default {
         "Pricing · Billing · Consent"
       ],
       "title": "Subscription lifecycle as a product: sign-up, billing, renewal.",
-      "card": "I owned the subscriber journey as a product: plans and pricing, carrier billing, consent and preferences, and the communication rules around renewal. 650K paid subscribers at 21% conversion.",
+      "card": "I shaped the subscriber journey as a product: plans and pricing, carrier billing, consent and preferences, and the communication rules around renewal. 650K paid subscribers at 21% conversion.",
       "lede": "A subscription is a product with a lifecycle: choose a plan, pay, get access, be reminded, renew or leave. Every step has a measure. I specified each one and the BSS and OSS integrations behind it.",
       "short": {
         "before": "Sign-up, billing and renewal were separate systems with separate owners, so no one owned the subscriber’s whole journey.",
-        "did": "Specified the lifecycle end to end, ran 30+ pricing experiments, delivered carrier billing in 4 markets, and built consent, preferences and a communication calendar with rules engines.",
+        "did": "Specified the lifecycle end to end, executed 30+ pricing experiments, delivered carrier billing in 4 markets, and built consent, preferences and a communication calendar with rules engines.",
         "why": "650K paid subscribers at 21% conversion, order processing down 60%, and 99.8% carrier billing payment success."
       },
       "kpis": [
@@ -891,12 +891,12 @@ export default {
       "pull": "The subscriber doesn’t care which system failed. They only see that it did.",
       "approach": [
         {
-          "title": "Owned the whole journey",
+          "title": "Led the whole journey",
           "body": "Specified the lifecycle from sign-up to renewal and cancellation, with a measure at each step."
         },
         {
           "title": "Tested pricing",
-          "body": "Ran 30+ pricing experiments that lifted conversion 22%."
+          "body": "Executed 30+ pricing experiments that lifted conversion 22%."
         },
         {
           "title": "Specified the integrations",
@@ -1262,6 +1262,43 @@ export default {
     ],
   },
 
+  recruiter: {
+    id: 'recruiter',
+    title: 'Skim in 30 seconds.',
+    kicker: 'For recruiters and hiring managers',
+    bullets: [
+      'Built a multi-tenant white-label SaaS platform to $12M+ ARR',
+      'Launched a Vertex AI recommendation engine: 32% retention uplift across 380K monthly users',
+      'Automated content curation with AI: 2,280 hours saved a month',
+      'Cut partner onboarding from 6 months to 3 weeks',
+      'Lifted feature adoption from 40% to 75% and conversion 22% through 30+ pricing experiments',
+      'Scaled Switch TV to 680K monthly users and $38M year-one revenue',
+    ],
+    facts: [
+      { k: 'Target roles', v: 'Forward Deployed AI Product Manager · AI Delivery Manager · Technical Product Manager' },
+      { k: 'Based in', v: 'Dubai, UAE. Open to roles in the UAE and beyond' },
+      { k: 'Experience', v: '13+ years' },
+      { k: 'Certifications', v: 'PMP · SAFe 6 POPM · IBM AI Product Manager · AWS AI Bedrock' },
+      { k: 'Education', v: 'MCA and BCA, GGSIP University' },
+      { k: 'Contact', v: 'mohitt1989@gmail.com · +971 50 786 7825' },
+    ],
+  },
+
+  atsSkills: {
+    id: 'skills-glance',
+    title: 'Skills at a glance.',
+    kicker: 'The terms employers search for',
+    intro: 'Each skill below is backed by a project on this site. Open the Skills page for ratings and evidence.',
+    groups: [
+      { name: 'Product', items: ['Product strategy', 'Product roadmap', 'Product discovery', 'Customer discovery', 'PRDs', 'User stories', 'Acceptance criteria', 'Backlog prioritisation', 'Go-to-market', 'Pricing experiments', 'A/B testing', 'Product analytics', 'KPIs and OKRs', 'Stakeholder management', 'Business cases'] },
+      { name: 'Methods', items: ['Agile', 'Scrum', 'SAFe POPM', 'WSJF', 'RICE', 'ICE', 'MoSCoW', 'Lean'] },
+      { name: 'Tools', items: ['Jira', 'Aha!', 'Confluence', 'Figma', 'Miro', 'Postman', 'Power BI', 'Mixpanel', 'Google Analytics', 'CleverTap', 'Firebase', 'SQL', 'Python'] },
+      { name: 'Platforms', items: ['B2B SaaS', 'B2B2C', 'Multi-tenant SaaS', 'REST APIs', 'SOAP', 'GraphQL', 'OAuth 2.0', 'JWT', 'Microservices', 'AWS', 'Azure', 'Kubernetes'] },
+      { name: 'AI', items: ['AI product management', 'LLMs', 'RAG', 'Agentic AI', 'Recommendation systems', 'Google Vertex AI', 'OpenAI Whisper', 'AI evaluation', 'Claude Code'] },
+      { name: 'Compliance', items: ['GDPR', 'UAE PDPL', 'PCI-DSS', 'HIPAA', 'AML and KYC', 'SOC 2 readiness'] },
+    ],
+  },
+
   titlesProof: {
     id: 'titles',
     title: 'What the titles mean.',
@@ -1291,7 +1328,7 @@ export default {
     kicker: 'From discovery to operations',
     intro: 'I use AI at every phase of a product, and I ship AI as a product. Here is where it sits in the loop, and what I measured.',
     phases: [
-      { n: '01', phase: 'Discover', title: 'Synthesise, then go and talk to people', body: 'Claude Code helps turn interviews, tickets and funnels into PRDs, user stories and acceptance criteria. I still run the customer conversations.', tools: ['Claude Code', 'AI-assisted documentation'] },
+      { n: '01', phase: 'Discover', title: 'Synthesise, then go and talk to people', body: 'Claude Code converts interviews, tickets and funnels into PRDs, user stories and acceptance criteria. I still run the customer conversations.', tools: ['Claude Code', 'AI-assisted documentation'] },
       { n: '02', phase: 'Define', title: 'Agree what good means first', body: 'For AI features I write the relevance criteria, data inputs and success metrics before any model work, so a launch decision has a number behind it.', tools: ['AI evaluation', 'Relevance criteria', 'Success metrics'] },
       { n: '03', phase: 'Build', title: 'Prototype in days, ship in weeks', body: 'KB Studio (agentic RAG on Supabase and pgvector), Bookaroundyou.com and AI Pulse were built with Claude Code. LLM pipelines run on GPT-4o-mini and Gemini.', tools: ['Claude Code', 'GPT-4o-mini', 'Gemini', 'pgvector'] },
       { n: '04', phase: 'Test', title: 'Relevance gate before release', body: '23 experiments on the recommendation engine. A scale test found an age-rating-only filter, and I held the release two weeks.', tools: ['A/B testing', 'AI evaluation', 'Relevance gate'] },
@@ -1313,7 +1350,7 @@ export default {
         "tag": "Agentic delivery",
         "status": "Working platform, v1.0.52",
         "headline": "An AI engineering team that delivers features from requirement to production.",
-        "problem": "Software delivery loses time between roles: requirements are vague, specs drift from code, QA and documentation trail behind, and nobody sees the whole pipeline. AI coding tools help one person write code but do not run delivery.",
+        "problem": "Software delivery loses time between roles: requirements are vague, specs drift from code, QA and documentation trail behind, and nobody sees the whole pipeline. AI coding tools accelerate one person’s coding but do not run delivery.",
         "resolution": "Devta orchestrates a team of six AI roles (TPM, enterprise architect, solution architect, lead QA, documentation, toolsmith) through a 9-phase pipeline: intake, clarify, spec, design, spec approval, implement, validate, document, release approval, deploy, close. Humans approve two gates with full context. Progress streams live, and only the TPM role talks to the user.",
         "tech": [
           "Claude API (Sonnet for spec, design, implement and validate; Haiku for docs and team sizing)",
@@ -1719,7 +1756,7 @@ export default {
             ]
           }
         ],
-        "story": "My own user research: me, every Monday. Meeting minutes, weekly decks and dependency tracking were the jobs to be done, so those got AI first and the roadmap followed what I actually used.",
+        "story": "My own user research: me, every Monday. Meeting minutes, weekly decks and dependency tracking were the jobs to be done, so those received AI first and the roadmap followed what I actually used.",
         "sequence": seq(
           [
             {
@@ -1955,7 +1992,7 @@ export default {
         "status": "Live",
         "headline": "A venue booking marketplace with AI assistants for customers and operators.",
         "problem": "Finding and booking venues is slow for customers, and onboarding venue operators means checking claims and writing listings by hand.",
-        "resolution": "Bookaroundyou is a venue booking platform on web, Android and iOS. A role-aware assistant helps customers and operators in their own context, and an onboarding agent verifies a venue against grounded sources and prepares the listing, with a human approving before anything is published.",
+        "resolution": "Bookaroundyou is a venue booking platform on web, Android and iOS. A role-aware assistant guides customers and operators in their own context, and an onboarding agent verifies a venue against grounded sources and prepares the listing, with a human approving before anything is published.",
         "tech": [
           "Role-aware AI assistant (customer and operator)",
           "Onboarding agent with grounded verification",
@@ -2736,7 +2773,7 @@ export default {
         highlight: 'AI experience',
         summary: 'AI products taken from use case to production, and AI tools I build myself.',
         items: [
-          { name: 'AI product management', level: 5, years: '4+ yrs', evidence: 'Owned the recommendation engine, AI CMS and AI subtitle pipeline at OSN from use case to production.', link: 'ai-recommendations' },
+          { name: 'AI product management', level: 5, years: '4+ yrs', evidence: 'Led the recommendation engine, AI CMS and AI subtitle pipeline at OSN from use case to production.', link: 'ai-recommendations' },
           { name: 'Recommendation systems', level: 5, years: '6+ yrs', evidence: 'Google Vertex AI engine (32% retention uplift, 23 experiments) at OSN. Think Analytics at Etisalat (19% watch-time uplift).', link: 'ai-recommendations' },
           { name: 'Agentic AI workflows', level: 4, years: '2+ yrs', evidence: 'Agentic content curation cut publishing from 48 hours to 18 minutes, saving 2,280 hours a month.', link: 'ai-content-workflow' },
           { name: 'LLMs and RAG', level: 4, years: '2+ yrs', evidence: 'KB Studio, an agentic RAG assistant on Supabase and pgvector. LLM products on GPT-4o-mini and Gemini.' },
@@ -2747,7 +2784,7 @@ export default {
           { name: 'AI in discovery and documentation', level: 5, years: '2+ yrs', evidence: 'Claude Code turns interviews, tickets and funnels into PRDs, user stories, acceptance criteria and test cases. I still run the customer conversations.', link: 'myosn-app' },
           { name: 'AI-assisted testing and QA agents', level: 4, years: '2+ yrs', evidence: 'An ADB-based set-top box automation tool whose agents check subtitle and audio tracks, and relevance testing for recommendations.', link: 'ai-recommendations' },
           { name: 'AI in release and operations', level: 4, years: '2+ yrs', evidence: 'Claude Code reads logs and queries data to find the cause of a problem, next to Conviva, CleverTap and Firebase analytics.', link: 'myosn-app' },
-          { name: 'MLOps', level: 2, years: '2+ yrs', evidence: 'Worked with real-time inference on Vertex AI and model monitoring as a product owner, not as an ML engineer.' },
+          { name: 'MLOps', level: 2, years: '2+ yrs', evidence: 'Applied real-time inference on Vertex AI and model monitoring as a product owner, not as an ML engineer.' },
         ],
       },
       {
@@ -2768,7 +2805,7 @@ export default {
           { name: 'Partner and vendor management across countries', level: 4, years: '6+ yrs', evidence: 'Three telco partners in different markets, seven vendors on the device platform, and onboarding cut from 6 months to 3 weeks.', link: 'telco-stb-b2b2c-b2c' },
           { name: 'Subscription lifecycle management', level: 5, years: '6+ yrs', evidence: 'Plans, pricing, carrier billing, consent and communications as one journey. 650K paid subscribers at 21% conversion.', link: 'subscription-lifecycle' },
           { name: 'Android STB product for B2B2C and B2C', level: 5, years: '4+ yrs', evidence: 'One Android TV product for OSN’s own customers and three telcos’ subscribers, with partner differences as configuration.', link: 'telco-stb-b2b2c-b2c' },
-          { name: 'SOW management', level: 5, years: '8+ yrs', evidence: 'Ran SOWs, POs, invoices and SLAs across 7 vendor workstreams, enforced vendor credits and held a $6M budget with zero overrun.', link: 'white-label-saas' },
+          { name: 'SOW management', level: 5, years: '8+ yrs', evidence: 'Enforced SOWs, POs, invoices and SLAs across 7 vendor workstreams, secured vendor credits and held a $6M budget with zero overrun.', link: 'white-label-saas' },
         ],
       },
       {
@@ -2779,7 +2816,7 @@ export default {
           { name: 'GDPR and UAE PDPL', level: 4, years: '6+ yrs', evidence: 'Products compliant across 6M+ users with zero security incidents. 6 regulatory approvals 3 weeks early.' },
           { name: 'Payments and banking (PCI-DSS, FINRA, AML/KYC)', level: 4, years: '5+ yrs', evidence: 'PCI-DSS payment gateway cut fraud losses 67%. AML and KYC automation cut manual effort 46%.' },
           { name: 'Healthcare (HIPAA)', level: 3, years: '3+ yrs', evidence: 'Healthcare claims automation at Sun Life cut processing time 78%.' },
-          { name: 'SOC 2 readiness and VAPT', level: 3, years: '4+ yrs', evidence: 'Supported SOC 2 readiness through annual penetration testing and security audits.' },
+          { name: 'SOC 2 readiness and VAPT', level: 3, years: '4+ yrs', evidence: 'Drove SOC 2 readiness through annual penetration testing and security audits.' },
         ],
       },
     ],
@@ -2830,6 +2867,8 @@ export default {
     },
   ],
   certs: ['SAFe 6 POPM (AI-Empowered)', 'IBM AI Product Manager', 'Gen AI for Product Management', 'AWS AI Bedrock Specialization', 'PMP', 'MCA, GGSIP University'],
+
+  education: ['Master of Computer Applications (MCA), GGSIP University', 'Bachelor of Computer Applications (BCA), GGSIP University'],
 
   cta: {
     title: 'Building a platform or an AI product?',

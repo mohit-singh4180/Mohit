@@ -24,7 +24,7 @@ export default {
       { q: "Is Mohit Singh open to new roles?", a: "Yes. He is open to senior technical program manager roles in the UAE and beyond, and is willing to relocate." },
       { q: 'What programmes has Mohit Singh run for telcos?', a: 'A B2B2C programme joining Vodafone Qatar, Omantel and du with one plan and one API standard, and Android STB delivery for those telcos and OSN’s own customers across 7 GCC markets.' },
       { q: 'Does Mohit Singh have subscription lifecycle programme experience?', a: 'Yes. He delivered BSS, OSS, billing, CRM and partner systems as one chain, cutting order processing time 60%, with carrier billing across 4 markets at 99.8% payment success.' },
-      { q: 'How does Mohit Singh manage vendors across countries?', a: 'He ran seven vendor workstreams and three telco partners in different countries under one programme, with weekly steering, shared standards and enforced SLAs.' },
+      { q: 'How does Mohit Singh manage vendors across countries?', a: 'He directed seven vendor workstreams and three telco partners in different countries under one programme, with weekly steering, shared standards and enforced SLAs.' },
       { q: 'How does Mohit Singh use AI as a programme manager?', a: 'He built an AI Program Manager tool with Claude Code that tracks 5 to 7 parallel projects, and delivered the in-house AI CMS and a Vertex AI recommendation engine.' },
     ],
   },
@@ -47,7 +47,7 @@ export default {
   hero: {
     headline: 'AI-run programmes <em>where the dependencies are the hard part.</em>',
     sub:
-      'AI Delivery Manager and Forward Deployed AI Product Manager with 13+ years running technology programmes across teams, vendors, countries and companies. I embed with partners, join engineering, product, operations, legal, finance and telcos into one plan, and run it with AI: a tracker I built with Claude Code, an in-house AI CMS and a Vertex AI recommendation engine delivered to production.',
+      'AI Delivery Manager and Forward Deployed AI Product Manager who runs technology programmes. I join engineering, product, operations, legal, finance and telcos into one plan, surface cross-team risks weeks early, and drive the portfolio from an AI tool I built. 13+ years across teams, vendors and countries.',
     stats: [
       { value: '5–7', label: 'parallel projects tracked on an AI Program Manager tool I built with Claude Code', link: 'portfolio-pmo' },
       { value: '$12M+', label: 'ARR from one B2B2C programme joining Vodafone Qatar, Omantel and du, Project of the Year 2025', link: 'b2b2c-programme' },
@@ -64,9 +64,9 @@ export default {
 
   roadmap: {
     title: 'How I run programmes.',
-    kicker: 'From strategy to coordinated execution',
+    kicker: 'From strategy to funded delivery',
     intro:
-      'A project manager makes one team succeed. A programme manager makes many teams succeed together. These are the five things I put in place on every programme.',
+      'A project manager makes one team succeed. A programme manager makes many teams succeed together. These are the five things I install on every programme.',
     items: [
       {
         title: 'One programme, not many projects',
@@ -114,12 +114,12 @@ export default {
         link: 'safe-at-scale',
       },
       {
-        title: 'Portfolio governance that helps',
+        title: 'Portfolio governance that earns its keep',
         gap: 'Governance felt like paperwork, so teams worked around it.',
         why: 'Governance that people work around is worse than none. It has to save them time, or it won’t survive.',
         did: [
           'PMO set-up: stage gates, RACI, charters and templates for 5 to 7 parallel projects',
-          'Built an AI Program Manager tool with Claude Code and ran the OSN portfolio on it',
+          'Built an AI Program Manager tool with Claude Code and drove the OSN portfolio from it',
           'Mentored 3 associate PMs and onboarded vendor teams to the framework',
         ],
         metrics: [
@@ -134,7 +134,7 @@ export default {
         why: 'A budget without a business case can’t be defended when scope changes. Linking spend to outcomes keeps funding stable.',
         did: [
           'Business cases and technology strategy presented to the C-suite',
-          'Budget managed through vendor SOWs, POs and invoices',
+          'Budget controlled through vendor SOWs, POs and invoices',
           'Platform roadmaps aligned with business objectives in weekly SteerCo',
         ],
         metrics: [
@@ -149,7 +149,7 @@ export default {
   workTitle: 'The programmes.',
   workKicker: 'Cross-team, cross-company, measured',
   workIntro:
-    'Eight programmes where the hard part was getting many teams, vendors and organisations to move as one. For each: what was connected, how I ran it, and what it delivered.',
+    'Eight programmes where the hard part was getting many teams, vendors and organisations to move as one. For each: what was connected, how I led it, and what it delivered.',
 
   work: [
     {
@@ -217,9 +217,9 @@ export default {
       approach: [
         { title: 'Connected the projects', body: 'Linked the three integrations into one B2B2C programme with a single plan, shared milestones and one governance model.' },
         { title: 'Standardised the interface', body: 'A reusable REST API framework, so each partner integrated the same way instead of negotiating a custom approach.' },
-        { title: 'Owned the partner relationships', body: 'Single point of contact for client meetings, requirements, launches and production issues, including partner user roles and access.' },
+        { title: 'Led the partner relationships', body: 'Single point of contact for client meetings, requirements, launches and production issues, including partner user roles and access.' },
         { title: 'Turned lessons into a playbook', body: 'Blameless post-mortems after each launch fed a reusable integration playbook, so the next partner started from solved problems.' },
-        { title: 'Ran the migrations', body: 'Owned pre-requirements, API integration, deployment and release cadence for moving each partner’s set-top box base to OSN.' },
+        { title: 'Led the migrations', body: 'Drove pre-requirements, API integration, deployment and release cadence for moving each partner’s set-top box base to OSN.' },
       ],
       methods: ['Programme planning', 'Shared governance', 'Partner management', 'Reusable API framework', 'Blameless post-mortems', 'Integration playbook', 'SLA governance'],
       decision:
@@ -248,7 +248,7 @@ export default {
       tags: ['OSN', 'Portfolio', 'PMO'],
       title: 'A 7-product portfolio, run on a tool I built.',
       card:
-        'Seven products and 5 to 7 projects in parallel, sharing people, vendors and a $6M budget. I set up the PMO, built an AI Program Manager tool with Claude Code, and freed $4.2M for reinvestment.',
+        'Seven products and 5 to 7 projects in parallel, sharing people, vendors and a $6M budget. I established the PMO, built an AI Program Manager tool with Claude Code, and freed $4.2M for reinvestment.',
       lede:
         'At OSN I was accountable for a portfolio of seven major products and programmes, with five to seven projects running at the same time and competing for the same engineers, vendors and budget.',
       short: {
@@ -314,9 +314,9 @@ export default {
       approach: [
         { title: 'Funded it properly', body: 'Presented business cases and technology strategy to the C-suite and secured a $6M annual budget.' },
         { title: 'Set up a light PMO', body: 'Stage gates, RACI, charters, WBS and templates applied the same way across 5 to 7 parallel projects.' },
-        { title: 'Built the tool I needed', body: 'Built an AI Program Manager tool with Claude Code to automate project tracking, and ran the whole OSN portfolio on it.' },
+        { title: 'Built the tool I needed', body: 'Built an AI Program Manager tool with Claude Code to automate project tracking, and drove the whole OSN portfolio from it.' },
         { title: 'Automated release governance', body: 'CI/CD gates and dashboards replaced manual release coordination, cutting it 24%.' },
-        { title: 'Controlled cost', body: 'Managed the budget through vendor SOWs, POs and invoices, cutting run costs 18% and freeing $4.2M.' },
+        { title: 'Controlled cost', body: 'Controlled the budget through vendor SOWs, POs and invoices, cutting run costs 18% and freeing $4.2M.' },
         { title: 'Grew the next PMs', body: 'Mentored 3 associate PMs and onboarded vendor teams to the framework.' },
       ],
       methods: ['Portfolio management', 'PMO set-up', 'Stage gates', 'RACI', 'Business cases', 'Budget control', 'Vendor SOWs', 'Claude Code', 'Power BI', 'Smartsheet'],
@@ -326,7 +326,7 @@ export default {
           { t: 'Governance that adds paperwork', why: 'Gets ignored when it adds paperwork without adding visibility.' },
           { t: 'A light PMO, plus a tracking tool I built', why: 'Stage gates, RACI and templates applied the same way across 5 to 7 projects, tracked on one tool.', chosen: true },
         ],
-        call: 'I built my own AI Program Manager tool with Claude Code instead of adding reporting work for the teams, and ran the whole OSN portfolio on it.',
+        call: 'I built my own AI Program Manager tool with Claude Code instead of adding reporting work for the teams, and drove the whole OSN portfolio from it.',
         scope: 'Funding first: business cases to the C-suite for a $6M annual budget. Then a light PMO, then automated release governance and cost control.',
         brought: 'The C-suite, for funding. 3 associate PMs, mentored. Vendor teams, onboarded to the framework.',
       },
@@ -348,7 +348,7 @@ export default {
       card:
         'Twice, five engineering teams needed to plan and ship together. With SAFe PI planning I cut cycle time 82% at Etisalat, and at OSN raised velocity 50% with 88% sprint predictability.',
       lede:
-        'At Etisalat and again at OSN, I ran delivery across five engineering teams that depended on each other. Both times the fix was the same: plan together, prioritise together, and make dependencies visible.',
+        'At Etisalat and again at OSN, I led delivery across five engineering teams that depended on each other. Both times the fix was the same: plan together, prioritise together, and make dependencies visible.',
       short: {
         before: 'Five teams planning separately, waiting on each other, and work taking six weeks to move from start to done.',
         did: 'Joint PI planning, Scrum of Scrums, WSJF prioritisation, and coaching for Scrum Masters on predictability.',
@@ -411,10 +411,10 @@ export default {
       pull: 'Most of the delay wasn’t in the work. It was in the waiting between teams.',
       approach: [
         { title: 'Planned together', body: 'SAFe PI planning brought all five teams into one room (or call) to plan the increment and expose dependencies up front.' },
-        { title: 'Prioritised once', body: 'WSJF across 200+ user stories a quarter, so all five teams worked from the same order of priorities.' },
-        { title: 'Coordinated daily', body: 'Scrum of Scrums kept cross-team blockers moving between planning cycles.' },
+        { title: 'Prioritised once', body: 'WSJF across 200+ user stories a quarter, so all five teams executed from the same order of priorities.' },
+        { title: 'Unblocked daily', body: 'Scrum of Scrums cleared cross-team blockers between planning cycles.' },
         { title: 'Coached for predictability', body: 'Coached 3 Scrum Masters, raising velocity from 42 to 63 points per sprint and sprint predictability to 88%.' },
-        { title: 'Shipped safely', body: 'CI/CD gates and CAB governance supported 40+ releases a year with zero failed deployments and 99.9% uptime.' },
+        { title: 'Shipped safely', body: 'CI/CD gates and CAB governance secured 40+ releases a year with zero failed deployments and 99.9% uptime.' },
       ],
       methods: ['SAFe 6', 'PI planning', 'Scrum of Scrums', 'WSJF', 'Velocity tracking', 'Predictability', 'Retrospectives', 'Jira', 'Azure DevOps'],
       decisionTable: {
@@ -423,7 +423,7 @@ export default {
           { t: 'Let five teams plan and prioritise separately', why: 'Each team looks fine while the waiting between teams grows.' },
           { t: 'SAFe PI planning with one WSJF order', why: 'Cycle time cut 82%, from 6 weeks to 11 days.', chosen: true },
         ],
-        call: 'I prioritised once, across all five teams, with WSJF over 200+ user stories a quarter, so every team worked from the same order.',
+        call: 'I prioritised once, across all five teams, with WSJF over 200+ user stories a quarter, so every team executed from the same order.',
         scope: 'Joint planning first, then one priority order, daily Scrum of Scrums, coaching for predictability, and safe release gates.',
         brought: 'Five engineering teams and 3 Scrum Masters, coached from 42 to 63 points of velocity per sprint and 88% sprint predictability.',
       },
@@ -443,7 +443,7 @@ export default {
       card:
         'A 120-page statement of work, 21 people in 3 countries, and eight functions to coordinate. I caught a cross-organisation risk 6 weeks early, recovered a 4-week slip, and delivered ahead of schedule.',
       lede:
-        'A $25M government contract had to be delivered by a team across three countries and coordinated with product, engineering, QA, operations, security, legal, finance and vendors, with six regulatory approvals along the way.',
+        'A $25M government contract had to be delivered by a team across three countries and aligned with product, engineering, QA, operations, security, legal, finance and vendors, with six regulatory approvals along the way.',
       short: {
         before: 'A large contract touching eight internal functions, regulators, and a team in three countries.',
         did: 'One plan across every function, early escalation of cross-organisation risks, and a fast re-plan when a lead engineer resigned.',
@@ -500,23 +500,23 @@ export default {
       pull: 'A risk raised six weeks early is a decision. Raised six days early, it’s a delay.',
       approach: [
         { title: 'Planned across functions', body: 'Turned the 120-page SOW into one plan covering product, engineering, QA, operations, security, legal, finance and vendors.' },
-        { title: 'Escalated early, with evidence', body: 'Identified a cross-organisation dependency risk 6 weeks ahead and took it to C-level with an impact analysis. The resources secured avoided a 3-week delay.' },
+        { title: 'Escalated early, with evidence', body: 'Identified a cross-organisation dependency risk 6 weeks ahead and escalated it to C-level with an impact analysis. The resources secured avoided a 3-week delay.' },
         { title: 'Recovered the slip', body: 'After the lead engineer resigned, re-planned milestones, rebalanced capacity and accelerated UAT, and still delivered on time with no partner impact.' },
-        { title: 'Ran the approvals as part of the plan', body: 'Coordinated every function involved to secure 6 regulatory approvals 3 weeks ahead of deadline.' },
-        { title: 'Kept leadership informed', body: 'Weekly COO/VP steering, monthly steering committees and quarterly business reviews with the client.' },
+        { title: 'Drove the approvals inside the plan', body: 'Aligned every function involved to secure 6 regulatory approvals 3 weeks ahead of deadline.' },
+        { title: 'Briefed leadership', body: 'Weekly COO/VP steering, monthly steering committees and quarterly business reviews with the client.' },
       ],
       methods: ['Cross-functional planning', 'Dependency mapping', 'Impact analysis', 'Escalation', 'Schedule recovery', 'Regulatory coordination', 'RAID', 'SteerCo'],
       decision:
-        'I took a dependency risk to C-level six weeks before it would hit, with an impact analysis attached. It secured the resources in time and avoided a 3-week launch delay.',
+        'I escalated a dependency risk to C-level six weeks before it would hit, with an impact analysis attached. It secured the resources in time and avoided a 3-week launch delay.',
       decisionTable: {
         stake: 'The work crossed eight functions and three countries. The biggest risks sat between those groups, where no team owned them. Mid-programme, a lead engineer resigned, which alone put four weeks at risk.',
         options: [
           { t: 'Wait and see whether the dependency bites', why: 'A slip would have shown up in a formal client review.' },
           { t: 'Escalate to C-level six weeks early, with an impact analysis', why: 'Resources secured in time. A 3-week launch delay avoided.', chosen: true },
         ],
-        call: 'I took a dependency risk to C-level six weeks before it would hit, with an impact analysis attached. It secured the resources in time and avoided a 3-week launch delay.',
+        call: 'I escalated a dependency risk to C-level six weeks before it would hit, with an impact analysis attached. It secured the resources in time and avoided a 3-week launch delay.',
         scope: 'One plan across product, engineering, QA, operations, security, legal, finance and vendors, with the regulatory approvals planned in, not bolted on.',
-        brought: 'Every function involved in the 6 regulatory approvals, secured 3 weeks early. COO/VP steering weekly, and the client quarterly.',
+        brought: 'Every function across the 6 regulatory approvals, secured 3 weeks early. COO/VP steering weekly, and the client quarterly.',
       },
       results: [
         '$25M contract delivered 3 weeks early, scored 9.6 / 10 across 8 quarterly milestones',
@@ -592,7 +592,7 @@ export default {
       approach: [
         { title: 'Governed the architecture', body: 'Approved and governed AWS and Kubernetes infrastructure for microservices across BSS, OSS and the control plane, at 20K transactions an hour.' },
         { title: 'Phased the rollout', body: 'A 3-phase rollout with 8 quarterly milestones, all on time and 8% under budget.' },
-        { title: 'Coordinated compliance', body: 'Legal, compliance and external audits across 11 markets without missing a committed date. Zero compliance violations for 2.1M users.' },
+        { title: 'Secured compliance', body: 'Legal, compliance and external audits across 11 markets without missing a committed date. Zero compliance violations for 2.1M users.' },
         { title: 'Migrated without downtime', body: 'A zero-downtime blue-green CMS migration for 680K active users.' },
         { title: 'Controlled cloud cost', body: 'Led the Azure hybrid-cloud strategy that cut infrastructure costs 25%.' },
       ],
@@ -603,7 +603,7 @@ export default {
           { t: 'A single big-bang migration', why: 'Architectural change and market deadlines pull against each other.' },
           { t: 'A 3-phase rollout with 8 quarterly milestones', why: 'All on time and 8% under budget.', chosen: true },
         ],
-        call: 'I ran the CMS migration blue-green, so 680K active users saw zero downtime.',
+        call: 'I executed the CMS migration blue-green, so 680K active users saw zero downtime.',
         scope: 'Architecture governance first (AWS and Kubernetes microservices across BSS, OSS and the control plane), then the phased rollout, compliance coordination and cloud cost control.',
         brought: 'Legal, compliance and external auditors across 11 markets, with zero compliance violations for 2.1M users.',
       },
@@ -626,7 +626,7 @@ export default {
       ],
       "title": "MyOSN, OSN.com and the apps: one programme across three channels.",
       "card": "Three customer channels, one payments, billing and CRM stack and a 700K+ device estate. I joined the dependencies between them into one programme and one release plan.",
-      "lede": "OSN’s consumer business runs through its apps, OSN.com and MyOSN retail. Each channel depends on the same backend, the same vendors and the same release train. I ran them as one programme, because the risks sit between the channels.",
+      "lede": "OSN’s consumer business runs through its apps, OSN.com and MyOSN retail. Each channel depends on the same backend, the same vendors and the same release train. I led them as one programme, because the risks sit between the channels.",
       "short": {
         "before": "Three channels planning and releasing separately, with shared dependencies on billing, CRM and vendors that nobody owned.",
         "did": "One roadmap and one integrated release plan across the channels, a change board for every release, and staged rollout with tested rollback.",
@@ -692,7 +692,7 @@ export default {
       ],
       "problem": [
         "Each channel owned its own backlog, but all three leaned on the same billing, CRM and vendor teams. A change in one could break another, and no team had that on its risk list.",
-        "Leadership wanted one view of consumer delivery, and got three separate status reports."
+        "Leadership wanted one view of consumer delivery, and received three separate status reports."
       ],
       "pull": "Each channel can be green while the customer’s journey across them is broken.",
       "approach": [
@@ -741,7 +741,7 @@ export default {
             "chosen": true
           }
         ],
-        "call": "I took ownership of the dependencies between the channels, since no channel team had them on its list.",
+        "call": "I claimed ownership of the dependencies between the channels, since no channel team had them on its list.",
         "scope": "Dependencies first, then the shared plan, then common governance, then rollout and reporting.",
         "brought": "Mobile, web and backend teams, the vendors behind them, the C-suite through weekly steering, and the service desk."
       },
@@ -1042,7 +1042,7 @@ export default {
       ],
       "title": "Android STB for three telcos and OSN’s own customers, run as one programme.",
       "card": "Vodafone Qatar, Omantel and du moved their set-top boxes onto OSN’s platform while OSN’s own customers stayed on it. Seven vendors, seven markets and one dependency map.",
-      "lede": "One Android STB platform serves B2C and B2B2C customers across 7 GCC markets, in hybrid and IP-only versions. Every partner migration and every platform release depends on the same seven vendor workstreams and the same certifiers. I ran it as one programme.",
+      "lede": "One Android STB platform serves B2C and B2B2C customers across 7 GCC markets, in hybrid and IP-only versions. Every partner migration and every platform release depends on the same seven vendor workstreams and the same certifiers. I led it as one programme.",
       "short": {
         "before": "Each telco’s migration was planned as a separate project, so shared vendors and certifiers were over-committed and lessons never travelled.",
         "did": "One plan and dependency map across 7 vendor workstreams and 3 partners, one governance model, and a reusable integration playbook.",
@@ -1125,8 +1125,8 @@ export default {
           "body": "A reusable REST API framework, so every partner integrated the same way."
         },
         {
-          "title": "Ran the migrations",
-          "body": "Owned pre-requirements, API integration, deployment and release cadence for each partner’s set-top box base."
+          "title": "Led the migrations",
+          "body": "Drove pre-requirements, API integration, deployment and release cadence for each partner’s set-top box base."
         },
         {
           "title": "Turned lessons into a playbook",
@@ -1278,6 +1278,43 @@ export default {
     ],
   },
 
+  recruiter: {
+    id: 'recruiter',
+    title: 'Skim in 30 seconds.',
+    kicker: 'For recruiters and hiring managers',
+    bullets: [
+      'Led a B2B2C programme across 3 telcos to $12M+ ARR',
+      'Cut cycle time 82% with SAFe PI planning across 5 teams',
+      'Drove a 7-product, 5 to 7 project portfolio from an AI tool I built',
+      'Delivered a $25M government programme 3 weeks early',
+      'Escalated a dependency 6 weeks early and avoided a 3-week launch delay',
+      'Cut order processing time 60% across BSS, OSS and billing',
+    ],
+    facts: [
+      { k: 'Target roles', v: 'AI Delivery Manager · Forward Deployed AI Product Manager · Senior Technical Program Manager' },
+      { k: 'Based in', v: 'Dubai, UAE. Open to roles in the UAE and beyond' },
+      { k: 'Experience', v: '13+ years' },
+      { k: 'Certifications', v: 'PMP · SAFe 6 POPM · IBM AI Product Manager · AWS AI Bedrock' },
+      { k: 'Education', v: 'MCA and BCA, GGSIP University' },
+      { k: 'Contact', v: 'mohitt1989@gmail.com · +971 50 786 7825' },
+    ],
+  },
+
+  atsSkills: {
+    id: 'skills-glance',
+    title: 'Skills at a glance.',
+    kicker: 'The terms employers search for',
+    intro: 'Each skill below is backed by a project on this site. Open the Skills page for ratings and evidence.',
+    groups: [
+      { name: 'Programme and portfolio', items: ['Programme management', 'Portfolio management', 'Dependency management', 'Stakeholder management', 'Executive reporting', 'RAID', 'Change control', 'Escalation management', 'PMO', 'Governance', 'Budget management', 'Vendor management', 'Benefits tracking', 'Project recovery'] },
+      { name: 'Methods', items: ['SAFe', 'PI planning', 'Scrum of Scrums', 'WSJF', 'Agile', 'Scrum', 'Kanban', 'Waterfall', 'Hybrid delivery', 'PMP'] },
+      { name: 'Tools', items: ['Jira', 'Confluence', 'MS Project', 'Smartsheet', 'Azure DevOps', 'Rally', 'Power BI', 'ServiceNow'] },
+      { name: 'Platforms', items: ['AWS', 'Azure', 'GCP', 'Kubernetes', 'Microservices', 'REST APIs', 'BSS / OSS', 'Android TV'] },
+      { name: 'AI', items: ['Claude Code', 'AI Program Manager tool', 'Google Vertex AI', 'Agentic AI', 'RAG', 'AWS Bedrock'] },
+      { name: 'Compliance', items: ['GDPR', 'UAE PDPL', 'TDRA / TRA', 'PCI-DSS', 'HIPAA', 'SOC 2 readiness'] },
+    ],
+  },
+
   titlesProof: {
     id: 'titles',
     title: 'What the titles mean.',
@@ -1310,7 +1347,7 @@ export default {
       { n: '01', phase: 'Map', title: 'Dependencies on one page', body: 'AI-assisted documentation turns plans, contracts and RAID logs into one dependency map, which the teams then check and own.', tools: ['Claude Code', 'AI-assisted documentation'] },
       { n: '02', phase: 'Plan', title: 'A tracker I built', body: 'My AI Program Manager tool, built with Claude Code, tracks 5 to 7 parallel projects, so my time goes into decisions instead of spreadsheets.', tools: ['AI Program Manager tool', 'Claude Code'] },
       { n: '03', phase: 'Align', title: 'Reports that write themselves, reviewed by me', body: 'Steering decks and status reports are drafted from tracked data, then checked before they reach the COO and VPs.', tools: ['Claude Code', 'Power BI'] },
-      { n: '04', phase: 'Deliver', title: 'AI programmes to production', body: 'I ran the in-house AI CMS (workflow, scheduler, Whisper subtitles) and the Vertex AI recommendation engine across data science, vendors and telco customers.', tools: ['Google Vertex AI', 'OpenAI Whisper', 'Agentic curation'] },
+      { n: '04', phase: 'Deliver', title: 'AI programmes to production', body: 'I led the in-house AI CMS (workflow, scheduler, Whisper subtitles) and the Vertex AI recommendation engine across data science, vendors and telco customers.', tools: ['Google Vertex AI', 'OpenAI Whisper', 'Agentic curation'] },
       { n: '05', phase: 'Test', title: 'Agents in the test cycle', body: 'ADB-based set-top box automation agents check subtitle and audio tracks across the device matrix before each partner launch.', tools: ['ADB automation agents', 'UAT device matrix'] },
       { n: '06', phase: 'Operate', title: 'Watch the whole portfolio', body: 'Observability on Datadog, Conviva, CleverTap and Firebase, and KB Studio, an agentic RAG assistant, for customer care.', tools: ['Datadog', 'Conviva', 'KB Studio (agentic RAG)'] },
     ],
@@ -1329,7 +1366,7 @@ export default {
         "tag": "Agentic delivery",
         "status": "Working platform, v1.0.52",
         "headline": "An AI engineering team that delivers features from requirement to production.",
-        "problem": "Software delivery loses time between roles: requirements are vague, specs drift from code, QA and documentation trail behind, and nobody sees the whole pipeline. AI coding tools help one person write code but do not run delivery.",
+        "problem": "Software delivery loses time between roles: requirements are vague, specs drift from code, QA and documentation trail behind, and nobody sees the whole pipeline. AI coding tools accelerate one person’s coding but do not run delivery.",
         "resolution": "Devta orchestrates a team of six AI roles (TPM, enterprise architect, solution architect, lead QA, documentation, toolsmith) through a 9-phase pipeline: intake, clarify, spec, design, spec approval, implement, validate, document, release approval, deploy, close. Humans approve two gates with full context. Progress streams live, and only the TPM role talks to the user.",
         "tech": [
           "Claude API (Sonnet for spec, design, implement and validate; Haiku for docs and team sizing)",
@@ -1971,7 +2008,7 @@ export default {
         "status": "Live",
         "headline": "A venue booking marketplace with AI assistants for customers and operators.",
         "problem": "Finding and booking venues is slow for customers, and onboarding venue operators means checking claims and writing listings by hand.",
-        "resolution": "Bookaroundyou is a venue booking platform on web, Android and iOS. A role-aware assistant helps customers and operators in their own context, and an onboarding agent verifies a venue against grounded sources and prepares the listing, with a human approving before anything is published.",
+        "resolution": "Bookaroundyou is a venue booking platform on web, Android and iOS. A role-aware assistant guides customers and operators in their own context, and an onboarding agent verifies a venue against grounded sources and prepares the listing, with a human approving before anything is published.",
         "tech": [
           "Role-aware AI assistant (customer and operator)",
           "Onboarding agent with grounded verification",
@@ -2580,7 +2617,7 @@ export default {
     intro: 'I build my own tooling when the off-the-shelf version slows the team down.',
     github: 'https://github.com/mohit-singh4180',
     items: [
-      { tag: 'Portfolio', name: 'AI Program Manager tool', body: 'Automated project tracking for 5 to 7 parallel projects. I ran the entire OSN portfolio on it.', stack: ['Claude Code', 'Automation', 'Dashboards'] },
+      { tag: 'Portfolio', name: 'AI Program Manager tool', body: 'Automated project tracking for 5 to 7 parallel projects. I drove the entire OSN portfolio from it.', stack: ['Claude Code', 'Automation', 'Dashboards'] },
       { tag: 'Agentic RAG', name: 'KB Studio', body: 'An agentic RAG assistant for customer care teams, with knowledge base ingestion, vector search and embeddings.', stack: ['Supabase', 'pgvector', 'RAG'] },
       { tag: 'Data', name: 'Agentic OCR crawler', body: 'A Python OCR pipeline that turns map listings into structured datasets.', stack: ['Python', 'OCR', 'Agents'] },
       { tag: 'Marketplace', name: 'Bookaroundyou.com', body: 'A venue booking platform on web, Android and iOS with an AI onboarding agent, deployed with Docker, nginx and Cloudflare.', stack: ['Docker', 'nginx', 'Cloudflare'], url: 'https://bookaroundyou.com', urlLabel: 'Visit Bookaroundyou' },
@@ -2750,7 +2787,7 @@ export default {
           { name: 'Executive communication', level: 5, years: '6+ yrs', evidence: 'Weekly COO/VP steering, monthly steering and quarterly business reviews.', link: 'government-programme' },
           { name: 'Partner and client management', level: 5, years: '6+ yrs', evidence: 'Primary contact for government clients and three telcos. 100% renewals, 98.9% satisfaction.', link: 'b2b2c-programme' },
           { name: 'Vendor governance', level: 5, years: '6+ yrs', evidence: '7 vendor workstreams with final solution authority, SLAs and credits enforced.', link: 'portfolio-pmo' },
-          { name: 'SOW management', level: 5, years: '8+ yrs', evidence: 'Ran SOWs, POs, invoices and SLAs across 7 vendor workstreams, enforced vendor credits and held a $6M budget with zero overrun.', link: 'portfolio-pmo' },
+          { name: 'SOW management', level: 5, years: '8+ yrs', evidence: 'Enforced SOWs, POs, invoices and SLAs across 7 vendor workstreams, secured vendor credits and held a $6M budget with zero overrun.', link: 'portfolio-pmo' },
           { name: 'Influencing without authority', level: 4, years: '10+ yrs', evidence: '8 functions aligned for 6 regulatory approvals 3 weeks early.', link: 'government-programme' },
           { name: 'Distributed teams', level: 5, years: '10+ yrs', evidence: '21 people across 3 countries at OSN, offshore teams at Etisalat.', link: 'government-programme' },
           { name: 'Multi-country vendor management', level: 5, years: '10+ yrs', evidence: 'Seven vendor workstreams, three telco partners in different countries, and 7 GCC markets under one programme.', link: 'telco-stb-b2b2c-b2c' },
@@ -2763,7 +2800,7 @@ export default {
         highlight: 'AI experience',
         summary: 'Using AI to run programmes, and running programmes that ship AI.',
         items: [
-          { name: 'AI-assisted programme management', level: 5, years: '2+ yrs', evidence: 'Built an AI Program Manager tool with Claude Code and ran the OSN portfolio on it.', link: 'portfolio-pmo' },
+          { name: 'AI-assisted programme management', level: 5, years: '2+ yrs', evidence: 'Built an AI Program Manager tool with Claude Code and drove the OSN portfolio from it.', link: 'portfolio-pmo' },
           { name: 'AI in discovery and documentation', level: 5, years: '2+ yrs', evidence: 'Claude Code drafts plans, steering reports and RAID entries from tracked data. The teams check and own them.', link: 'portfolio-pmo' },
           { name: 'AI-assisted testing and QA agents', level: 4, years: '2+ yrs', evidence: 'ADB-based set-top box automation agents that check subtitle and audio tracks across the device matrix.', link: 'telco-stb-b2b2c-b2c' },
           { name: 'AI in release and operations', level: 4, years: '2+ yrs', evidence: 'Observability on Datadog, Conviva, CleverTap and Firebase, with Claude Code reading logs during incidents.', link: 'myosn-app-programme' },
@@ -2787,7 +2824,7 @@ export default {
           { name: 'Subscription lifecycle programmes', level: 5, years: '6+ yrs', evidence: 'BSS, OSS, billing, CRM and partner systems delivered as one chain. Order processing time down 60%.', link: 'subscription-lifecycle' },
           { name: 'Android STB programmes (B2B2C and B2C)', level: 5, years: '4+ yrs', evidence: 'Three telcos and OSN’s own customers on one Android STB platform, across 7 vendor workstreams.', link: 'telco-stb-b2b2c-b2c' },
           { name: 'Java and SQL', level: 5, years: '5+ yrs', evidence: 'Started as a Java developer.' },
-          { name: 'Mobile apps (Android and iOS)', level: 5, years: '8+ yrs', evidence: 'Ran mobile app delivery on Android and iOS inside a portfolio with 40+ releases a year and zero failed deployments.', link: 'portfolio-pmo' },
+          { name: 'Mobile apps (Android and iOS)', level: 5, years: '8+ yrs', evidence: 'Led mobile app delivery on Android and iOS inside a portfolio with 40+ releases a year and zero failed deployments.', link: 'portfolio-pmo' },
           { name: 'Multi-tenant SaaS and BSS / OSS', level: 4, years: '4+ yrs', evidence: 'White-label telco platform joining Vodafone Qatar, Omantel and du, with partner onboarding cut from 6 months to 3 weeks.', link: 'b2b2c-programme' },
         ],
       },
@@ -2799,7 +2836,7 @@ export default {
           { name: 'Multi-market audits', level: 4, years: '6+ yrs', evidence: 'Audits across 11 markets with no missed dates.', link: 'switch-tv-modernisation' },
           { name: 'Regulatory approvals', level: 5, years: '6+ yrs', evidence: '6 approvals 3 weeks ahead of deadline. Google, Amazon, TDRA and TRA certifications with zero failures.', link: 'government-programme' },
           { name: 'Data privacy (GDPR, UAE PDPL)', level: 4, years: '6+ yrs', evidence: 'Zero compliance violations for 2.1M users.' },
-          { name: 'SOC 2 readiness and ISO 27001', level: 3, years: '4+ yrs', evidence: 'Supported SOC 2 readiness through annual penetration testing and security audits.' },
+          { name: 'SOC 2 readiness and ISO 27001', level: 3, years: '4+ yrs', evidence: 'Drove SOC 2 readiness through annual penetration testing and security audits.' },
         ],
       },
     ],
@@ -2827,7 +2864,7 @@ export default {
       when: 'Jul 2022 – present',
       org: 'OSN (Orbit Showtime Network)',
       role: 'Senior Technical Program Manager',
-      body: 'Ran a 7-product portfolio and 5 to 7 parallel projects across several countries: the B2B2C telco programme (Project of the Year 2025), Android STB delivery, MyOSN and the apps, subscription lifecycle and the AI programmes, plus a $25M government contract delivered 3 weeks early.',
+      body: 'Led a 7-product portfolio and 5 to 7 parallel projects across multiple countries: the B2B2C telco programme (Project of the Year 2025), Android STB delivery, MyOSN and the apps, subscription lifecycle and the AI programmes, plus a $25M government contract delivered 3 weeks early.',
     },
     {
       when: 'Feb 2020 – Jul 2022',
@@ -2849,6 +2886,8 @@ export default {
     },
   ],
   certs: ['PMP', 'SAFe 6 POPM', 'IBM AI Product Manager', 'AWS AI Bedrock Specialization', 'Oracle Certified Java Programmer', 'MCA, GGSIP University'],
+
+  education: ['Master of Computer Applications (MCA), GGSIP University', 'Bachelor of Computer Applications (BCA), GGSIP University'],
 
   cta: {
     title: 'Running a programme that crosses teams?',
