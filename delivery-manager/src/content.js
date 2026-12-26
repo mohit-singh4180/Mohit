@@ -12,12 +12,12 @@ export default {
   theme: { accent: '#0071e3', pale: '#e8f1fc', paleInk: '#0058b0' },
 
   seo: {
-    title: 'Mohit Singh · Technical Project & Delivery Manager',
+    title: 'Mohit Singh · AI Delivery Manager & Forward Deployed AI Product Manager, Dubai',
     description:
-      'Senior technical project and delivery manager in Dubai. $25M government contract delivered 3 weeks early, 40+ releases a year with zero failed deployments, $6M budget with zero overrun.',
-    keywords: ['Mohit Singh', 'Mohit Singh Dubai', 'Mohit Singh technical delivery manager', 'subscription lifecycle management', 'Android STB delivery', 'B2B2C telco delivery', 'MyOSN app delivery', 'AI CMS delivery', 'AI recommendation engine delivery', 'multi-country vendor management', 'SOW management', 'ERP', 'AWS to Azure migration', 'microservices'],
+      'AI Delivery Manager and Forward Deployed AI Product Manager in Dubai. In-house AI CMS (publishing 48 hours to 18 minutes), Vertex AI recommendations (+32% retention), a $25M government contract 3 weeks early, and 40+ releases a year with zero failed deployments.',
+    keywords: ['Forward Deployed AI Product Manager', 'AI Delivery Manager', 'AI Delivery Manager Dubai', 'Forward Deployed AI Product Manager Dubai', 'AI product manager UAE', 'Mohit Singh', 'Mohit Singh Dubai', 'Mohit Singh technical delivery manager', 'subscription lifecycle management', 'Android STB delivery', 'B2B2C telco delivery', 'MyOSN app delivery', 'AI CMS delivery', 'AI recommendation engine delivery', 'multi-country vendor management', 'SOW management', 'ERP', 'AWS to Azure migration', 'microservices'],
     faq: [
-      { q: "Who is Mohit Singh?", a: "Mohit Singh is a senior technical project and delivery manager based in Dubai, UAE, with 13+ years delivering enterprise platforms for telecom operators, government clients, airlines and banks. He is PMP and SAFe 6 POPM certified." },
+      { q: 'Who is Mohit Singh?', a: 'Mohit Singh is an AI Delivery Manager and Forward Deployed AI Product Manager based in Dubai, UAE, with 13+ years delivering enterprise platforms for telecom operators, government clients, airlines and banks. He is PMP and SAFe 6 POPM certified, and builds AI tools with Claude Code.' },
       { q: "What has Mohit Singh delivered as a technical delivery manager?", a: "He delivered a $25M government contract 3 weeks early with a 9.6 / 10 client score across 8 quarterly milestones, ran 40+ production releases a year with zero failed deployments, and owned a $6M annual budget with zero overrun while cutting run costs 18%." },
       { q: "How does Mohit Singh manage vendors and release risk?", a: "He governs 7 vendor workstreams with final technical solution authority, enforces SOWs and SLAs including vendor credits, and runs a Change Advisory Board that approved 96% of 200+ change requests. Every release has production-readiness checks, staged rollout and a tested rollback." },
       { q: "Which certifications does Mohit Singh hold?", a: "PMP, SAFe 6 Product Owner / Product Manager, IBM AI Product Manager, AWS AI Bedrock Specialization and Oracle Certified Java Programmer, plus an MCA from GGSIP University." },
@@ -32,7 +32,8 @@ export default {
   person: {
     name: 'Mohit Singh',
     initials: 'MS',
-    role: 'Technical Project & Delivery Manager',
+    role: 'AI Delivery Manager',
+    titles: ['AI Delivery Manager', 'Forward Deployed AI Product Manager', 'Technical Project & Delivery Manager'],
     location: 'Dubai, UAE',
     email: 'mohitt1989@gmail.com',
     phone: '+971 50 786 7825',
@@ -44,18 +45,18 @@ export default {
   },
 
   hero: {
-    headline: 'Complex platforms, <em>delivered on the date I commit to.</em>',
+    headline: 'AI delivery, <em>landed on the date I commit to.</em>',
     sub:
-      'Senior technical delivery manager with 13+ years across telecom, government, aviation and banking. I turn a 120-page statement of work into a plan a distributed team can hit, hold seven vendors to their commitments, keep production stable through 40+ releases a year, and recover the programme when something slips.',
+      'AI Delivery Manager and Forward Deployed AI Product Manager with 13+ years across telecom, government, aviation and banking. I take AI from prototype to production, embed with customers and partners until it is adopted, and run delivery with AI too: an in-house AI CMS, a Vertex AI recommendation engine and a tracker I built with Claude Code. Seven vendors held to their commitments, 40+ releases a year, zero failed deployments.',
     stats: [
+      { value: '2,280', label: 'hours a month saved by an in-house AI CMS, publishing cut from 48 hours to 18 minutes', link: 'ai-products-delivery' },
+      { value: '32%', label: 'retention uplift from an AI recommendation engine I delivered to production', link: 'ai-products-delivery' },
       { value: '$25M', label: 'government contract delivered 3 weeks early, scored 9.6 / 10 across 8 quarterly milestones', link: 'government-contract' },
-      { value: '40+', label: 'production releases a year with zero failed deployments', link: 'release-governance' },
-      { value: '$6M', label: 'annual budget owned with zero overrun, run costs cut 18%', link: 'switch-tv-platform' },
     ],
   },
 
   snapshot: [
-    { h: 'Hiring me for', p: 'Senior Technical Delivery Manager · Senior Technical Project Manager · Technical Program Manager' },
+    { h: 'Hiring me for', p: 'AI Delivery Manager · Forward Deployed AI Product Manager · Senior Technical Delivery Manager' },
     { h: 'Known for', p: 'On-time delivery across vendors, and recovering projects that slip' },
     { h: 'Scale', p: '7 products · 5 to 7 parallel projects · 700K+ devices · 7 GCC markets' },
     { h: 'Credentials', p: 'PMP · SAFe 6 POPM · IBM AI Product Manager · AWS AI Bedrock' },
@@ -1520,6 +1521,29 @@ export default {
     ],
   },
 
+  titlesProof: {
+    id: 'titles',
+    title: 'What the titles mean.',
+    kicker: 'Forward deployed · AI delivery',
+    intro: 'Two titles, each backed by work on my résumé.',
+    cards: [
+      { title: 'Forward Deployed AI Product Manager', lead: 'I work next to the customer, not behind a ticket queue.', points: [
+        'Primary contact for Vodafone Qatar, Omantel and du: client meetings, requirements, launches and production issues',
+        'Discovery with government clients and with telco directors and C-level stakeholders',
+        'Hands-on technical depth: started as a Java developer, debugs devices over ADB, writes the spec, schema and API contract',
+        'Builds AI myself with Claude Code: KB Studio, Bookaroundyou.com and AI Pulse',
+        'Partner onboarding cut from 6 months to 3 weeks'
+      ] },
+      { title: 'AI Delivery Manager', lead: 'I deliver AI to production, and I deliver with AI.', points: [
+        'In-house AI CMS with a curation workflow, scheduler, Whisper subtitles and ad-break detection: publishing from 48 hours to 18 minutes',
+        'Google Vertex AI recommendation engine: a 32% retention uplift, after holding the release two weeks until about 9 in 10 results were relevant',
+        'An AI Program Manager tool built with Claude Code runs a portfolio of 5 to 7 projects',
+        'ADB-based set-top box automation agents check subtitle and audio tracks',
+        '40+ releases a year with zero failed deployments'
+      ] },
+    ],
+  },
+
   aiPhases: {
     id: 'ai-phases',
     title: 'AI in every phase.',
@@ -1854,6 +1878,6 @@ export default {
 
   cta: {
     title: 'Have a programme that has to land?',
-    body: 'I’m open to senior technical project and delivery manager roles in the UAE and beyond.',
+    body: 'I’m open to AI Delivery Manager and Forward Deployed AI Product Manager roles in the UAE and beyond.',
   },
 };

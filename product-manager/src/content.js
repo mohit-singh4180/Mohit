@@ -12,12 +12,12 @@ export default {
   theme: { accent: '#0071e3', pale: '#e8f1fc', paleInk: '#0058b0' },
 
   seo: {
-    title: 'Mohit Singh · Technical Product Manager',
+    title: 'Mohit Singh · Forward Deployed AI Product Manager & AI Delivery Manager, Dubai',
     description:
-      'Technical and AI product manager in Dubai. A $12M+ ARR white-label SaaS platform, an AI recommendation engine with 32% retention uplift, and AI workflows that save 2,280 hours a month.',
-    keywords: ['Mohit Singh', 'Mohit Singh Dubai', 'Mohit Singh technical product manager', 'subscription lifecycle management', 'Android TV product manager', 'B2B2C and B2C product', 'MyOSN app product manager', 'AI CMS product manager', 'AI recommendation engine product manager', 'AI product manager Dubai', 'vendor and partner management', 'microservices'],
+      'Forward Deployed AI Product Manager and AI Delivery Manager in Dubai. Vertex AI recommendations (+32% retention), an AI CMS that saves 2,280 hours a month, and a $12M+ ARR white-label SaaS platform built with telco partners.',
+    keywords: ['Forward Deployed AI Product Manager', 'AI Delivery Manager', 'AI Delivery Manager Dubai', 'Forward Deployed AI Product Manager Dubai', 'AI product manager UAE', 'Mohit Singh', 'Mohit Singh Dubai', 'Mohit Singh technical product manager', 'subscription lifecycle management', 'Android TV product manager', 'B2B2C and B2C product', 'MyOSN app product manager', 'AI CMS product manager', 'AI recommendation engine product manager', 'AI product manager Dubai', 'vendor and partner management', 'microservices'],
     faq: [
-      { q: "Who is Mohit Singh?", a: "Mohit Singh is a technical and AI product manager in Dubai with 13+ years in SaaS and complex platforms. He started as a software engineer and is certified as a SAFe 6 POPM, IBM AI Product Manager and PMP." },
+      { q: 'Who is Mohit Singh?', a: 'Mohit Singh is a Forward Deployed AI Product Manager and AI Delivery Manager in Dubai with 13+ years in SaaS and complex platforms. He works next to customers and telco partners, started as a software engineer, builds AI with Claude Code, and is certified as a SAFe 6 POPM, IBM AI Product Manager and PMP.' },
       { q: "What products has Mohit Singh shipped?", a: "A multi-tenant white-label SaaS platform for telcos that reached $12M+ ARR and Project of the Year 2025, an AI recommendation engine with a 32% retention uplift, and an agentic content workflow that cut publishing from 48 hours to 18 minutes and saves 2,280 hours a month." },
       { q: "What is Mohit Singh's technical depth as a product manager?", a: "He writes technical PRDs, data flows, schemas and API contracts across 30+ integrations (REST, SOAP, OAuth 2.0, JWT), has approved microservices architecture on AWS and Kubernetes, and uses SQL and Python for analysis and prototypes." },
       { q: "Has Mohit Singh worked in regulated industries?", a: "Yes: GDPR and UAE PDPL across 6M+ users, PCI-DSS payments, FINRA banking, HIPAA healthcare, AML and KYC automation, and SOC 2 readiness. He secured 6 regulatory approvals 3 weeks ahead of deadline." },
@@ -32,7 +32,8 @@ export default {
   person: {
     name: 'Mohit Singh',
     initials: 'MS',
-    role: 'Technical Product Manager',
+    role: 'Forward Deployed AI Product Manager',
+    titles: ['Forward Deployed AI Product Manager', 'AI Delivery Manager', 'Technical Product Manager'],
     location: 'Dubai, UAE',
     email: 'mohitt1989@gmail.com',
     phone: '+971 50 786 7825',
@@ -44,18 +45,18 @@ export default {
   },
 
   hero: {
-    headline: 'Platform and AI products <em>that pay for themselves.</em>',
+    headline: 'Forward deployed AI products <em>that pay for themselves.</em>',
     sub:
-      'Technical product manager with 13+ years across SaaS, AI and regulated platforms. I started as an engineer, so I write the spec, schema and API contract engineers can build, run discovery with C-level and government clients, and measure the result in revenue, retention and hours saved.',
+      'Forward Deployed AI Product Manager and AI Delivery Manager with 13+ years in SaaS and complex platforms. I sit with customers and telco partners, find the problem worth solving with AI, write the spec engineers can build, ship it to production and measure it in revenue, retention and hours saved. I started as an engineer, and I build with Claude Code myself.',
     stats: [
-      { value: '$12M+', label: 'ARR from a multi-tenant white-label SaaS platform for telcos, Project of the Year 2025', link: 'white-label-saas' },
       { value: '32%', label: 'retention uplift from an AI recommendation engine taken from discovery to production', link: 'ai-recommendations' },
       { value: '2,280', label: 'hours a month saved by an AI content workflow, publishing cut from 48 hours to 18 minutes', link: 'ai-content-workflow' },
+      { value: '$12M+', label: 'ARR from a multi-tenant white-label SaaS platform built with three telco partners, Project of the Year 2025', link: 'white-label-saas' },
     ],
   },
 
   snapshot: [
-    { h: 'Hiring me for', p: 'Technical Product Manager · Senior Product Manager · AI Product Manager' },
+    { h: 'Hiring me for', p: 'Forward Deployed AI Product Manager · AI Delivery Manager · Technical Product Manager' },
     { h: 'Known for', p: 'B2B platforms, APIs and AI products in regulated, brownfield environments' },
     { h: 'Scale', p: '7 products · 30+ integrations · 700K+ devices · 380K MAU' },
     { h: 'Credentials', p: 'SAFe 6 POPM · IBM AI Product Manager · Gen AI for PM · AWS AI Bedrock · PMP' },
@@ -1261,6 +1262,29 @@ export default {
     ],
   },
 
+  titlesProof: {
+    id: 'titles',
+    title: 'What the titles mean.',
+    kicker: 'Forward deployed · AI delivery',
+    intro: 'Two titles, each backed by work on my résumé.',
+    cards: [
+      { title: 'Forward Deployed AI Product Manager', lead: 'I work next to the customer, not behind a ticket queue.', points: [
+        'Primary contact for Vodafone Qatar, Omantel and du: client meetings, requirements, launches and production issues',
+        'Discovery with government clients and with telco directors and C-level stakeholders',
+        'Hands-on technical depth: started as a Java developer, debugs devices over ADB, writes the spec, schema and API contract',
+        'Builds AI myself with Claude Code: KB Studio, Bookaroundyou.com and AI Pulse',
+        'Partner onboarding cut from 6 months to 3 weeks'
+      ] },
+      { title: 'AI Delivery Manager', lead: 'I deliver AI to production, and I deliver with AI.', points: [
+        'In-house AI CMS with a curation workflow, scheduler, Whisper subtitles and ad-break detection: publishing from 48 hours to 18 minutes',
+        'Google Vertex AI recommendation engine: a 32% retention uplift, after holding the release two weeks until about 9 in 10 results were relevant',
+        'An AI Program Manager tool built with Claude Code runs a portfolio of 5 to 7 projects',
+        'ADB-based set-top box automation agents check subtitle and audio tracks',
+        '40+ releases a year with zero failed deployments'
+      ] },
+    ],
+  },
+
   aiPhases: {
     id: 'ai-phases',
     title: 'AI in every phase.',
@@ -1580,6 +1604,6 @@ export default {
 
   cta: {
     title: 'Building a platform or an AI product?',
-    body: 'I’m open to technical and AI product manager roles in the UAE and beyond.',
+    body: 'I’m open to Forward Deployed AI Product Manager and AI Delivery Manager roles in the UAE and beyond.',
   },
 };

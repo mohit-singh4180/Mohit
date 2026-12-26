@@ -31,6 +31,7 @@ function Hero() {
           </div>
           <div className="hero-main">
             <div className="hero-copy">
+              {person.titles && <div className="hero-tags">{person.titles.slice(0, 2).map((x) => <span key={x}>{x}</span>)}</div>}
               <h1 dangerouslySetInnerHTML={{ __html: hero.headline }} />
               <p className="sub">{hero.sub}</p>
             </div>
@@ -124,6 +125,28 @@ function Work() {
             </Reveal>
           ))}
         </div>
+      </div>
+    </section>
+  );
+}
+
+function Titles() {
+  const t = c.titlesProof;
+  if (!t) return null;
+  return (
+    <section className="sec" id={t.id}>
+      <div className="wrap wide">
+        <SectionHead title={t.title} kicker={t.kicker} intro={t.intro} />
+        <Stagger className="titles" gap={0.1}>
+          {t.cards.map((x) => (
+            <motion.div className="titles-card" key={x.title} variants={item}>
+              <span className="mono">title</span>
+              <h3>{x.title}</h3>
+              <p className="titles-lead">{x.lead}</p>
+              <ul>{x.points.map((p) => <li key={p}>{p}</li>)}</ul>
+            </motion.div>
+          ))}
+        </Stagger>
       </div>
     </section>
   );
@@ -390,6 +413,7 @@ export default function Home() {
     <>
       <Hero />
       <Snapshot />
+      <Titles />
       <Roadmap />
       <Work />
       <AiPhases />

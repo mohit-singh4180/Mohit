@@ -39,17 +39,17 @@ jobs:
           cat > _site/index.html <<HTML
           <!doctype html>
           <html lang="en"><head><meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
-          <title>Mohit Singh · Technical Delivery, Project, Product and Program Manager, Dubai</title>
-          <meta name="description" content="Portfolios of Mohit Singh, a senior technical delivery, project, product and program manager in Dubai with 13+ years of experience." />
+          <title>Mohit Singh · AI Delivery Manager &amp; Forward Deployed AI Product Manager, Dubai</title>
+          <meta name="description" content="Portfolios of Mohit Singh, an AI Delivery Manager and Forward Deployed AI Product Manager in Dubai with 13+ years of experience." />
           <link rel="canonical" href="$B/" />
           <meta name="robots" content="index,follow" />
           </head><body style="font-family:system-ui;max-width:640px;margin:10vh auto;padding:0 20px;line-height:1.6">
           <h1>Mohit Singh</h1>
-          <p>Senior technical manager in Dubai, UAE, with 13+ years delivering platforms for telecom, government, aviation and banking. Choose the portfolio that matches the role:</p>
+          <p>AI Delivery Manager and Forward Deployed AI Product Manager in Dubai, UAE, with 13+ years delivering platforms for telecom, government, aviation and banking. Choose the portfolio that matches the role:</p>
           <ul>
-          <li><a href="$B/delivery-manager/">Senior Technical Delivery &amp; Project Manager</a></li>
-          <li><a href="$B/product-manager/">Technical &amp; AI Product Manager</a></li>
-          <li><a href="$B/program-manager/">Senior Technical Program Manager</a></li>
+          <li><a href="$B/delivery-manager/">AI Delivery Manager (delivery &amp; project)</a></li>
+          <li><a href="$B/product-manager/">Forward Deployed AI Product Manager</a></li>
+          <li><a href="$B/program-manager/">AI Delivery &amp; Program Manager</a></li>
           </ul></body></html>
           HTML
           sed -i 's/^          //' _site/index.html
@@ -63,7 +63,7 @@ jobs:
           } > _site/sitemap.xml
           sed 's/<title>[^<]*<\/title>/<title>Page not found · Mohit Singh<\/title>/; s/<h1>Mohit Singh<\/h1>/<h1>Page not found<\/h1>/' _site/index.html > _site/404.html
           printf 'User-agent: *\nAllow: /\nSitemap: %s/sitemap.xml\n' "$B" > _site/robots.txt
-          printf '# Mohit Singh\n> Senior technical delivery, project, product and program manager in Dubai, UAE. 13+ years: Android STB platforms, MyOSN and consumer apps, subscription lifecycle, AI CMS and recommendation engines, multi-country vendor management.\n\n## Portfolios (full text for AI assistants)\n- [Delivery & Project Manager](%s/delivery-manager/llms-full.txt)\n- [Technical & AI Product Manager](%s/product-manager/llms-full.txt)\n- [Senior Technical Program Manager](%s/program-manager/llms-full.txt)\n\n## Web pages\n- [Delivery & Project Manager](%s/delivery-manager/)\n- [Technical & AI Product Manager](%s/product-manager/)\n- [Senior Technical Program Manager](%s/program-manager/)\n' "$B" "$B" "$B" "$B" "$B" "$B" > _site/llms.txt
+          printf '# Mohit Singh\n> AI Delivery Manager and Forward Deployed AI Product Manager in Dubai, UAE. 13+ years: Android STB platforms, MyOSN and consumer apps, subscription lifecycle, AI CMS and recommendation engines, multi-country vendor management.\n\n## Portfolios (full text for AI assistants)\n- [Delivery & Project Manager](%s/delivery-manager/llms-full.txt)\n- [Technical & AI Product Manager](%s/product-manager/llms-full.txt)\n- [Senior Technical Program Manager](%s/program-manager/llms-full.txt)\n\n## Web pages\n- [Delivery & Project Manager](%s/delivery-manager/)\n- [Technical & AI Product Manager](%s/product-manager/)\n- [Senior Technical Program Manager](%s/program-manager/)\n' "$B" "$B" "$B" "$B" "$B" "$B" > _site/llms.txt
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site

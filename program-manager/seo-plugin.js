@@ -19,18 +19,20 @@ export default function seoPlugin(slug) {
   const { person, seo } = c;
   const home = `${ORIGIN}/Mohit/${slug}/`;
   const faq = seo.faq || [];
+  const titles = person.titles?.length ? person.titles : [person.role];
+  const headTitles = titles.slice(0, 2).join(' and ');
   const today = new Date().toISOString().slice(0, 10);
   let outDir;
 
   // ── structured data ──────────────────────────────────────────────────────────
   const personLd = {
     '@type': 'Person', '@id': `${home}#person`, name: person.name,
-    alternateName: [`${person.name} ${person.role}`, `${person.name} Dubai`, `${person.name} OSN`],
-    telephone: person.phone, image: `${home}headshot.jpg`, jobTitle: person.role, description: seo.description, url: home,
+    alternateName: [...titles.map((x) => `${person.name} ${x}`), `${person.name} Dubai`, `${person.name} OSN`],
+    telephone: person.phone, image: `${home}headshot.jpg`, jobTitle: titles[0], description: seo.description, url: home,
     address: { '@type': 'PostalAddress', addressLocality: 'Dubai', addressCountry: 'AE' },
     worksFor: { '@type': 'Organization', name: 'OSN (Orbit Showtime Network)' },
     alumniOf: { '@type': 'CollegeOrUniversity', name: 'GGSIP University' },
-    hasOccupation: { '@type': 'Occupation', name: person.role, occupationLocation: { '@type': 'City', name: 'Dubai' }, skills: (seo.keywords || []).join(', ') },
+    hasOccupation: titles.map((x) => ({ '@type': 'Occupation', name: x, occupationLocation: { '@type': 'City', name: 'Dubai' }, skills: (seo.keywords || []).join(', ') })),
     knowsAbout: seo.keywords,
     hasCredential: c.certs.map((n) => ({ '@type': 'EducationalOccupationalCredential', name: n })),
     sameAs: [person.linkedin, person.github, person.githubOrg].filter(Boolean),
@@ -88,7 +90,7 @@ export default function seoPlugin(slug) {
 
   const homeBody = () => `
       <main id="static-content">
-        <h1>${esc(person.name)}: ${esc(person.role)} in Dubai</h1>
+        <h1>${esc(person.name)}: ${esc(headTitles)} in Dubai</h1>
         <p>${esc(plain(c.hero.sub))}</p>
         <ul>${li(c.hero.stats.map((s) => `<strong>${esc(s.value)}</strong> ${esc(s.label)}`))}</ul>
         <h2>Case studies</h2>
@@ -165,7 +167,7 @@ export default function seoPlugin(slug) {
 
   // llms-full.txt: the whole site as plain Markdown for AI assistants and answer engines
   const llmsFull = () => {
-    const L = [`# ${person.name}: ${person.role}, Dubai`, '', `> ${seo.description}`, '', `Site: ${home}`, `LinkedIn: ${person.linkedin}`, `GitHub: ${person.github}`, ''];
+    const L = [`# ${person.name}: ${headTitles}, Dubai`, '', `Also known for: ${titles.slice(2).join(', ') || person.role}`, '', `> ${seo.description}`, '', `Site: ${home}`, `LinkedIn: ${person.linkedin}`, `GitHub: ${person.github}`, ''];
     L.push('## Summary', plain(c.hero.sub), '', ...c.hero.stats.map((s) => `- ${s.value}: ${s.label}`), '');
     L.push('## Experience', ...(c.timeline || []).map((t) => `- ${t.when}, ${t.org}, ${t.role}: ${t.body}`), '');
     L.push('## Certifications', c.certs.join(', '), '');

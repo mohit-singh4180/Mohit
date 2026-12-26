@@ -12,12 +12,12 @@ export default {
   theme: { accent: '#0071e3', pale: '#e8f1fc', paleInk: '#0058b0' },
 
   seo: {
-    title: 'Mohit Singh · Technical Program Manager',
+    title: 'Mohit Singh · AI Delivery Manager & Forward Deployed AI Product Manager, Dubai',
     description:
-      'Senior technical program manager in Dubai. A 7-product portfolio with 5 to 7 parallel projects, a B2B2C telco programme worth $12M+ ARR, and SAFe across 5 teams that cut cycle time 82%.',
-    keywords: ['Mohit Singh', 'Mohit Singh Dubai', 'Mohit Singh technical program manager', 'subscription lifecycle programme', 'Android STB programme', 'B2B2C telco programme', 'MyOSN programme', 'AI programme delivery', 'multi-country vendor management', 'SOW management', 'microservices'],
+      'AI Delivery Manager and Forward Deployed AI Product Manager in Dubai who runs technology programmes. A B2B2C telco programme worth $12M+ ARR, SAFe across 5 teams (cycle time -82%), and a 7-product portfolio run on an AI tool built with Claude Code.',
+    keywords: ['Forward Deployed AI Product Manager', 'AI Delivery Manager', 'AI Delivery Manager Dubai', 'Forward Deployed AI Product Manager Dubai', 'AI product manager UAE', 'Mohit Singh', 'Mohit Singh Dubai', 'Mohit Singh technical program manager', 'subscription lifecycle programme', 'Android STB programme', 'B2B2C telco programme', 'MyOSN programme', 'AI programme delivery', 'multi-country vendor management', 'SOW management', 'microservices'],
     faq: [
-      { q: "Who is Mohit Singh?", a: "Mohit Singh is a senior technical program manager in Dubai with 13+ years running technology programmes across teams, vendors, countries and companies. He is PMP and SAFe 6 POPM certified." },
+      { q: 'Who is Mohit Singh?', a: 'Mohit Singh is an AI Delivery Manager and Forward Deployed AI Product Manager in Dubai with 13+ years running technology programmes across teams, vendors, countries and companies. He is PMP and SAFe 6 POPM certified and built an AI Program Manager tool with Claude Code.' },
       { q: "What programmes has Mohit Singh run?", a: "A B2B2C programme joining Vodafone Qatar, Omantel and du that reached $12M+ ARR and Project of the Year 2025, SAFe PI planning across 5 engineering teams that cut cycle time 82%, and a portfolio of 7 products and 5 to 7 parallel projects run on an AI Program Manager tool he built." },
       { q: "How does Mohit Singh manage cross-team dependencies?", a: "He maps dependencies across engineering, product, operations, legal, finance and partners, then escalates early with an impact analysis. He caught one cross-organisation dependency 6 weeks early, avoiding a 3-week launch delay." },
       { q: "Which certifications does Mohit Singh hold?", a: "PMP, SAFe 6 Product Owner / Product Manager, IBM AI Product Manager and AWS AI Bedrock Specialization." },
@@ -32,7 +32,8 @@ export default {
   person: {
     name: 'Mohit Singh',
     initials: 'MS',
-    role: 'Technical Program Manager',
+    role: 'AI Delivery & Program Manager',
+    titles: ['AI Delivery Manager', 'Forward Deployed AI Product Manager', 'Senior Technical Program Manager'],
     location: 'Dubai, UAE',
     email: 'mohitt1989@gmail.com',
     phone: '+971 50 786 7825',
@@ -44,18 +45,18 @@ export default {
   },
 
   hero: {
-    headline: 'Programmes where <em>the dependencies are the hard part.</em>',
+    headline: 'AI-run programmes <em>where the dependencies are the hard part.</em>',
     sub:
-      'Senior technical program manager with 13+ years running programmes across teams, vendors, countries and companies. I join engineering, product, operations, legal, finance and partners into one plan, surface cross-team risks weeks early, and give leadership decisions to make instead of fires to fight.',
+      'AI Delivery Manager and Forward Deployed AI Product Manager with 13+ years running technology programmes across teams, vendors, countries and companies. I embed with partners, join engineering, product, operations, legal, finance and telcos into one plan, and run it with AI: a tracker I built with Claude Code, an in-house AI CMS and a Vertex AI recommendation engine delivered to production.',
     stats: [
+      { value: '5–7', label: 'parallel projects tracked on an AI Program Manager tool I built with Claude Code', link: 'portfolio-pmo' },
       { value: '$12M+', label: 'ARR from one B2B2C programme joining Vodafone Qatar, Omantel and du, Project of the Year 2025', link: 'b2b2c-programme' },
       { value: '82%', label: 'faster cycle time with SAFe PI planning across 5 engineering teams', link: 'safe-at-scale' },
-      { value: '7', label: 'products in a portfolio of 5 to 7 parallel projects, run on a tool I built', link: 'portfolio-pmo' },
     ],
   },
 
   snapshot: [
-    { h: 'Hiring me for', p: 'Senior Technical Program Manager · Programme / Portfolio Manager · Technical Delivery Manager' },
+    { h: 'Hiring me for', p: 'AI Delivery Manager · Forward Deployed AI Product Manager · Senior Technical Program Manager' },
     { h: 'Known for', p: 'Cross-organisation programmes, dependency management, SAFe at scale' },
     { h: 'Scale', p: '7 products · 5 to 7 parallel projects · 7 vendor workstreams · 3 countries' },
     { h: 'Credentials', p: 'PMP · SAFe 6 POPM · IBM AI Product Manager · AWS AI Bedrock' },
@@ -1277,6 +1278,29 @@ export default {
     ],
   },
 
+  titlesProof: {
+    id: 'titles',
+    title: 'What the titles mean.',
+    kicker: 'Forward deployed · AI delivery',
+    intro: 'Two titles, each backed by work on my résumé.',
+    cards: [
+      { title: 'Forward Deployed AI Product Manager', lead: 'I work next to the customer, not behind a ticket queue.', points: [
+        'Primary contact for Vodafone Qatar, Omantel and du: client meetings, requirements, launches and production issues',
+        'Discovery with government clients and with telco directors and C-level stakeholders',
+        'Hands-on technical depth: started as a Java developer, debugs devices over ADB, writes the spec, schema and API contract',
+        'Builds AI myself with Claude Code: KB Studio, Bookaroundyou.com and AI Pulse',
+        'Partner onboarding cut from 6 months to 3 weeks'
+      ] },
+      { title: 'AI Delivery Manager', lead: 'I deliver AI to production, and I deliver with AI.', points: [
+        'In-house AI CMS with a curation workflow, scheduler, Whisper subtitles and ad-break detection: publishing from 48 hours to 18 minutes',
+        'Google Vertex AI recommendation engine: a 32% retention uplift, after holding the release two weeks until about 9 in 10 results were relevant',
+        'An AI Program Manager tool built with Claude Code runs a portfolio of 5 to 7 projects',
+        'ADB-based set-top box automation agents check subtitle and audio tracks',
+        '40+ releases a year with zero failed deployments'
+      ] },
+    ],
+  },
+
   aiPhases: {
     id: 'ai-phases',
     title: 'AI in every phase.',
@@ -1599,6 +1623,6 @@ export default {
 
   cta: {
     title: 'Running a programme that crosses teams?',
-    body: 'I’m open to senior technical program manager roles in the UAE and beyond.',
+    body: 'I’m open to AI Delivery Manager, Forward Deployed AI Product Manager and senior technical program manager roles in the UAE and beyond.',
   },
 };
