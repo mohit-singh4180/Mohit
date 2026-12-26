@@ -66,6 +66,7 @@ export default {
       {
         title: 'One programme, not many projects',
         gap: 'Related projects ran on separate plans, so each one optimised for itself.',
+        why: 'Separate plans produce locally optimal results and globally late ones. One plan is the only way to see the whole critical path.',
         did: [
           'Linked Vodafone Qatar, Omantel and du integrations into one B2B2C programme',
           'Shared plans, shared standards and one governance model across partners',
@@ -80,6 +81,7 @@ export default {
       {
         title: 'Dependencies seen early',
         gap: 'Cross-team risks surfaced only when they had already caused a slip.',
+        why: 'Dependencies between teams are the risks nobody else owns, and they cost the most when they surface late.',
         did: [
           'Dependency mapping across product, engineering, QA, operations, security, legal, finance and vendors',
           'Escalation to C-level with an impact analysis, not just a warning',
@@ -94,6 +96,7 @@ export default {
       {
         title: 'Scaled agile that actually scales',
         gap: 'Five teams planned separately and waited on each other.',
+        why: 'Teams that plan separately end up waiting on each other. Planning together removes the waiting.',
         did: [
           'SAFe PI planning, Scrum of Scrums and WSJF across 5 teams',
           'Coached 3 Scrum Masters on velocity and predictability',
@@ -108,6 +111,7 @@ export default {
       {
         title: 'Portfolio governance that helps',
         gap: 'Governance felt like paperwork, so teams worked around it.',
+        why: 'Governance that people work around is worse than none. It has to save them time, or it won’t survive.',
         did: [
           'PMO set-up: stage gates, RACI, charters and templates for 5 to 7 parallel projects',
           'Built an AI Program Manager tool with Claude Code and ran the OSN portfolio on it',
@@ -122,6 +126,7 @@ export default {
       {
         title: 'Strategy tied to money',
         gap: 'Technology budgets were set without a clear business case.',
+        why: 'A budget without a business case can’t be defended when scope changes. Linking spend to outcomes keeps funding stable.',
         did: [
           'Business cases and technology strategy presented to the C-suite',
           'Budget managed through vendor SOWs, POs and invoices',
@@ -557,6 +562,32 @@ export default {
       playbook: 'pi-planning',
     },
   ],
+
+  wont: {
+    id: 'wont',
+    title: 'What I won’t do.',
+    kicker: 'Five rules, on purpose',
+    intro: 'Most programme failures start between teams, not inside them. These are the habits I refuse.',
+    items: [
+      { n: '01', title: 'Run related projects on separate plans.', body: 'One programme, not many projects. I join them into a single plan so no team optimises for itself.' },
+      { n: '02', title: 'Find dependencies after the slip.', body: 'Escalate early, with numbers. I caught one cross-organisation dependency 6 weeks early and avoided a 3-week launch delay.' },
+      { n: '03', title: 'Let five teams plan alone.', body: 'PI planning and Scrum of Scrums beat any amount of status chasing. PI planning across 5 teams cut cycle time 82%.' },
+      { n: '04', title: 'Add governance that costs more than it saves.', body: 'Stage gates and RACI should save teams time, not cost them time. I keep them light enough to keep.' },
+      { n: '05', title: 'Set budgets without a business case.', body: 'Strategy tied to money. A business case to the C-suite secured a $6M annual budget, held with zero overrun.' },
+    ],
+  },
+
+  first90: {
+    id: 'first-90',
+    title: 'My first 90 days.',
+    kicker: 'How I’d start on your team',
+    intro: 'The same sequence I used when I took over a seven-product portfolio at OSN.',
+    phases: [
+      { days: 'Days 1–30', name: 'Map', points: ['Put projects, owners, dependencies, RAID, vendors and budgets in one view', 'Meet sponsors and every team lead', 'Review the plans, contracts and release history', 'Spot the dependencies nobody owns'], out: 'One dependency map and a ranked risk list.' },
+      { days: 'Days 31–60', name: 'Align', points: ['Run a joint planning session across every team', 'Set stage gates, RACI and a steering cadence', 'Agree escalation paths with owners and response times', 'Re-baseline into one integrated plan'], out: 'One plan every team has signed up to.' },
+      { days: 'Days 61–90', name: 'Run', points: ['Run the first full cycle with a weekly dependency review', 'Report status, risk and spend on one dashboard', 'Hold a retrospective and tune the governance', 'Hand the cadence to the team so it outlasts me'], out: 'A programme that reports itself honestly, run by the team.' },
+    ],
+  },
 
   highlights: {
     id: 'alignment',

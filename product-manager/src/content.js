@@ -66,6 +66,7 @@ export default {
       {
         title: 'Discovery with the people who pay',
         gap: 'Requirements arrived as feature requests, not problems.',
+        why: 'A feature built for a request that isn’t the real problem comes back as rework. Everything downstream depends on getting the problem right.',
         did: [
           'Customer discovery with government clients and telco partners (Vodafone Qatar, Omantel, du)',
           'Mapped business goals, technical landscape and problems worth solving with director and C-level stakeholders',
@@ -80,6 +81,7 @@ export default {
       {
         title: 'Value before features',
         gap: 'Investment requests had no agreed measure of success.',
+        why: 'Without an agreed measure of success, every request sounds equally urgent and the loudest stakeholder wins.',
         did: [
           'Scoped minimum lovable products with engineering',
           'PRDs with outcome-based success criteria and a quantified value case',
@@ -94,6 +96,7 @@ export default {
       {
         title: 'Specs engineers can build from',
         gap: 'Vague requirements meant rework and missed integrations.',
+        why: 'Engineers can only build what is specified. Vague requirements cause rework and missed integrations, so precision here saves the most time.',
         did: [
           'Technical PRDs, functional specifications, workflows, user stories and acceptance criteria for 40+ features a year',
           'Data flows, schemas and API contracts for partner integrations',
@@ -108,6 +111,7 @@ export default {
       {
         title: 'AI that earns its place',
         gap: 'AI features can look impressive and still be wrong for the user.',
+        why: 'A wrong answer costs more trust than no answer. AI needs relevance testing before users ever see it.',
         did: [
           'Defined use cases, data inputs, relevance criteria and success metrics before building',
           'Ran 23 experiments before production, and held a release when relevance wasn’t good enough',
@@ -122,6 +126,7 @@ export default {
       {
         title: 'Launch, then drive adoption',
         gap: 'Features shipped and then nobody checked if they were used.',
+        why: 'A shipped feature nobody uses has no return. Adoption is where the investment pays back.',
         did: [
           'Captured user feedback after launch and iterated on the biggest drop-offs first',
           '50+ experiments a year with ship-or-iterate calls',
@@ -537,6 +542,32 @@ export default {
       playbook: 'discovery-to-mlp',
     },
   ],
+
+  wont: {
+    id: 'wont',
+    title: 'What I won’t do.',
+    kicker: 'Five rules, on purpose',
+    intro: 'A product manager’s job is mostly deciding what not to do. These are the shortcuts I refuse.',
+    items: [
+      { n: '01', title: 'Build from a feature request.', body: 'Start with the person who pays. Requests arrive as solutions, so I find the problem behind them before writing a spec.' },
+      { n: '02', title: 'Fund it without a number.', body: 'Quantify it, or don’t build it. Every investment request comes with success criteria and an expected return the CFO can check.' },
+      { n: '03', title: 'Ship AI that’s often wrong.', body: 'Relevance before release. I held a launch 2 weeks when scale testing showed a relevance flaw, then re-tested until about 9 in 10 results were relevant.' },
+      { n: '04', title: 'Say yes without data.', body: 'WSJF, RICE, ICE and MoSCoW are tools for an honest conversation, not a way to avoid one.' },
+      { n: '05', title: 'Stop at launch.', body: 'A product isn’t done when it ships. It’s done when customers use it. Feature adoption went from 40% to 75%.' },
+    ],
+  },
+
+  first90: {
+    id: 'first-90',
+    title: 'My first 90 days.',
+    kicker: 'How I’d start on your team',
+    intro: 'The discovery-to-adoption loop I run on every product, applied to your first quarter.',
+    phases: [
+      { days: 'Days 1–30', name: 'Discover', points: ['Interview the people who pay and the people who use', 'Read the funnel and analytics, support tickets and partner feedback', 'Review the current roadmap, specs and integrations', 'Map the platform’s APIs and data flows with engineering'], out: 'A ranked list of problems, each backed by evidence.' },
+      { days: 'Days 31–60', name: 'Define', points: ['Write success measures and a business case for each initiative', 'Draft PRDs, user stories and acceptance criteria', 'Prioritise with WSJF or RICE, in the open with stakeholders', 'Agree API contracts and dependencies with engineering'], out: 'A roadmap tied to outcomes your leadership can check.' },
+      { days: 'Days 61–90', name: 'Ship and measure', points: ['Release the first improvement behind an experiment', 'Instrument funnels and adoption before launch', 'Review results with stakeholders and partners', 'Feed what we learn into the next planning cycle'], out: 'One shipped, measured improvement and a repeatable loop.' },
+    ],
+  },
 
   highlights: {
     id: 'proof',

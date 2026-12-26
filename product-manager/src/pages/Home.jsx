@@ -23,29 +23,40 @@ function Hero() {
   const { person, hero } = c;
   return (
     <section className="hero" id="top">
-      <div className="wrap">
-        <Reveal>
-          <div className="who">
-            <div className="avatar">{person.photo ? <img src={person.photo} alt="" /> : person.initials}</div>
-            <div><b>{person.name}</b><span>{person.role} · {person.location}</span></div>
+      <div className="wrap wide">
+        <Reveal className="hero-card">
+          <div className="hero-bar mono">
+            <span>{person.name.toLowerCase()}</span>
+            <span>{person.role.toLowerCase()} · {person.location.toLowerCase()}</span>
           </div>
-          <h1 dangerouslySetInnerHTML={{ __html: hero.headline }} />
-          <p className="sub">{hero.sub}</p>
-          <div className="btns center">
-            <a className="btn" href="#work">See the work</a>
-            <Link className="chev" to="/skills">Skills and ratings</Link>
-            {person.resumeUrl && <a className="chev" href={person.resumeUrl} target="_blank" rel="noreferrer">Download résumé</a>}
-            <a className="chev" href="#contact">Get in touch</a>
+          <div className="hero-main">
+            <div className="hero-copy">
+              <h1 dangerouslySetInnerHTML={{ __html: hero.headline }} />
+              <p className="sub">{hero.sub}</p>
+            </div>
+            {person.photo && (
+              <figure className="hero-photo">
+                <img src={person.photo} alt={`${person.name}, ${person.role}`} width="400" height="400" />
+                <figcaption className="mono">fig. 1 · {person.name.toLowerCase()}</figcaption>
+              </figure>
+            )}
+          </div>
+          <div className="hero-stats">
+            {hero.stats.map((s) => (
+              <div key={s.label}>
+                <b><AnimatedNumber value={s.value} /></b>
+                <span>{s.label}</span>
+                {s.link && <Link className="hero-more mono" to={`/work/${s.link}`}>see how →</Link>}
+              </div>
+            ))}
+          </div>
+          <div className="btns">
+            <a className="btn solid" href="#work">See the work ↓</a>
+            <a className="btn ghost" href="#contact">Let’s talk</a>
+            {person.resumeUrl && <a className="btn ghost" href={person.resumeUrl} target="_blank" rel="noreferrer">Résumé (PDF) ↗</a>}
+            <Link className="btn ghost" to="/skills">Skills</Link>
           </div>
         </Reveal>
-        <Stagger className="bento" gap={0.1}>
-          {hero.stats.map((s) => {
-            const inner = (<><b><AnimatedNumber value={s.value} /></b><span>{s.label}</span>{s.link && <em className="tile-more">See how</em>}</>);
-            return s.link
-              ? <MLink className="tile link" key={s.label} variants={item} to={`/work/${s.link}`} whileHover={{ y: -4 }}>{inner}</MLink>
-              : <motion.div className="tile" key={s.label} variants={item}>{inner}</motion.div>;
-          })}
-        </Stagger>
       </div>
     </section>
   );
@@ -76,6 +87,7 @@ function Roadmap() {
                 <div className="road-n">{String(i + 1).padStart(2, '0')}</div>
                 <h3>{it.title}</h3>
                 <p className="gap"><b>The gap</b>{it.gap}</p>
+                {it.why && <p className="gap why"><b>Why it matters</b>{it.why}</p>}
               </div>
               <ul>{it.did.map((d) => <li key={d}>{d}</li>)}</ul>
               <div className="road-m">
@@ -100,7 +112,7 @@ function Work() {
             <Reveal as="article" className="wcard" key={w.slug}>
               <div className="wfig">
                 <Flow steps={w.flow} />
-                <p className="figlabel">{w.code} · how it ran</p>
+                <p className="figlabel">fig. {Number(w.code.split('/')[1])} · how it ran</p>
               </div>
               <div className="wbody">
                 <span className="eyebrow">{w.code} · {w.tags.join(' · ')}</span>
@@ -112,6 +124,49 @@ function Work() {
             </Reveal>
           ))}
         </div>
+      </div>
+    </section>
+  );
+}
+
+function Wont() {
+  const w = c.wont;
+  if (!w) return null;
+  return (
+    <section className="sec" id={w.id}>
+      <div className="wrap wide">
+        <SectionHead title={w.title} kicker={w.kicker} intro={w.intro} />
+        <Stagger className="wont" gap={0.07}>
+          {w.items.map((x) => (
+            <motion.div className="wont-item" key={x.n} variants={item}>
+              <span className="mono">{x.n}</span>
+              <h3>{x.title}</h3>
+              <p>{x.body}</p>
+            </motion.div>
+          ))}
+        </Stagger>
+      </div>
+    </section>
+  );
+}
+
+function First90() {
+  const f = c.first90;
+  if (!f) return null;
+  return (
+    <section className="sec" id={f.id}>
+      <div className="wrap wide">
+        <SectionHead title={f.title} kicker={f.kicker} intro={f.intro} />
+        <Stagger className="f90" gap={0.1}>
+          {f.phases.map((p, i) => (
+            <motion.div className="f90-item" key={p.days} variants={item}>
+              <span className="mono">{p.days}</span>
+              <h3>{p.name}</h3>
+              <ul>{p.points.map((x) => <li key={x}>{x}</li>)}</ul>
+              <p className="f90-out"><b>You get</b>{p.out}</p>
+            </motion.div>
+          ))}
+        </Stagger>
       </div>
     </section>
   );
@@ -315,6 +370,8 @@ export default function Home() {
       <Snapshot />
       <Roadmap />
       <Work />
+      <Wont />
+      <First90 />
       <Highlights />
       <Principles />
       <Builds />
