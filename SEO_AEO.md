@@ -52,6 +52,19 @@ Query phrases these pages are written to match: "AI spec-driven development", "a
 Accuracy rules for these pages: only facts from each project's own notes, honest status ("in development" for Asha, "no AI
 feature in the product" for Omega Tools), no links to private repositories, and no secrets.
 
+## Recruiter and ATS layer (home page)
+
+| Element | What it does |
+|---|---|
+| "Skim in 30 seconds" | Six result bullets that each start with a strong action verb and carry a number, plus a facts card: target roles, location, experience, certifications, education, contact |
+| "Skills at a glance" | 50 to 60 skills in the exact terms employers type (for example "Stakeholder management", "Release management", "SAFe", "ServiceNow", "Backlog prioritisation"), grouped by method, tool, platform, AI and compliance |
+| Section bar | A sticky "on this page" bar (Skim, Titles, Skills, Work, AI, AI Lab, Experience, Contact) so a skimmer can jump |
+| Standard headings | Experience, Certifications and Education use the headings applicant tracking systems look for |
+| Structured data | The skills list feeds `knowsAbout` and the Occupation `skills` in the Person schema, and the static copy and `llms-full.txt` |
+| Verb standard | Every bullet opens with a strong verb (led, delivered, shipped, cut, drove, escalated, secured). Weak verbs (helped, worked on, supported, handled, was responsible for) are replaced |
+
+Only skills that a project on the site backs up are listed. Certifications you do not hold (for example PRINCE2) are not claimed.
+
 ## Keyword plan per site
 
 | Site | Primary phrases | Secondary phrases |

@@ -3,7 +3,8 @@ import content from '../content.js';
 import { Compare, Kpis } from '../components/Figures.jsx';
 import PipelineFigure from '../components/PipelineFigure.jsx';
 import SequenceDiagram from '../components/SequenceDiagram.jsx';
-import { DecisionTable, Emph, SectionNav } from '../components/CaseParts.jsx';
+import { ActorMap, DecisionFlow, DecisionTable, Emph, ResultLine, SectionNav, StepDiagram } from '../components/CaseParts.jsx';
+import stepDiagrams from '../stepDiagrams.js';
 import { Reveal } from '../components/Motion.jsx';
 import NotFound from './NotFound.jsx';
 import caseFaq from '../caseFaq.js';
@@ -69,20 +70,28 @@ export default function CaseStudy() {
         </div>
 
         <Body id="problem" title="The problem">
+          {w.sequence && <ActorMap actors={w.sequence.actors} hops={w.sequence.steps.filter((s) => s.kind !== 'note').length} />}
           {w.problem.map((p) => <p key={p}><Emph text={p} /></p>)}
           {w.pull && <p className="pull">{w.pull}</p>}
         </Body>
 
         {w.decisionTable && (
           <Body id="decision" title="The decision">
+            <DecisionFlow d={w.decisionTable} />
             <DecisionTable d={w.decisionTable} />
           </Body>
         )}
 
         <Body id="ran" title="How I ran it">
           <div className="steps">
-            {w.approach.map((a) => (
-              <div key={a.title}><div><h3>{a.title}</h3><p><Emph text={a.body} /></p></div></div>
+            {w.approach.map((a, i) => (
+              <div key={a.title}>
+                <div>
+                  <h3>{a.title}</h3>
+                  <p><Emph text={a.body} /></p>
+                  {stepDiagrams[w.slug]?.[i] && <StepDiagram d={stepDiagrams[w.slug][i]} title={a.title} />}
+                </div>
+              </div>
             ))}
           </div>
         </Body>
@@ -98,7 +107,7 @@ export default function CaseStudy() {
         </Body>
 
         <Body id="results" title="Results">
-          <ul className="results">{w.results.map((r) => <li key={r}><Emph text={r} /></li>)}</ul>
+          <ul className="results">{w.results.map((r) => <li key={r}><ResultLine text={r} /></li>)}</ul>
           {w.source && <p className="source">{w.source}</p>}
         </Body>
 
