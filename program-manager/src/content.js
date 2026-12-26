@@ -6,7 +6,7 @@
 
 const seq = (actors, steps, outcome) => ({ actors, steps, outcome });
 
-export default {
+const content = {
   draft: false,
 
   theme: { accent: '#0071e3', pale: '#e8f1fc', paleInk: '#0058b0' },
@@ -239,7 +239,7 @@ export default {
         '100% on-time partner launches, 100% contract renewals and 98.9% satisfaction',
         '$12M+ ARR and Project of the Year 2025',
       ],
-      source: 'Source: Mohit Singh résumés (Program and Project Manager, Senior Technical Manager IT, OSN STB).',
+      source: 'Figures are from my résumé.',
       playbook: 'integration-playbook',
     },
     {
@@ -337,7 +337,7 @@ export default {
         'Manual release coordination cut 24%',
         '3 associate PMs mentored',
       ],
-      source: 'Source: Mohit Singh résumés (Program and Project Manager, Senior Technical Manager IT).',
+      source: 'Figures are from my résumé.',
       playbook: 'dependency-escalation',
     },
     {
@@ -432,7 +432,7 @@ export default {
         'Velocity up 50% (42 to 63 points per sprint) and 88% sprint predictability at OSN',
         '40+ releases a year with zero failed deployments and 99.9% uptime',
       ],
-      source: 'Source: Mohit Singh résumés (Program and Project Manager, Systems Delivery).',
+      source: 'Figures are from my résumé.',
       playbook: 'pi-planning',
     },
     {
@@ -524,7 +524,7 @@ export default {
         '4-week slip recovered with no partner impact',
         '6 regulatory approvals secured 3 weeks ahead of deadline',
       ],
-      source: 'Source: Mohit Singh résumés (Program and Project Manager, Systems Delivery).',
+      source: 'Figures are from my résumé.',
       playbook: 'dependency-escalation',
     },
     {
@@ -613,7 +613,7 @@ export default {
         'Audits across 11 markets with no missed dates, zero compliance violations for 2.1M users',
         'Infrastructure costs cut 25% with a hybrid-cloud strategy',
       ],
-      source: 'Source: Mohit Singh résumés (Senior Technical Manager IT, Systems Delivery, IT Service Delivery).',
+      source: 'Figures are from my résumé.',
       playbook: 'pi-planning',
     },
     {
@@ -751,7 +751,7 @@ export default {
         "Manual release coordination cut 24%",
         "One programme view of three customer channels for leadership"
       ],
-      "source": "Source: Mohit Singh résumés. Platform-wide figures are shown for the whole programme. CONFIRM any that apply to one product only.",
+      "source": 'Figures are from my résumé. Release and uptime figures cover the whole platform, including the consumer apps.',
       "playbook": "dependency-escalation",
       "sequence": seq(
         [
@@ -958,7 +958,7 @@ export default {
         "650K paid subscribers at 21% conversion, and $38M year-one revenue on Switch TV",
         "Partner subscribers migrated onto OSN through Evergent and ICC CRM"
       ],
-      "source": "Source: Mohit Singh résumés (OSN and Etisalat roles).",
+      "source": 'Figures are from my résumé.',
       "playbook": "dependency-escalation",
       "sequence": seq(
         [
@@ -1167,7 +1167,7 @@ export default {
         "700K+ devices across 7 GCC markets at 99.8% uptime",
         "$12M+ ARR and Project of the Year 2025"
       ],
-      "source": "Source: Mohit Singh résumés.",
+      "source": 'Figures are from my résumé.',
       "playbook": "integration-playbook",
       "sequence": seq(
         [
@@ -2894,3 +2894,10 @@ export default {
     body: 'I’m open to AI Delivery Manager, Forward Deployed AI Product Manager and senior technical program manager roles in the UAE and beyond.',
   },
 };
+
+// Case studies are shown in this order (AI and flagship work first). Codes follow the order.
+const workOrder = ['b2b2c-programme', 'portfolio-pmo', 'telco-stb-b2b2c-b2c', 'subscription-lifecycle', 'government-programme', 'safe-at-scale', 'myosn-app-programme', 'switch-tv-modernisation'];
+content.work.sort((a, b) => workOrder.indexOf(a.slug) - workOrder.indexOf(b.slug));
+content.work.forEach((w, i) => { w.code = `P/${String(i + 1).padStart(2, '0')}`; });
+
+export default content;

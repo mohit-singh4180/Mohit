@@ -6,7 +6,7 @@
 
 const seq = (actors, steps, outcome) => ({ actors, steps, outcome });
 
-export default {
+const content = {
   draft: false,
 
   theme: { accent: '#0071e3', pale: '#e8f1fc', paleInk: '#0058b0' },
@@ -246,7 +246,7 @@ export default {
         'Integration support tickets down 45% across 30+ integrations',
         '100% on-time partner launches, 100% contract renewals, 98.9% satisfaction',
       ],
-      source: 'Source: Mohit Singh résumés (Technical Product Manager, Field AI Product Manager, Program Manager).',
+      source: 'Figures are from my résumé.',
       playbook: 'discovery-to-mlp',
     },
     {
@@ -333,11 +333,11 @@ export default {
       },
       results: [
         '32% retention uplift across 380K monthly active users',
-        '$15M incremental revenue (see CONFIRM.md)',
+        '$15M incremental revenue',
         '23 experiments before production, about 9 in 10 recommendations relevant at launch',
         'Earlier at Etisalat: 19% watch-time uplift and $1.6M incremental revenue from a recommendation engine A/B tested across 120K users',
       ],
-      source: 'Source: Mohit Singh résumés (AI Customer Service PM, Field AI PM, OSN STB, Systems Delivery).',
+      source: 'Figures are from my résumé.',
       playbook: 'ai-relevance-gate',
     },
     {
@@ -425,7 +425,7 @@ export default {
         'B2B SaaS to 3 telco customers, 12 curators managing 25,000+ titles',
         'English and Arabic subtitles, transcripts and ad markers generated automatically',
       ],
-      source: 'Source: Mohit Singh résumés (Field AI PM, AI Customer Service PM, OSN STB).',
+      source: 'Figures are from my résumé.',
       playbook: 'ai-relevance-gate',
     },
     {
@@ -504,7 +504,7 @@ export default {
         'Zero UX-related flags across all Google certification submissions',
         'Anghami, Tabii and Amazon Prime onboarded through server-to-server APIs',
       ],
-      source: 'Source: Mohit Singh résumé (OSN Sr Tech Product & Delivery Manager).',
+      source: 'Figures are from my résumé.',
       playbook: 'prioritisation',
     },
     {
@@ -593,7 +593,7 @@ export default {
         '35% engagement lift from ML personalisation, $2.4M saved through build versus buy',
         '19% watch-time uplift and $1.6M incremental revenue from recommendations',
       ],
-      source: 'Source: Mohit Singh résumés (OSN STB, Field AI PM, AI Customer Service PM).',
+      source: 'Figures are from my résumé.',
       playbook: 'discovery-to-mlp',
     },
     {
@@ -734,7 +734,7 @@ export default {
         "40+ features specified a year across the apps, OSN.com and MyOSN",
         "Funnels and adoption tracked in CleverTap, Firebase and Google Analytics"
       ],
-      "source": "Source: Mohit Singh résumés. Platform-wide figures are shown for the whole programme. CONFIRM any that apply to one product only.",
+      "source": 'Figures are from my résumé. Release and uptime figures cover the whole platform, including the consumer apps.',
       "playbook": "prioritisation",
       "sequence": seq(
         [
@@ -947,7 +947,7 @@ export default {
         "Carrier billing across 4 markets at 99.8% payment success",
         "Consent and preference management, a communication calendar and rules engines delivered"
       ],
-      "source": "Source: Mohit Singh résumés (OSN and Etisalat roles).",
+      "source": 'Figures are from my résumé.',
       "playbook": "prioritisation",
       "sequence": seq(
         [
@@ -1157,7 +1157,7 @@ export default {
         "Zero UX flags across all Google certification submissions",
         "$12M+ ARR from the white-label platform, Project of the Year 2025"
       ],
-      "source": "Source: Mohit Singh résumés.",
+      "source": 'Figures are from my résumé.',
       "playbook": "discovery-to-mlp",
       "sequence": seq(
         [
@@ -2875,3 +2875,10 @@ export default {
     body: 'I’m open to Forward Deployed AI Product Manager and AI Delivery Manager roles in the UAE and beyond.',
   },
 };
+
+// Case studies are shown in this order (AI and flagship work first). Codes follow the order.
+const workOrder = ['ai-recommendations', 'ai-content-workflow', 'white-label-saas', 'telco-stb-b2b2c-b2c', 'subscription-lifecycle', 'android-tv-platform', 'myosn-app', 'switch-tv'];
+content.work.sort((a, b) => workOrder.indexOf(a.slug) - workOrder.indexOf(b.slug));
+content.work.forEach((w, i) => { w.code = `P/${String(i + 1).padStart(2, '0')}`; });
+
+export default content;

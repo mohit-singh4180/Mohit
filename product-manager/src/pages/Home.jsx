@@ -27,6 +27,7 @@ const HOME_NAV = [
   { id: 'work', label: 'Work' },
   { id: 'ai-phases', label: 'AI' },
   { id: 'ai-lab', label: 'AI Lab' },
+  { id: 'first-90', label: 'First 90 days' },
   { id: 'background', label: 'Experience' },
   { id: 'contact', label: 'Contact' },
 ];
@@ -72,18 +73,6 @@ function Hero() {
           </div>
         </Reveal>
       </div>
-    </section>
-  );
-}
-
-function Snapshot() {
-  return (
-    <section className="wrap wide" style={{ paddingTop: 'clamp(56px,7vw,90px)' }} aria-label="At a glance">
-      <Stagger className="snap">
-        {c.snapshot.map((s) => (
-          <motion.div key={s.h} variants={item}><h4>{s.h}</h4><p>{s.p}</p></motion.div>
-        ))}
-      </Stagger>
     </section>
   );
 }
@@ -322,50 +311,6 @@ function Highlights() {
   );
 }
 
-function Builds() {
-  const b = c.builds;
-  if (!b) return null;
-  return (
-    <section className="sec" id="builds">
-      <div className="wrap wide">
-        <SectionHead title={b.title} kicker={b.kicker} intro={b.intro} />
-        <Stagger className="builds">
-          {b.items.map((it) => (
-            <motion.div className="build" key={it.name} variants={item}>
-              <span className="tag">{it.tag}</span>
-              <h3>{it.name}</h3>
-              <p>{it.body}</p>
-              <div className="chips">{it.stack.map((x) => <span className="chip" key={x}>{x}</span>)}</div>
-              {it.url && <a className="chev" href={it.url} target="_blank" rel="noreferrer">{it.urlLabel || 'Visit'}</a>}
-            </motion.div>
-          ))}
-        </Stagger>
-        {b.github && <p style={{ textAlign: 'center', marginTop: 32 }}><a className="chev" href={b.github} target="_blank" rel="noreferrer">See the code on GitHub</a></p>}
-      </div>
-    </section>
-  );
-}
-
-function Principles() {
-  const p = c.principles;
-  return (
-    <section className="sec" id="principles">
-      <div className="wrap wide">
-        <SectionHead title={p.title} kicker={p.kicker} intro={p.intro} />
-        <Stagger className="princ">
-          {p.items.map((it) => (
-            <motion.div key={it.title} variants={item}>
-              <span className="eyebrow">{it.tag}</span>
-              <h3>{it.title}</h3>
-              <p>{it.body}</p>
-            </motion.div>
-          ))}
-        </Stagger>
-      </div>
-    </section>
-  );
-}
-
 function Playbooks() {
   return (
     <section className="sec" id="playbooks">
@@ -398,26 +343,6 @@ function Quotes() {
               <p>“{q.text}”</p>
               <span><b>{q.who}</b> · {q.title}</span>
             </motion.blockquote>
-          ))}
-        </Stagger>
-      </div>
-    </section>
-  );
-}
-
-function Stack() {
-  const total = c.stack.reduce((n, g) => n + g.items.length, 0);
-  return (
-    <section className="sec" id="toolkit">
-      <div className="wrap wide">
-        <SectionHead title="The toolkit." kicker={`${total} tools and frameworks · ${c.stack.length} disciplines`} />
-        <p style={{ textAlign: 'center', marginTop: 8 }}><Link className="chev" to="/skills">See every skill rated, with evidence</Link></p>
-        <Stagger className="stack" style={{ marginTop: 48 }}>
-          {c.stack.map((g) => (
-            <motion.div key={g.group} variants={item}>
-              <h3><span>{g.group}</span><span>{g.items.length}</span></h3>
-              <div className="chips">{g.items.map((i) => <span className="chip" key={i}>{i}</span>)}</div>
-            </motion.div>
           ))}
         </Stagger>
       </div>
@@ -499,18 +424,15 @@ export default function Home() {
       <Recruiter />
       <Titles />
       <AtsSkills />
-      <Roadmap />
       <Work />
+      <Roadmap />
+      <Highlights />
       <AiPhases />
       <AiLabTeaser />
       <Wont />
       <First90 />
-      <Highlights />
-      <Principles />
-      <Builds />
       <Playbooks />
       <Quotes />
-      <Stack />
       <Background />
       <Faq />
       <Cta />

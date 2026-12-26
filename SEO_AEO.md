@@ -58,7 +58,7 @@ feature in the product" for Omega Tools), no links to private repositories, and 
 |---|---|
 | "Skim in 30 seconds" | Six result bullets that each start with a strong action verb and carry a number, plus a facts card: target roles, location, experience, certifications, education, contact |
 | "Skills at a glance" | 50 to 60 skills in the exact terms employers type (for example "Stakeholder management", "Release management", "SAFe", "ServiceNow", "Backlog prioritisation"), grouped by method, tool, platform, AI and compliance |
-| Section bar | A sticky "on this page" bar (Skim, Titles, Skills, Work, AI, AI Lab, Experience, Contact) so a skimmer can jump |
+| Section bar | A sticky "on this page" bar (Skim, Titles, Skills, Work, AI, AI Lab, First 90 days, Experience, Contact) so a skimmer can jump |
 | Standard headings | Experience, Certifications and Education use the headings applicant tracking systems look for |
 | Structured data | The skills list feeds `knowsAbout` and the Occupation `skills` in the Person schema, and the static copy and `llms-full.txt` |
 | Verb standard | Every bullet opens with a strong verb (led, delivered, shipped, cut, drove, escalated, secured). Weak verbs (helped, worked on, supported, handled, was responsible for) are replaced |

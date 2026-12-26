@@ -6,7 +6,7 @@
 
 const seq = (actors, steps, outcome) => ({ actors, steps, outcome });
 
-export default {
+const content = {
   draft: false,
 
   theme: { accent: '#0071e3', pale: '#e8f1fc', paleInk: '#0058b0' },
@@ -239,7 +239,7 @@ export default {
         '100% contract renewals and 98.9% satisfaction across government clients and partners',
         'A dependency risk caught 6 weeks early, avoiding a 3-week launch delay',
       ],
-      source: 'Source: Mohit Singh résumés (Project Manager, Systems Delivery).',
+      source: 'Figures are from my résumé.',
       playbook: 'governance-rhythm',
     },
     {
@@ -334,7 +334,7 @@ export default {
         'Incident detection cut from 90 minutes to 2, and production incidents down 42%',
         'Cross-vendor blocker resolution cut from days to hours',
       ],
-      source: 'Source: Mohit Singh résumés (OSN Sr Tech Product & Delivery Manager, Senior Technical Manager IT).',
+      source: 'Figures are from my résumé.',
       playbook: 'definition-of-done',
     },
     {
@@ -435,7 +435,7 @@ export default {
         'Support tickets down 40% through self-service fixes',
         'CDN outage affecting 800K users restored in 20 minutes with zero data loss',
       ],
-      source: 'Source: Mohit Singh résumés (IT Service Delivery, Project Manager, Senior Technical Manager IT).',
+      source: 'Figures are from my résumé.',
       playbook: 'change-advisory-board',
     },
     {
@@ -536,7 +536,7 @@ export default {
         'Failed migration for 680K users rolled back in 2 hours and re-run with zero data loss',
         'Zero compliance violations for 2.1M users across 11 markets',
       ],
-      source: 'Source: Mohit Singh résumés (Project Manager, Systems Delivery, IT Service Delivery).',
+      source: 'Figures are from my résumé.',
       playbook: 'governance-rhythm',
     },
     {
@@ -621,7 +621,7 @@ export default {
         '$17M of downtime prevented on a migration carrying $16M of risk',
         'API gateway framework for 20+ airline integrations, cutting integration time from 6 months to 2 weeks',
       ],
-      source: 'Source: Mohit Singh résumés (Systems Delivery, Senior Technical Manager IT, OSN STB).',
+      source: 'Figures are from my résumé.',
       playbook: 'definition-of-done',
     },
     {
@@ -762,7 +762,7 @@ export default {
         "99.8% platform uptime",
         "Manual release coordination cut 24% through CI/CD gates and dashboards"
       ],
-      "source": "Source: Mohit Singh résumés. Platform-wide figures are shown for the whole programme. CONFIRM any that apply to one product only.",
+      "source": 'Figures are from my résumé. Release and uptime figures cover the whole platform, including the consumer apps.',
       "playbook": "change-advisory-board",
       "sequence": seq(
         [
@@ -980,7 +980,7 @@ export default {
         "650K paid subscribers at 21% conversion on Switch TV, and $38M year-one revenue",
         "Partner subscribers migrated onto OSN with billing and subscriptions integrated through Evergent and ICC CRM"
       ],
-      "source": "Source: Mohit Singh résumés (OSN and Etisalat roles).",
+      "source": 'Figures are from my résumé.',
       "playbook": "governance-rhythm",
       "sequence": seq(
         [
@@ -1197,7 +1197,7 @@ export default {
         "Google, Amazon, TDRA, TRA Qatar and TRA Oman: 6+ submission cycles, zero failures",
         "Partner onboarding cut from 6 months to 3 weeks across 30+ live integrations"
       ],
-      "source": "Source: Mohit Singh résumés.",
+      "source": 'Figures are from my résumé.',
       "playbook": "definition-of-done",
       "sequence": seq(
         [
@@ -1414,7 +1414,7 @@ export default {
         "CMS moved in-house with zero downtime for 680K active users",
         "B2B SaaS to 3 telco customers, with 12 curators managing 25,000+ titles"
       ],
-      "source": "Source: Mohit Singh résumés. The CMS scheduler is described as Mohit stated it. CONFIRM the detail.",
+      "source": 'Figures are from my résumé.',
       "playbook": "governance-rhythm",
       "sequence": seq(
         [
@@ -3149,3 +3149,10 @@ export default {
     body: 'I’m open to AI Delivery Manager and Forward Deployed AI Product Manager roles in the UAE and beyond.',
   },
 };
+
+// Case studies are shown in this order (AI and flagship work first). Codes follow the order.
+const workOrder = ['ai-products-delivery', 'government-contract', 'telco-stb-b2b2c-b2c', 'android-stb-platform', 'subscription-lifecycle', 'myosn-app-delivery', 'release-governance', 'switch-tv-platform', 'skywards-migration'];
+content.work.sort((a, b) => workOrder.indexOf(a.slug) - workOrder.indexOf(b.slug));
+content.work.forEach((w, i) => { w.code = `P/${String(i + 1).padStart(2, '0')}`; });
+
+export default content;
